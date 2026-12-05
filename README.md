@@ -52,29 +52,35 @@ Samavati (2024), whose slice-and-dice base this repository also reproduces.
 
 ## Key properties
 
-Proved in the accompanying analysis (exact real arithmetic, unit sphere):
+Proved in the accompanying analysis (exact real arithmetic, unit sphere), with
+constants certified by outward-rounded interval arithmetic
+(`reproducibility/primal-dual-grid/data/analysis/recert/`):
 
 - **Intrinsic triangulation.** For a ∈ {3, 4, 7, 13} every level is a
   simplicial, conforming triangulation with twelve degree-five vertices and
   N<sub>L</sub> = 30·a<sup>L</sup> + 2 sites.
 - **Level-independent area bounds.** For any bi-Lipschitz realization, the
   normalized true nearest-site cell areas N<sub>L</sub>·|cell|/4π are bounded
-  above and below independently of level. For the canonical aperture-4 map,
-  the certified constants are 0.0379 < normalized area < 30.86, including the
-  pentagons. These are worst-case bounds, much wider than the measured spread.
-- **Vanishing area CV for aperture 4.** CV<sub>L</sub> → 0 as L → ∞. No
-  rate or monotonicity is proved, and the minimum/mean area stays near 0.89 at
-  the pentagons.
+  above and below independently of level. For the slice-and-dice map the
+  certified constants give 0.705025 ≤ normalized area ≤ 1.646074 for every
+  aperture and level, including the pentagons. These are worst-case bounds,
+  much wider than the measured spread.
+- **Vanishing area CV.** CV<sub>L</sub> → 0 as L → ∞ for every aperture. For
+  aperture 4 the twelve pentagons set a floor: liminf 2<sup>L</sup>·CV<sub>L</sub>
+  ≥ 0.0693, and the pentagon area tends to about 0.890.
+- **Delaunay at every level (aperture 4).** The site triangulation is strictly
+  spherical Delaunay at every level, so the zones are its dual nearest-site
+  cells (the primal–dual pair).
 - **Conservative transfer.** Restriction and prolongation weights are
   exact spherical overlap areas between non-nested levels. They are
   non-negative, preserve constants and conserve totals.
 
 Measured (finite domains; protocols are in the experiment and reproducibility folders):
 
-- Native polygons coincide with the independent Voronoi reference on complete
-  low levels (A4 levels 0–4; A3, A7, A13 levels 0–2). At levels 5–8 the
-  evidence is point-label agreement with a k-d tree, not a boundary
-  certificate.
+- Native polygons coincide with the independent Voronoi reference on 21
+  complete configurations (A4 levels 0–6, A3 levels 0–5, A7 and A13 levels
+  0–3; 258,192 zones). At aperture 4, level 8 (1,966,082 zones) the
+  nearest-site residual of every zone is at most 1.9e-10 (rounding level).
 - Area CV of native aperture-4 polygons halves per level: 0.46% at L4,
   0.029% at L8 (max/min area ratio 1.128), against 13.3% (max/min 2.39) for
   H3 resolution 5.
