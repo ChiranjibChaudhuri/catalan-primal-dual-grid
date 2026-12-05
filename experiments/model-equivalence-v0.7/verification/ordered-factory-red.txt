@@ -1,0 +1,34 @@
+F
+======================================================================
+FAIL: test_ordered_factories_always_apply_center_cyclic_permutation (test_model_ops.ConsumerModelTests.test_ordered_factories_always_apply_center_cyclic_permutation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_model_ops.py", line 75, in test_ordered_factories_always_apply_center_cyclic_permutation
+    np.testing.assert_array_equal(direct.csr_indices,expected.csr_indices)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\numpy\_utils\__init__.py", line 86, in wrapper
+    return fun(*args, **kwargs)
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\numpy\testing\_private\utils.py", line 1057, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         verbose=verbose, header='Arrays are not equal',
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         strict=strict)
+                         ^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\numpy\testing\_private\utils.py", line 921, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 22 / 25 (88%)
+Max absolute difference among violations: 15
+Max relative difference among violations: 12.
+ ACTUAL: array([ 8,  7,  6,  5,  4,  0, 13, 12, 11, 10,  9,  4,  1, 17, 16, 15, 14,
+       12, 10,  6,  4,  2, 18,  4,  3], dtype=int32)
+ DESIRED: array([ 0,  4,  5,  6,  7,  8,  1,  4,  9, 10, 11, 12, 13,  2,  4,  6, 10,
+       12, 14, 15, 16, 17,  3,  4, 18], dtype=int32)
+
+----------------------------------------------------------------------
+Ran 1 test in 0.181s
+
+FAILED (failures=1)

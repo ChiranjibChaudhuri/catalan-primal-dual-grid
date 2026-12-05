@@ -1,0 +1,14 @@
+{
+  "artifact_provenance_valid": true,
+  "expected_records": 112,
+  "retained_records": 112,
+  "correctness_gate_passed_records": 98,
+  "correctness_gate_failed_records": 14,
+  "sampled_execution_scopes": 358,
+  "host_samples_per_scope": 20,
+  "cuda_event_samples_per_scope": 20,
+  "frozen_source_files": 8,
+  "fixture_and_source_hashes_checked": 36,
+  "errors": [],
+  "note": "Provenance/sample verification does not turn numerical gate failures into passes. Excluded preliminary/contended/failed-diagnostic records remain separately retained."
+}

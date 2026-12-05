@@ -1,0 +1,47 @@
+   Compiling catalan-dggs v0.5.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+error[E0277]: `?` couldn't convert the error to `native::NativeError`
+   --> src\native\transport.rs:155:81
+    |
+155 |         result.seal = Sha256::digest(serde_json::to_vec(&result.document(self)?)?).into();
+    |                                      -------------------------------------------^ the trait `From<serde_json::Error>` is not implemented for `native::NativeError`
+    |                                      |
+    |                                      this can't be annotated with `?` because it has type `Result<_, serde_json::Error>`
+    |
+note: `native::NativeError` needs to implement `From<serde_json::Error>`
+   --> src\native\mod.rs:92:1
+    |
+ 92 | pub enum NativeError {
+    | ^^^^^^^^^^^^^^^^^^^^
+    = note: the question mark operation (`?`) implicitly performs a conversion on the error value using the `From` trait
+    = help: `native::NativeError` implements trait `From<T>`:
+              From<BimError>
+              From<DggsError>
+              From<GeographicError>
+              From<PolygonError>
+              From<analytic_base::BaseError>
+              From<hex_a3::HexError>
+
+error[E0277]: `?` couldn't convert the error to `native::NativeError`
+   --> src\native\transport.rs:181:76
+    |
+181 |         let digest: [u8; 32] = Sha256::digest(serde_json::to_vec(&document)?).into();
+    |                                               -----------------------------^ the trait `From<serde_json::Error>` is not implemented for `native::NativeError`
+    |                                               |
+    |                                               this can't be annotated with `?` because it has type `Result<_, serde_json::Error>`
+    |
+note: `native::NativeError` needs to implement `From<serde_json::Error>`
+   --> src\native\mod.rs:92:1
+    |
+ 92 | pub enum NativeError {
+    | ^^^^^^^^^^^^^^^^^^^^
+    = note: the question mark operation (`?`) implicitly performs a conversion on the error value using the `From` trait
+    = help: `native::NativeError` implements trait `From<T>`:
+              From<BimError>
+              From<DggsError>
+              From<GeographicError>
+              From<PolygonError>
+              From<analytic_base::BaseError>
+              From<hex_a3::HexError>
+
+For more information about this error, try `rustc --explain E0277`.
+error: could not compile `catalan-dggs` (lib) due to 2 previous errors

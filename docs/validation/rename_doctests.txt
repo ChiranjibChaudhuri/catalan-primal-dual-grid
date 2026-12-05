@@ -1,0 +1,10 @@
+   Compiling catalan-dggs v0.1.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.50s
+   Doc-tests catalan_dggs
+
+running 1 test
+test src\../README.md - (line 17) ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+all doctests ran in 0.90s; merged doctests compilation took 0.69s

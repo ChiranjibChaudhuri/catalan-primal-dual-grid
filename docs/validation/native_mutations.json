@@ -1,0 +1,59 @@
+{
+  "cases": [
+    {
+      "mutation": "wrong_tangent_bisector",
+      "suite": "hex_metric",
+      "test": "sparse_metrics_match",
+      "detected": true
+    },
+    {
+      "mutation": "wrong_dense_unrank",
+      "suite": "native",
+      "test": "dense_identity",
+      "detected": true
+    },
+    {
+      "mutation": "swap_epsg_axis_order",
+      "suite": "geographic",
+      "test": "authalic_coordinates",
+      "detected": true
+    },
+    {
+      "mutation": "accept_repeated_traversal",
+      "suite": "geographic",
+      "test": "polygon_constructor",
+      "detected": true
+    },
+    {
+      "mutation": "containment_as_overlap",
+      "suite": "native_queries",
+      "test": "geometric_hex_subzones",
+      "detected": true
+    },
+    {
+      "mutation": "compact_incomplete_coverage",
+      "suite": "native_queries",
+      "test": "compaction_preserves",
+      "detected": true
+    },
+    {
+      "mutation": "accept_malformed_shape",
+      "suite": "native_cli",
+      "test": "scalar_data_and_single",
+      "detected": true
+    },
+    {
+      "mutation": "accept_structured_scalar",
+      "suite": "native_cli",
+      "test": "scalar_data_and_single",
+      "detected": true
+    },
+    {
+      "mutation": "ignore_refinement_budget",
+      "suite": "native",
+      "test": "invalid_queries",
+      "detected": true
+    }
+  ],
+  "restored_suite_passed": true
+}

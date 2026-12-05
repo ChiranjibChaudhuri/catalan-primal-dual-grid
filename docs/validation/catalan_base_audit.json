@@ -1,0 +1,36 @@
+{
+  "matches_independent_spherical_pentakis": true,
+  "vertex_max_chord_error": 1.9229626863835638e-16,
+  "faces": 60,
+  "vertices": 32,
+  "degree5_vertices": 12,
+  "degree6_vertices": 20,
+  "ideal_face_area_sr": 0.20943951023931953,
+  "max_face_area_relative_error": 2.220446049250313e-16,
+  "normalized_compactness_mean": 0.9589797585277694,
+  "normalized_compactness_min": 0.9589797585277693,
+  "normalized_compactness_max": 0.9589797585277693,
+  "candidate_bucket_statistics": [
+    [
+      16.0,
+      32.0,
+      4.9375,
+      3.0,
+      8.0
+    ],
+    [
+      69.0,
+      137.0,
+      3.5732571670369193,
+      2.0,
+      7.0
+    ],
+    [
+      278.0,
+      555.0,
+      3.3394257566919436,
+      2.0,
+      6.0
+    ]
+  ]
+}

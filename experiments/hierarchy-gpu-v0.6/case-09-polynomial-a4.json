@@ -1,0 +1,157 @@
+{
+  "stage": "hierarchy-gpu-v0.6",
+  "kind": "polynomial",
+  "level": 4,
+  "aperture": 4,
+  "order": 2,
+  "device": "CUDA",
+  "renderer": "PTXRenderer",
+  "nvidia_smi": "NVIDIA RTX A2000 8GB Laptop GPU, 8192 MiB, 573.57, 8.6",
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "tinygrad": "0.14.0",
+  "numpy": "2.2.6",
+  "configuration": "638db11bd51f35c3205608a9c86e628b4a38c852b4423e541e11466f6e6d61d4",
+  "input_level": 4,
+  "output_level": 4,
+  "input_cells": 7682,
+  "output_cells": 7682,
+  "input_channels": 16,
+  "output_channels": 16,
+  "dtype": "float32",
+  "accumulation_output": "float32",
+  "seed": 23,
+  "beam": 0,
+  "topology": {
+    "edges": 53762,
+    "min_degree": 6,
+    "max_degree": 7,
+    "mean_degree": 6.998437906795106,
+    "reverse_max_degree": 7,
+    "forward_padding_ratio": 1.0002232059819203,
+    "reverse_padding_ratio": 1.0002232059819203
+  },
+  "setup": {
+    "topology_seconds": 0.6670407999772578,
+    "upload_seconds": 0.16943310014903545,
+    "compile_warmup_tune_seconds": 1.143987099872902
+  },
+  "timing_scope": "synchronized host wall time for uploaded fixed-shape warmed TinyJit; excludes topology, transfers, compilation, oracles",
+  "tuning": {
+    "selected": "split",
+    "median_ms": {
+      "packed": 1.0056500000000002,
+      "split": 0.80445
+    },
+    "records": {
+      "packed": {
+        "median_ms": 1.0056500000000002,
+        "minimum_ms": 0.9821,
+        "maximum_ms": 1.1327,
+        "samples_ms": [
+          1.0126,
+          1.0057,
+          1.1291,
+          1.0308,
+          1.0111,
+          1.0051,
+          1.0056,
+          0.9994,
+          1.0863,
+          1.0333,
+          1.0831,
+          1.0184,
+          1.0003,
+          0.9889,
+          0.9928,
+          0.9899,
+          1.092,
+          1.0063,
+          0.9917,
+          0.9957,
+          1.0761,
+          1.012,
+          0.9942,
+          0.9846,
+          0.986,
+          0.9821,
+          0.9874,
+          0.9898,
+          1.1327,
+          1.0062
+        ]
+      },
+      "split": {
+        "median_ms": 0.80445,
+        "minimum_ms": 0.7873,
+        "maximum_ms": 1.0589,
+        "samples_ms": [
+          0.7963,
+          0.7883,
+          0.8001,
+          1.0589,
+          1.0228,
+          0.8915,
+          0.9332,
+          0.884,
+          0.8114,
+          0.9665,
+          0.846,
+          0.801,
+          0.798,
+          0.7934,
+          0.7944,
+          0.8077,
+          0.7873,
+          0.801,
+          0.8028,
+          0.8896,
+          0.8077,
+          0.8004,
+          0.8038,
+          0.8855,
+          0.8325,
+          0.8018,
+          0.7995,
+          0.8046,
+          0.8052,
+          0.8043
+        ]
+      }
+    },
+    "iterations": 30,
+    "warmup": 5,
+    "device": "CUDA",
+    "input_shape": [
+      1,
+      7682,
+      16
+    ],
+    "dtype": "dtypes.float"
+  },
+  "oracle": {
+    "all_passed": true,
+    "rows": 7682,
+    "execution": "actual retained timed runner; original and changed input replay",
+    "maximum_absolute_error": {
+      "packed": {
+        "original": 7.473573466754146e-07,
+        "changed_input": 4.1449413634708776e-07
+      },
+      "split": {
+        "original": 7.680426756806469e-07,
+        "changed_input": 4.5905559831194154e-07
+      }
+    }
+  },
+  "source_sha256": {
+    "src/native/hierarchy.rs": "d7932007aae44f162121934251af7cd56c51c4aa71bca0f2c278815e7daaf587",
+    "src/bin/mbd.rs": "ab0975ab575c77f4494813bf15ccb4d1047567cddccdc23a7aeb1e80df573429",
+    "gpu/catalan_dggs_gpu/topology.py": "6dbd4678d11760f3a1d8303317b661e5fb7800dc9316faa5b6d65bdfceea44a7",
+    "gpu/catalan_dggs_gpu/operators.py": "823472bc17c8cadf3061afb46303a04c777250ce1a98253595d00c4efa390ecb",
+    "gpu/catalan_dggs_gpu/multiscale.py": "b61dd66ccf7dc5919ff951c3fb2977a7362f825bdf65d869bd50c19d22752544",
+    "gpu/catalan_dggs_gpu/execution.py": "0e9d21642f513440a207923094202ea3ea8242544d285529c1778e1d132a3266",
+    "gpu/catalan_dggs_gpu/reference_operators.py": "6b905e68305e34f4230fb95a1e36dd1e945f94d1743baaa032390234f5f8bb7f",
+    "gpu/catalan_dggs_gpu/operator_benchmark.py": "87bb50966192634514410edb7437e8e317e365019ac3f050d0e5533c6536fbdf"
+  }
+}

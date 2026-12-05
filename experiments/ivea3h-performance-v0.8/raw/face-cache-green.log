@@ -1,0 +1,14 @@
+   Compiling catalan-dggs v0.5.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.17s
+     Running unittests src\lib.rs (target/performance-check\debug\deps\catalan_dggs-b4cda700d5b1c9ef.exe)
+
+running 6 tests
+test hex_metric::face_cache_tests::repeated_boundary_reuses_every_validated_face ... ok
+test hex_metric::face_cache_tests::face_cache_keys_include_resolution ... ok
+test hex_metric::face_cache_tests::invalid_delaunay_face_is_rejected_again_without_caching_failure ... ok
+test hex_metric::face_cache_tests::zero_and_tiny_site_budgets_preserve_historical_error_behavior ... ok
+test hex_metric::face_cache_tests::saturated_or_disabled_face_cache_recomputes_without_resource_rejection ... ok
+test hex_metric::face_cache_tests::cached_boundary_center_margin_and_area_bits_match_historical_all_apertures ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.04s
+

@@ -1,0 +1,100 @@
+{
+  "implementation": "catalan-dggs-gpu",
+  "version": "0.5.0",
+  "tinygrad": "0.14.0",
+  "numpy": "2.2.6",
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "device": "CUDA",
+  "renderer": "PTXRenderer",
+  "architecture": "unknown",
+  "nvidia_smi": "NVIDIA RTX A2000 8GB Laptop GPU, 8192 MiB, 573.57, 8.6",
+  "grid": {
+    "configuration": "8ffdaab2d9e0dc1a56e63f39ced906570ea42b60744af448f615f7b2d07cc811",
+    "level": 7,
+    "aperture": 3,
+    "paper_refinements": 0
+  },
+  "shape": {
+    "batch": 1,
+    "input_cells": 65612,
+    "output_cells": 65612,
+    "in_channels": 32,
+    "out_channels": 32
+  },
+  "mode": "directional",
+  "depthwise": true,
+  "dtype": "float16",
+  "accumulation_output": "float32",
+  "beam": 0,
+  "seed": 5,
+  "setup": {
+    "topology_seconds": 1.32040199986659,
+    "layer_upload_seconds": 0.030329599976539612,
+    "compile_warmup_tuning_seconds": 1.2571487000677735
+  },
+  "timing_scope": "synchronized host wall time; uploaded inputs and warmed TinyJit; excludes topology/transfers/compilation",
+  "tuning": {
+    "selected": "fused",
+    "median_ms": {
+      "fused": 1.85585
+    },
+    "records": {
+      "fused": {
+        "median_ms": 1.85585,
+        "minimum_ms": 1.6755,
+        "maximum_ms": 2.4543,
+        "samples_ms": [
+          1.7092,
+          1.6937,
+          1.6971,
+          1.6763,
+          1.6761,
+          1.6755,
+          1.6769,
+          1.682,
+          1.7871,
+          2.4543,
+          2.336,
+          2.0862,
+          1.9524,
+          1.9331,
+          1.8856,
+          1.929,
+          1.9246,
+          1.9323,
+          1.9122,
+          1.9702,
+          1.9013,
+          1.8651,
+          1.8438,
+          2.0149,
+          1.8327,
+          1.8389,
+          1.8388,
+          1.841,
+          1.8466,
+          1.9226
+        ]
+      }
+    },
+    "iterations": 30,
+    "warmup": 5,
+    "device": "CUDA",
+    "input_shape": [
+      1,
+      65612,
+      32
+    ],
+    "dtype": "dtypes.half"
+  },
+  "output_cells_per_second": 35354150.38930948,
+  "oracle": {
+    "sampled_output_rows": 128,
+    "execution": "retained warmed timed candidate replay under original BEAM context",
+    "maximum_absolute_error": {
+      "fused": 4.889443516731262e-08
+    },
+    "all_passed": true
+  }
+}

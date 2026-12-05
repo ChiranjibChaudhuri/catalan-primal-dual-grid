@@ -1,0 +1,596 @@
+{
+  "schema": "paper-study-source-v1",
+  "dataset_url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr",
+  "data_guide_url": "https://weatherbench2.readthedocs.io/en/latest/data-guide.html",
+  "protocol_sha256": "ca20e669fabbafce5d7b162ac0cbeacdc4272cd36cacdce69637b80eaf9f2907",
+  "objects": [
+    {
+      "key": ".zmetadata",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/.zmetadata",
+      "bytes": 57929,
+      "retrieved_utc": "2026-10-30T07:52:35.755506+00:00",
+      "sha256": "2a8290ef10bc7bebaa895bc17f42e305cdd004bdf9a0d92e0adae2cf39ba970d"
+    },
+    {
+      "key": "2m_temperature/832.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/832.0.0",
+      "bytes": 578731,
+      "retrieved_utc": "2026-10-30T07:52:37.784793+00:00",
+      "sha256": "9b9ab7e2adbde9aabdd3994c841c97933b1c987c9f2ff0c0dcf0444d09ffa6ba"
+    },
+    {
+      "key": "2m_temperature/833.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/833.0.0",
+      "bytes": 578883,
+      "retrieved_utc": "2026-10-30T07:52:37.829514+00:00",
+      "sha256": "820140a13ffb586bd726eac47a32389e4a0fc6dff1b7a858f1e126eec4d83819"
+    },
+    {
+      "key": "2m_temperature/834.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/834.0.0",
+      "bytes": 580406,
+      "retrieved_utc": "2026-10-30T07:52:37.775821+00:00",
+      "sha256": "db4eb55b4a8b7b715dfb69104f7e2a2fc54762b2790360a1dc9239fc9ab4ca43"
+    },
+    {
+      "key": "2m_temperature/835.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/835.0.0",
+      "bytes": 581318,
+      "retrieved_utc": "2026-10-30T07:52:37.825887+00:00",
+      "sha256": "7736a26d902acf31a2813f4778cac2b2e38e6388a14b8c9dce1dadb2c2521ca3"
+    },
+    {
+      "key": "2m_temperature/836.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/836.0.0",
+      "bytes": 581542,
+      "retrieved_utc": "2026-10-30T07:52:37.788103+00:00",
+      "sha256": "08df23d43a9336fd12a6681d547767e8f9690d1663fb2a90c41755c7666f3924"
+    },
+    {
+      "key": "2m_temperature/837.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/837.0.0",
+      "bytes": 580206,
+      "retrieved_utc": "2026-10-30T07:52:37.818845+00:00",
+      "sha256": "9a9ae70ea1cb93553b19fd98f8da860709443e3e63d15ef0cea2d8506ad3d45d"
+    },
+    {
+      "key": "2m_temperature/838.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/838.0.0",
+      "bytes": 579457,
+      "retrieved_utc": "2026-10-30T07:52:37.784510+00:00",
+      "sha256": "3a6152fab992e60913f9136673cd67b63bc7c73440e51b6c1be31e5d18c69877"
+    },
+    {
+      "key": "2m_temperature/839.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/839.0.0",
+      "bytes": 578435,
+      "retrieved_utc": "2026-10-30T07:52:37.825276+00:00",
+      "sha256": "639195e3594d46dc47520b50ff59aca2596eef993c95743cb033824aae9dca8b"
+    },
+    {
+      "key": "2m_temperature/840.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/840.0.0",
+      "bytes": 578557,
+      "retrieved_utc": "2026-10-30T07:52:38.236896+00:00",
+      "sha256": "f9138139c95edb7c732f4f2f39780db1fd9e923f8cc5b3178b86e284ff6e00e9"
+    },
+    {
+      "key": "2m_temperature/841.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/841.0.0",
+      "bytes": 575946,
+      "retrieved_utc": "2026-10-30T07:52:38.241260+00:00",
+      "sha256": "ac65fb8447ef3005cdee6bad7244ebbd19f88e156208babe1e0a5f47436f3722"
+    },
+    {
+      "key": "2m_temperature/842.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/842.0.0",
+      "bytes": 577873,
+      "retrieved_utc": "2026-10-30T07:52:38.237261+00:00",
+      "sha256": "38c8faf7212298f3e651100c884115857ef2a7f413da614533fade6d470d0806"
+    },
+    {
+      "key": "2m_temperature/843.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/843.0.0",
+      "bytes": 579154,
+      "retrieved_utc": "2026-10-30T07:52:38.257442+00:00",
+      "sha256": "1a7bf3f779e5422717dcab5104b37b081c1c6c41a2b2f07028c0ebf4868b7de0"
+    },
+    {
+      "key": "2m_temperature/844.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/844.0.0",
+      "bytes": 579809,
+      "retrieved_utc": "2026-10-30T07:52:38.291892+00:00",
+      "sha256": "da900ca3f39120eab287964921f90536448bac1545b98a507d9beef2cb2d07e7"
+    },
+    {
+      "key": "2m_temperature/845.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/845.0.0",
+      "bytes": 580544,
+      "retrieved_utc": "2026-10-30T07:52:38.289069+00:00",
+      "sha256": "c841753b93759b1a1e914005aa94b5c2923ae6e704f4832f780b365045736d78"
+    },
+    {
+      "key": "2m_temperature/846.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/846.0.0",
+      "bytes": 579830,
+      "retrieved_utc": "2026-10-30T07:52:38.291651+00:00",
+      "sha256": "145285a0570c386d2582412d350828f250b4f67bee662898ecddd70dab1606fa"
+    },
+    {
+      "key": "2m_temperature/847.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/847.0.0",
+      "bytes": 578672,
+      "retrieved_utc": "2026-10-30T07:52:38.272204+00:00",
+      "sha256": "6ca7eb545e5e1a4f84780d136e4597429a33e3f17ad1e9487c963b3e4c8c23c9"
+    },
+    {
+      "key": "2m_temperature/848.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/848.0.0",
+      "bytes": 580225,
+      "retrieved_utc": "2026-10-30T07:52:38.679481+00:00",
+      "sha256": "d21de61dfa66c64fe4de0d0fb78c393fad447c7dabfaaeda14d68b81c5d3c1fc"
+    },
+    {
+      "key": "2m_temperature/849.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/849.0.0",
+      "bytes": 581155,
+      "retrieved_utc": "2026-10-30T07:52:38.659825+00:00",
+      "sha256": "9dbe891352388241eb419e57c60754d91e4455c00f01603cef3f56db8a4f2a26"
+    },
+    {
+      "key": "2m_temperature/850.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/850.0.0",
+      "bytes": 583559,
+      "retrieved_utc": "2026-10-30T07:52:38.723722+00:00",
+      "sha256": "2d53774e48ea9a2c832d940cf7cddd3bac86616552246ce804ec65c2c405597c"
+    },
+    {
+      "key": "2m_temperature/851.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/851.0.0",
+      "bytes": 581446,
+      "retrieved_utc": "2026-10-30T07:52:38.740467+00:00",
+      "sha256": "066cb862cdd022d41db2f4cbc4d665d10216c68731553571223bdd75f6c34e36"
+    },
+    {
+      "key": "2m_temperature/852.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/852.0.0",
+      "bytes": 579757,
+      "retrieved_utc": "2026-10-30T07:52:38.712695+00:00",
+      "sha256": "c94e70dcaa4ef9b9a7f670e09467fce723f0ddfde5723051b1076e1633066afa"
+    },
+    {
+      "key": "2m_temperature/853.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/853.0.0",
+      "bytes": 577265,
+      "retrieved_utc": "2026-10-30T07:52:38.723179+00:00",
+      "sha256": "f7ddba5e2acf99c2e362b2087476f0832ac179a8a771f050ffbd004d632670b0"
+    },
+    {
+      "key": "2m_temperature/854.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/854.0.0",
+      "bytes": 579303,
+      "retrieved_utc": "2026-10-30T07:52:38.728704+00:00",
+      "sha256": "eb7179a7a17df1fa25925cfd4c801f8246f4ce19673c90d530b87b97f58cc639"
+    },
+    {
+      "key": "2m_temperature/855.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/855.0.0",
+      "bytes": 577701,
+      "retrieved_utc": "2026-10-30T07:52:38.722289+00:00",
+      "sha256": "af0a69d77103a82dc0169d49250e1d301ee26cf22820dec62e3492fd922d9803"
+    },
+    {
+      "key": "2m_temperature/856.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/856.0.0",
+      "bytes": 575436,
+      "retrieved_utc": "2026-10-30T07:52:39.117912+00:00",
+      "sha256": "409dfecd4329a44c76b4ecbb7bea057d5e271c85b43c6001379830351029859d"
+    },
+    {
+      "key": "2m_temperature/857.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/857.0.0",
+      "bytes": 578155,
+      "retrieved_utc": "2026-10-30T07:52:39.117864+00:00",
+      "sha256": "3ebcc7455e04acc1b56d8e19b6bbf8024876f6dd73fc007903b7777cbbf3d304"
+    },
+    {
+      "key": "2m_temperature/858.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/858.0.0",
+      "bytes": 580368,
+      "retrieved_utc": "2026-10-30T07:52:39.200164+00:00",
+      "sha256": "b01b36b0494dcada88dbc4ca75bbb413c4cb9c7c6e3651b6da88c9faf1b62864"
+    },
+    {
+      "key": "2m_temperature/859.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/859.0.0",
+      "bytes": 581873,
+      "retrieved_utc": "2026-10-30T07:52:39.127524+00:00",
+      "sha256": "19642da321471c28074c3e05a5c3538137567e25651192e9ef7f1bf983e0cb33"
+    },
+    {
+      "key": "2m_temperature/860.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/860.0.0",
+      "bytes": 579849,
+      "retrieved_utc": "2026-10-30T07:52:39.166191+00:00",
+      "sha256": "917d75fe2b06d1332eaa4582ef4b95d39e066433a0e657184af32583477eb222"
+    },
+    {
+      "key": "2m_temperature/861.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/861.0.0",
+      "bytes": 578886,
+      "retrieved_utc": "2026-10-30T07:52:39.154381+00:00",
+      "sha256": "6bc4078686f8cfa0fdcce294a6510999074f6cb14cacbd17ebc04132dd9b8ab4"
+    },
+    {
+      "key": "2m_temperature/862.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/862.0.0",
+      "bytes": 578678,
+      "retrieved_utc": "2026-10-30T07:52:39.154440+00:00",
+      "sha256": "acc9514c8ad062f17facccad4d292b5574debc659b7c639091123d3def8fedfc"
+    },
+    {
+      "key": "2m_temperature/863.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/863.0.0",
+      "bytes": 581226,
+      "retrieved_utc": "2026-10-30T07:52:39.143786+00:00",
+      "sha256": "ef7176d7b04e045ef247c8e935aedbb218ff96010475fedb1efd1d849eac6c7f"
+    },
+    {
+      "key": "2m_temperature/864.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/864.0.0",
+      "bytes": 582245,
+      "retrieved_utc": "2026-10-30T07:52:39.523302+00:00",
+      "sha256": "bb89c71985e0af13664b551b02df8ae3b6d67d59fd563b62ea03482719740887"
+    },
+    {
+      "key": "2m_temperature/865.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/865.0.0",
+      "bytes": 581905,
+      "retrieved_utc": "2026-10-30T07:52:39.542965+00:00",
+      "sha256": "d0a7e23d85db8d8f5e0512db24f0596a4f147cb385aaaf0e264cd8f0a5915d8a"
+    },
+    {
+      "key": "2m_temperature/866.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/866.0.0",
+      "bytes": 581744,
+      "retrieved_utc": "2026-10-30T07:52:39.555503+00:00",
+      "sha256": "eebba6021c4730cac48fd698a554e46e98e579ca3b03bf1477548ca0537f0952"
+    },
+    {
+      "key": "2m_temperature/867.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/867.0.0",
+      "bytes": 580589,
+      "retrieved_utc": "2026-10-30T07:52:39.583748+00:00",
+      "sha256": "b69882b2338187190d60c93fcd7582ddc5416dec2d4588889da1ab422028e822"
+    },
+    {
+      "key": "2m_temperature/868.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/868.0.0",
+      "bytes": 578632,
+      "retrieved_utc": "2026-10-30T07:52:39.606007+00:00",
+      "sha256": "0c1ef98266030271250536e0da25a22d00b042789cc5fffd5993ce36ba33b1d8"
+    },
+    {
+      "key": "2m_temperature/869.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/869.0.0",
+      "bytes": 577803,
+      "retrieved_utc": "2026-10-30T07:52:39.605963+00:00",
+      "sha256": "7f34f969442f931470c15fbca4fb20b0eded6eea222200aba72cb4ba36e5718e"
+    },
+    {
+      "key": "2m_temperature/870.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/870.0.0",
+      "bytes": 577407,
+      "retrieved_utc": "2026-10-30T07:52:39.585430+00:00",
+      "sha256": "0b67184cf97e81fb30504943b7fe5f635346aa7515c4702fa13dfb2edfb28c7f"
+    },
+    {
+      "key": "2m_temperature/871.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/871.0.0",
+      "bytes": 576926,
+      "retrieved_utc": "2026-10-30T07:52:39.623659+00:00",
+      "sha256": "aeb8b41bc53eccf510714adc9cb6eaff30b95d14b2e606676e9f9edeb3e2411d"
+    },
+    {
+      "key": "2m_temperature/872.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/872.0.0",
+      "bytes": 578799,
+      "retrieved_utc": "2026-10-30T07:52:39.958448+00:00",
+      "sha256": "b2099152fb6bd829cd76c9584f76bed79c185cac9715fae09e5c7f9cb9e298a8"
+    },
+    {
+      "key": "2m_temperature/873.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/873.0.0",
+      "bytes": 580237,
+      "retrieved_utc": "2026-10-30T07:52:39.935629+00:00",
+      "sha256": "54bf714d4eb8275c3a9d8d09493d61e2cafc89a41b23c19b155bc02b2b377c32"
+    },
+    {
+      "key": "2m_temperature/874.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/874.0.0",
+      "bytes": 580755,
+      "retrieved_utc": "2026-10-30T07:52:39.993025+00:00",
+      "sha256": "4e1661b9a016ef27d18c0478a9583330b14a044752bd1c014325ee938aa5b808"
+    },
+    {
+      "key": "2m_temperature/875.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/875.0.0",
+      "bytes": 579767,
+      "retrieved_utc": "2026-10-30T07:52:40.067999+00:00",
+      "sha256": "1803171712c62df30f84d5fbea95e9e35fbe7831caf3093584cae53b30bf37ff"
+    },
+    {
+      "key": "2m_temperature/876.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/876.0.0",
+      "bytes": 578669,
+      "retrieved_utc": "2026-10-30T07:52:39.984122+00:00",
+      "sha256": "405cdb96b7451d793184147a1add57b987202200d3e662cf3ca7e260194450d3"
+    },
+    {
+      "key": "2m_temperature/877.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/877.0.0",
+      "bytes": 579670,
+      "retrieved_utc": "2026-10-30T07:52:40.084526+00:00",
+      "sha256": "e93ddc9cb13f0f6c9dcf120511c89b53cac833cd06656eb6ee7b02e2a6e9ce69"
+    },
+    {
+      "key": "2m_temperature/878.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/878.0.0",
+      "bytes": 582066,
+      "retrieved_utc": "2026-10-30T07:52:40.021406+00:00",
+      "sha256": "c83da34dba8635a972b234135bfb802b9ed79d6cf96eb1f974c1f742bb382a38"
+    },
+    {
+      "key": "2m_temperature/879.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/879.0.0",
+      "bytes": 582617,
+      "retrieved_utc": "2026-10-30T07:52:40.068535+00:00",
+      "sha256": "dbb091d7343023026b2226eddea57e9772700cb6c43a990f3be5b33c26841452"
+    },
+    {
+      "key": "2m_temperature/880.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/880.0.0",
+      "bytes": 582874,
+      "retrieved_utc": "2026-10-30T07:52:40.350700+00:00",
+      "sha256": "8ae3cfff75981e6fb55bf97dd7127433bde6f9dbd02ecae527a874a1dbeacbbe"
+    },
+    {
+      "key": "2m_temperature/881.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/881.0.0",
+      "bytes": 580181,
+      "retrieved_utc": "2026-10-30T07:52:40.395755+00:00",
+      "sha256": "9f00a9cdca0498680a38aac3077d75df54ffb36dcc3361574d277a6f3c575df6"
+    },
+    {
+      "key": "2m_temperature/882.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/882.0.0",
+      "bytes": 578756,
+      "retrieved_utc": "2026-10-30T07:52:40.420416+00:00",
+      "sha256": "59743922d2ba773a6c40e8b8f53a9629527136e0ef0d1fd16bc70b63f4045d5b"
+    },
+    {
+      "key": "2m_temperature/883.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/883.0.0",
+      "bytes": 578215,
+      "retrieved_utc": "2026-10-30T07:52:40.422695+00:00",
+      "sha256": "011dca512eb5b9ceab83dc2f3d369d58c46aa547ec953735814cda42edc754e4"
+    },
+    {
+      "key": "2m_temperature/884.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/884.0.0",
+      "bytes": 579095,
+      "retrieved_utc": "2026-10-30T07:52:40.420286+00:00",
+      "sha256": "e32f41a6fa02f40a87ec3317f4ad9cb60ee2041172ee8f87ca3a32ceb6d200ff"
+    },
+    {
+      "key": "2m_temperature/885.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/885.0.0",
+      "bytes": 575699,
+      "retrieved_utc": "2026-10-30T07:52:40.460571+00:00",
+      "sha256": "1b4f128ae4ab83c559a77d245664908db4ab9c27e2c3927eb0f865d1c58ba717"
+    },
+    {
+      "key": "2m_temperature/886.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/886.0.0",
+      "bytes": 576917,
+      "retrieved_utc": "2026-10-30T07:52:40.509941+00:00",
+      "sha256": "1d7282e0014a15b7d1045c9fa622d6cd807be363e5d1b760a3702fbfcdc2b27f"
+    },
+    {
+      "key": "2m_temperature/887.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/887.0.0",
+      "bytes": 578877,
+      "retrieved_utc": "2026-10-30T07:52:40.505710+00:00",
+      "sha256": "2f30145ef7bb2a4a735a370a2f77076e07ad6b6b9c9a577e180f58a0c0b758bd"
+    },
+    {
+      "key": "2m_temperature/888.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/888.0.0",
+      "bytes": 581574,
+      "retrieved_utc": "2026-10-30T07:52:40.797279+00:00",
+      "sha256": "d68e8e1eac3c672141be093af25236cbe350d5c1e73f3fe4e813656e55669791"
+    },
+    {
+      "key": "2m_temperature/889.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/889.0.0",
+      "bytes": 582089,
+      "retrieved_utc": "2026-10-30T07:52:40.844099+00:00",
+      "sha256": "d2b9f5fe7b7eb1d0c6893744b8a6827d4338f0dbe0f2518fad13811d3a8dcdc0"
+    },
+    {
+      "key": "2m_temperature/890.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/890.0.0",
+      "bytes": 579115,
+      "retrieved_utc": "2026-10-30T07:52:40.886277+00:00",
+      "sha256": "e04019b9a6ba4e9573ebee32392d710aeed8ed3e456a89688907600bfacdc59e"
+    },
+    {
+      "key": "2m_temperature/891.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/891.0.0",
+      "bytes": 578089,
+      "retrieved_utc": "2026-10-30T07:52:40.882338+00:00",
+      "sha256": "af410b32e16bef88d7732c5a4db8b1701ce3b380f8ee25b52a7fc8f9b1f45ae1"
+    },
+    {
+      "key": "2m_temperature/892.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/892.0.0",
+      "bytes": 579243,
+      "retrieved_utc": "2026-10-30T07:52:40.910837+00:00",
+      "sha256": "ee13027e459bf1abc8db7d216a74854961b7970bd58ef20e66d4783dc571ad31"
+    },
+    {
+      "key": "2m_temperature/893.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/893.0.0",
+      "bytes": 580193,
+      "retrieved_utc": "2026-10-30T07:52:40.952903+00:00",
+      "sha256": "4446308b6e63aa1cfc2a802cfe24de4b6b4dcf1bce9338a7bf1c127dd09a8f20"
+    },
+    {
+      "key": "2m_temperature/894.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/894.0.0",
+      "bytes": 581411,
+      "retrieved_utc": "2026-10-30T07:52:40.940312+00:00",
+      "sha256": "9da267df1465b487b3dfbfd84125a4b56d3087f3f3a8096c9e153bf47df94054"
+    },
+    {
+      "key": "2m_temperature/895.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/895.0.0",
+      "bytes": 580991,
+      "retrieved_utc": "2026-10-30T07:52:40.956264+00:00",
+      "sha256": "49b6e1aa79c5b4671b050e2c25857915f88fc44b38593be421744fa6527a15a3"
+    },
+    {
+      "key": "2m_temperature/896.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/896.0.0",
+      "bytes": 579640,
+      "retrieved_utc": "2026-10-30T07:52:41.263433+00:00",
+      "sha256": "52906a622bfcf07013b4e940bd0501a36ef9648114b8d272f29149d46502d5a2"
+    },
+    {
+      "key": "2m_temperature/897.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/897.0.0",
+      "bytes": 577273,
+      "retrieved_utc": "2026-10-30T07:52:41.306432+00:00",
+      "sha256": "e54a15d8796f8b2ba8a120afe552d348dc512e77ef2eade7cf267a68b9219a2e"
+    },
+    {
+      "key": "2m_temperature/898.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/898.0.0",
+      "bytes": 578904,
+      "retrieved_utc": "2026-10-30T07:52:41.298326+00:00",
+      "sha256": "0e5804532bef64be6ab78527764d646a5e4940a96261a71632a1aed6a4fd193e"
+    },
+    {
+      "key": "2m_temperature/899.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/899.0.0",
+      "bytes": 576899,
+      "retrieved_utc": "2026-10-30T07:52:41.306588+00:00",
+      "sha256": "cfa21f124fd5f09bb338ff47b14d12500eb17aeff38a8e389ca3589a9381950f"
+    },
+    {
+      "key": "2m_temperature/900.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/900.0.0",
+      "bytes": 576600,
+      "retrieved_utc": "2026-10-30T07:52:41.339983+00:00",
+      "sha256": "2480bf70c6e4d4c946705652cae0edb46ac220d8f701c944165221fbe8a8cd89"
+    },
+    {
+      "key": "2m_temperature/901.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/901.0.0",
+      "bytes": 579098,
+      "retrieved_utc": "2026-10-30T07:52:41.396358+00:00",
+      "sha256": "73f2970c8557cc72547d09afffee453bb1e6db8402a4ef9d27712a38b1e98afd"
+    },
+    {
+      "key": "2m_temperature/902.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/902.0.0",
+      "bytes": 580251,
+      "retrieved_utc": "2026-10-30T07:52:41.405209+00:00",
+      "sha256": "404a812f4568ec7c3328a7cc421ed9e5b3d7a202ea4383226a4b4fe9d402f99a"
+    },
+    {
+      "key": "2m_temperature/903.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/903.0.0",
+      "bytes": 583291,
+      "retrieved_utc": "2026-10-30T07:52:41.415421+00:00",
+      "sha256": "bd5a707661c75c7579339e4de42852a8b390644456508f8f27b96af348bda751"
+    },
+    {
+      "key": "2m_temperature/904.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/904.0.0",
+      "bytes": 581714,
+      "retrieved_utc": "2026-10-30T07:52:41.753220+00:00",
+      "sha256": "75d6561a36ffc2acbb36cb207f767c7920f3706bc4ff550da0472c3fb54afa50"
+    },
+    {
+      "key": "2m_temperature/905.0.0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/2m_temperature/905.0.0",
+      "bytes": 578228,
+      "retrieved_utc": "2026-10-30T07:52:41.756364+00:00",
+      "sha256": "f1df5d2239c9733ecf518c8132b1ab53d98938431fb01a7329744196cfc690ac"
+    },
+    {
+      "key": "latitude/0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/latitude/0",
+      "bytes": 169,
+      "retrieved_utc": "2026-10-30T07:52:36.353471+00:00",
+      "sha256": "886ed4a4c20c1cbd44df758c399e73e893a977ce3c30a1f9776899eae738cc43"
+    },
+    {
+      "key": "longitude/0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/longitude/0",
+      "bytes": 192,
+      "retrieved_utc": "2026-10-30T07:52:36.002254+00:00",
+      "sha256": "e1924d9c72175fe942ae9aa0caea8c8f48962c8c855b056400c0f32391a54a94"
+    },
+    {
+      "key": "time/0",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/time/0",
+      "bytes": 3326,
+      "retrieved_utc": "2026-10-30T07:52:36.599767+00:00",
+      "sha256": "1838eebc89cec7d018e25215f8a0bc43f93b3b47df3637c124d9ce526adeed50"
+    },
+    {
+      "key": "time/1",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/time/1",
+      "bytes": 3371,
+      "retrieved_utc": "2026-10-30T07:52:36.878209+00:00",
+      "sha256": "1df1226d2d97def41ff5c8d7a2d66a14357b59d5bdbbebaf78d1058611496b66"
+    },
+    {
+      "key": "time/2",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/time/2",
+      "bytes": 3076,
+      "retrieved_utc": "2026-10-30T07:52:37.078058+00:00",
+      "sha256": "144496380ec38d79dad21e92ab76b02e5395b34ffdc16ed820ede23a430f05b1"
+    },
+    {
+      "key": "time/3",
+      "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/1959-2023_01_10-6h-64x32_equiangular_conservative.zarr/time/3",
+      "bytes": 3374,
+      "retrieved_utc": "2026-10-30T07:52:37.345347+00:00",
+      "sha256": "a7f6e4cac0dc83bb0426d1dcc31bc5b1d369d3a0e3380e30b7d8ca7c58ba8000"
+    }
+  ],
+  "implementation_sha256": {
+    "application_data.py": "d6f420451b1bd10e117a4d97158d4b6ed11957a0d0395019aa6f850a160c773b",
+    "prepare_application.py": "63d68ebfa07683239ffa176867605906686dc18380c4e2a420d257cf35a0cc7c",
+    "train_application.py": "215a70fc071aa3507fb85ba90c2f8a726b81a3fd6bddc573fa04855fc15f7696",
+    "test_application.py": "93bcd08520883cee58d236a51b7bfd0013197ac58004893555ad0b6b10e6688b"
+  },
+  "completed_fit_execution_implementation_sha256": {
+    "application_data.py": "d6f420451b1bd10e117a4d97158d4b6ed11957a0d0395019aa6f850a160c773b",
+    "prepare_application.py": "63d68ebfa07683239ffa176867605906686dc18380c4e2a420d257cf35a0cc7c",
+    "train_application.py": "47555e9db70969564719dd56575b29289fad2fb9069f8feadb101b5c8b85ee15",
+    "test_application.py": "bdf7e1b1ee3b05fe2381b14cf782264ce6fd14b3402d5303edf2e7438025c335"
+  },
+  "diagnostic_artifact_sha256": {
+    "captured-module-load-failure.json": "bec120d8f608ea1fc32280974406307f600aa3c9c3a38615aab5d2464dfa6237",
+    "fresh-context-replay.json": "a0b51439f3f230c6805ae9242e5e5818c3cb952c73abc4589ef96aa992f929bb",
+    "memory-failure-module.ptx": "7611945279a06c5fade83ce2fd46af1f0148f2af2d884dc768df77d6357e1bfe",
+    "replay_failed_module.py": "4282125335a68a48148f6b1bce930bf5021b3e6c2e40cdd69df328de66e7b1a8",
+    "resource-failure-summary.json": "19111b865e8511e6799e494b9aeaaf3188c0722dd846cf9a0d9934984226d5d7",
+    "train_application.pre-cache-release.py": "47555e9db70969564719dd56575b29289fad2fb9069f8feadb101b5c8b85ee15",
+    "artifact-audit.json": "4269934f86a84d63abb939a2c4073b09a2d019fc0c4ec6c84d4164db6cff678d"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "all_artifact_checks_passed": true,
+  "measurement_sources_unchanged": true,
+  "figures": [
+    {
+      "name": "fig1_defect_scaling",
+      "width_mm": 183.00000559488933,
+      "minimum_font_pt": 7.0,
+      "vector": true,
+      "pdf_sha256": "cdad15a1950025ead80d1279ccf0c13b3a6e5315093f01128d3b8e077ea3f506"
+    },
+    {
+      "name": "fig2_complete_area_tails",
+      "width_mm": 183.00000559488933,
+      "minimum_font_pt": 5.599999904632568,
+      "vector": true,
+      "pdf_sha256": "195fd44f965098601dd7fec2a6ae4e26fe71cf46e1cbc756632832bcce732db5"
+    },
+    {
+      "name": "fig3_population_and_sample_cv",
+      "width_mm": 183.00000559488933,
+      "minimum_font_pt": 7.0,
+      "vector": true,
+      "pdf_sha256": "ef804428f1929ed271a818c7615f14d72e098912d3e326af0d3cce9d081ef11c"
+    },
+    {
+      "name": "fig4_defect_geometry",
+      "width_mm": 183.00000559488933,
+      "minimum_font_pt": 7.0,
+      "vector": true,
+      "pdf_sha256": "dce236f503cebff935e162ae8afe06893fa3da3d9fcd4c444f382daef1b56264"
+    }
+  ],
+  "all_features_tests_passed": 117,
+  "ignored_stress_in_main_suite": 1,
+  "documentation_test_passed": true,
+  "explicit_release_stress_passed": true,
+  "independent_release_probes": 4800,
+  "independent_arbitrary_direction_probes": 240,
+  "style_validator_false_positive_notes": [
+    "AP-0 whitespace-sensitive DIVERGING check conflicts with the prescribed verbatim block; palette values manually verified.",
+    "AP-4 does not recognize these explicit external bbox_to_anchor legends; inspected visually.",
+    "AP-6 bar/box heuristic is inapplicable to full-population tail curves and descriptive seed ranges.",
+    "CL-2 does not parse 183/25.4; all actual vector widths independently checked above."
+  ],
+  "manual_visual_review": "All four PNG previews inspected; geometry view and all captions checked; shortened tail ylabel to avoid overflow. Quantitative panels distinguish complete populations from samples."
+}

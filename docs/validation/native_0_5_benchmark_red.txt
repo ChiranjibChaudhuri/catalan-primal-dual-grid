@@ -1,0 +1,15 @@
+test_benchmark_validates_timed_replays_rather_than_fresh_runners (test_convolution.ConvolutionTests.test_benchmark_validates_timed_replays_rather_than_fresh_runners) ... FAIL
+
+======================================================================
+FAIL: test_benchmark_validates_timed_replays_rather_than_fresh_runners (test_convolution.ConvolutionTests.test_benchmark_validates_timed_replays_rather_than_fresh_runners)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 230, in test_benchmark_validates_timed_replays_rather_than_fresh_runners
+    with self.assertRaises(AssertionError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+AssertionError: AssertionError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 5.215s
+
+FAILED (failures=1)

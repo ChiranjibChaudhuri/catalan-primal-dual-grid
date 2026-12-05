@@ -1,0 +1,19 @@
+{
+  "device": "CUDA",
+  "cells": 812,
+  "pentagons": 12,
+  "losses": [
+    0.42949703335762024,
+    0.41848301887512207,
+    0.40779590606689453,
+    0.3974255621433258,
+    0.38736265897750854
+  ],
+  "selected_strategy": "split",
+  "median_ms": {
+    "packed": 0.4017,
+    "split": 0.2875
+  },
+  "maximum_absolute_error": 2.959676312919157e-07,
+  "all_passed": true
+}

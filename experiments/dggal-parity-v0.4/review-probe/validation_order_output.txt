@@ -1,0 +1,4 @@
+late-property nested payload without geometry: Err(Parameter("invalid or unsupported native DGGS-JSON tensor"))
+control valid payload needs geometry: Err(Hex(ResourceLimit))
+aggregate input budget before geometry: Err(ResourceLimit)
+selected-input pregeometry checks PASS

@@ -1,0 +1,93 @@
+{
+  "depths": [
+    1
+  ],
+  "dggrs": "urn:samavati-mbd:1:8ffdaab2d9e0dc1a56e63f39ced906570ea42b60744af448f615f7b2d07cc811",
+  "dimensions": [
+    {
+      "grid": {
+        "cellsCount": 2,
+        "coordinates": [
+          0,
+          1
+        ]
+      },
+      "interval": [
+        0,
+        1
+      ],
+      "name": "time"
+    },
+    {
+      "grid": {
+        "cellsCount": 3,
+        "coordinates": [
+          "r",
+          "g",
+          "b"
+        ]
+      },
+      "interval": [
+        "r",
+        "b"
+      ],
+      "name": "band"
+    }
+  ],
+  "nativeOrder": "a3-vertex-v1",
+  "nativeTensorOrder": "subzone-major-dimensions-last-fastest-v1",
+  "values": {
+    "signal": [
+      {
+        "data": [
+          0,
+          1,
+          2,
+          10,
+          11,
+          12,
+          100,
+          101,
+          102,
+          110,
+          111,
+          112,
+          200,
+          201,
+          202,
+          210,
+          211,
+          212,
+          300,
+          301,
+          302,
+          310,
+          311,
+          312,
+          400,
+          401,
+          402,
+          410,
+          411,
+          412,
+          500,
+          501,
+          502,
+          510,
+          511,
+          512
+        ],
+        "depth": 1,
+        "shape": {
+          "count": 36,
+          "dimensions": {
+            "band": 3,
+            "time": 2
+          },
+          "subZones": 6
+        }
+      }
+    ]
+  },
+  "zoneId": "mbd1.8ffdaab2d9e0dc1a56e63f39ced906570ea42b60744af448f615f7b2d07cc811.h.0.0"
+}

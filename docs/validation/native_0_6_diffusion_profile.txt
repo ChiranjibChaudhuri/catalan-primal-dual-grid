@@ -1,0 +1,4 @@
+*** CUDA       1 batched 2                                      arg  1 mem   0.05 GB tm    487.42us/     0.49ms (     57 GFLOPS  152|181    GB/s)
+TOTAL float16 ops 27948416 memory 74264992 seconds 0.00048742398619651796
+*** CUDA       1 batched 2                                      arg  1 mem   0.09 GB tm    518.14us/     0.52ms (     54 GFLOPS  148|201    GB/s)
+TOTAL float32 ops 27948416 memory 76570016 seconds 0.0005181440114974976

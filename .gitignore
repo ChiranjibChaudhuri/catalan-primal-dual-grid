@@ -1,0 +1,15 @@
+target/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+/tmp/
+*.aux
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz

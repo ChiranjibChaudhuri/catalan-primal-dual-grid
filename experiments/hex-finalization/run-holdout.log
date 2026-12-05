@@ -1,0 +1,32 @@
+    Finished `release` profile [optimized] target(s) in 0.12s
+     Running `target\release\examples\hex_research_experiment.exe experiments/hex-finalization holdout`
+intrinsic-k1-a3-w0 n=122 cv=0.0319302 min=0.9080788 max=1.0270319 invalid=0
+intrinsic-k1-a3-w1 n=362 cv=0.0417319 min=0.7983362 max=1.0298866 invalid=0
+intrinsic-k1-a3-w2 n=1082 cv=0.0294158 min=0.8923160 max=1.0545727 invalid=0
+intrinsic-k1-a3-w3 n=3242 cv=0.0332494 min=0.7733193 max=1.0603390 invalid=0
+intrinsic-k1-a3-w4 n=9722 cv=0.0340675 min=0.8769441 max=1.0622873 invalid=0
+intrinsic-k1-a4-w0 n=122 cv=0.0319302 min=0.9080788 max=1.0270319 invalid=0
+intrinsic-k1-a4-w1 n=482 cv=0.0276060 min=0.9006388 max=1.0266418 invalid=0
+intrinsic-k1-a4-w2 n=1922 cv=0.0309797 min=0.8871043 max=1.0548517 invalid=0
+intrinsic-k1-a4-w3 n=7682 cv=0.0337491 min=0.8780400 max=1.0620587 invalid=0
+intrinsic-k1-a7-w0 n=122 cv=0.0319302 min=0.9080788 max=1.0270319 invalid=0
+intrinsic-k1-a7-w1 n=842 cv=0.0347634 min=0.8022943 max=1.0327026 invalid=0
+intrinsic-k1-a7-w2 n=5882 cv=0.0335923 min=0.7783693 max=1.0614054 invalid=0
+intrinsic-k1-a13-w0 n=122 cv=0.0319302 min=0.9080788 max=1.0270319 invalid=0
+intrinsic-k1-a13-w1 n=1562 cv=0.0324377 min=0.8134983 max=1.0451146 invalid=0
+intrinsic-k1-a13-w2 n=20282 cv=0.0346053 min=0.7645039 max=1.0629187 invalid=0
+intrinsic-k3-a3-w0 n=1922 cv=0.0092006 min=0.8915223 max=1.0057379 invalid=0
+intrinsic-k3-a3-w1 n=5762 cv=0.0115590 min=0.7783590 max=1.0044042 invalid=0
+intrinsic-k3-a3-w2 n=17282 cv=0.0089139 min=0.8905473 max=1.0347287 invalid=0
+intrinsic-k3-a3-w3 n=51842 cv=0.0101783 min=0.7768297 max=1.0350733 invalid=0
+intrinsic-k3-a3-w4 n=155522 cv=0.0108839 min=0.8895921 max=1.0351888 invalid=0
+intrinsic-k3-a4-w0 n=1922 cv=0.0092006 min=0.8915223 max=1.0057379 invalid=0
+intrinsic-k3-a4-w1 n=7682 cv=0.0079730 min=0.8910573 max=1.0093674 invalid=0
+intrinsic-k3-a4-w2 n=30722 cv=0.0095772 min=0.8902259 max=1.0347482 invalid=0
+intrinsic-k3-a4-w3 n=122882 cv=0.0107441 min=0.8896610 max=1.0351818 invalid=0
+intrinsic-k3-a7-w0 n=1922 cv=0.0092006 min=0.8915223 max=1.0057379 invalid=0
+intrinsic-k3-a7-w1 n=13442 cv=0.0100993 min=0.7938113 max=1.0219925 invalid=0
+intrinsic-k3-a7-w2 n=94082 cv=0.0104254 min=0.7858226 max=1.0351433 invalid=0
+intrinsic-k3-a13-w0 n=1922 cv=0.0092006 min=0.8915223 max=1.0057379 invalid=0
+intrinsic-k3-a13-w1 n=24962 cv=0.0095874 min=0.8120403 max=1.0255791 invalid=0
+intrinsic-k3-a13-w2 n=324482 cv=0.0110535 min=0.7769068 max=1.0352292 invalid=0

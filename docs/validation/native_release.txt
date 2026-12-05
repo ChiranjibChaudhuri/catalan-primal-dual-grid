@@ -1,0 +1,167 @@
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 9 tests
+test maximum_resolution_children_and_malformed_inputs_do_not_overflow ... ok
+test rejects_indices_whose_geometry_leaves_the_face ... ok
+test paper_lattice_geometry_and_hierarchy_are_consistent ... ok
+test uses_paper_floor_rule_and_vertex_correction ... ok
+test rejects_out_of_domain_barycentric_coordinates ... ok
+test rational_encoding_is_exact_and_float_encoding_matches_on_dyadic_inputs ... ok
+test all_lattice_boundary_points_encode_to_a_containing_in_face_cell ... ok
+test all_valid_index_bands_have_exactly_four_to_the_w_cells ... ok
+test exhaustive_geometry_matches_independent_midpoint_refinement ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+
+running 6 tests
+test authalic_coordinates_round_trip_and_honor_crs_axis_order ... ok
+test convex_spherical_intersection_distinguishes_contact_from_area ... ok
+test geographic_bounds_include_arc_extrema_and_wrap_dateline ... ok
+test extent_longitude_identifies_both_dateline_representations ... ok
+test polygon_constructor_rejects_repeated_traversal ... ok
+test adjacent_fine_triangles_have_zero_area_intersection ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 5 tests
+test hex_input_and_resource_limits_fail_cleanly ... ok
+test analytical_faces_and_edge_frames_form_a_closed_sphere ... ok
+test polygon_vertices_and_edge_ties_choose_the_smallest_closest_site ... ok
+test validated_hex_geometry_tiles_sphere_and_matches_nearest_site_oracle ... ok
+test implicit_a3_counts_and_shared_hierarchy_are_exact ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+
+running 5 tests
+test invalid_indices_and_sparse_budgets_are_checked ... ok
+test small_triangle_area_avoids_global_cross_product_cancellation ... ok
+test fine_queries_remain_local_and_preserve_center_identity ... ok
+test sparse_metrics_match_independently_materialized_levels ... ok
+test sparse_random_queries_cover_every_supported_level ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+
+running 8 tests
+test closed_meshes_have_reciprocal_edges_and_spherical_area ... ok
+test disconnected_meshes_and_extreme_vectors_are_handled ... ok
+test mesh_validation_rejects_unused_vertices_and_malformed_surfaces ... ok
+test finite_huge_off_plane_inputs_cannot_bypass_barycentric_validation ... ok
+test projection_reconstructs_barycentrics_and_spherical_directions ... ok
+test projection_rejects_invalid_direction_face_and_horizon ... ok
+test public_icosahedron_has_twenty_regular_faces_and_twelve_vertices ... ok
+test front_side_projection_remains_finite_as_the_horizon_is_approached ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 4 tests
+test invalid_queries_are_rejected_even_when_a_predicate_can_short_circuit ... ok
+test reference_scale_selection_is_checked_and_monotone ... ok
+test native_geometry_and_hierarchy_preserve_underlying_contracts ... ok
+test dense_identity_is_a_bijection_and_rejects_foreign_configs ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.31s
+
+
+running 6 tests
+test polar_boundary_does_not_create_an_extra_longitude_wedge ... ok
+test geojson_closes_and_splits_seam_and_polar_rings ... ok
+test scalar_data_and_single_feature_limits_are_validated ... ok
+test file_compaction_and_dggs_data_round_trip ... ok
+test cli_rejects_invalid_or_over_budget_requests ... ok
+test cli_workflows_use_native_ids_and_parseable_json ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.72s
+
+
+running 5 tests
+test query_limits_reject_large_results_without_partial_success ... ok
+test triangular_subzone_random_access_is_exact_at_depth_thirty ... ok
+test compaction_preserves_declared_expansion_set_for_both_families ... ok
+test regional_flood_matches_exhaustive_polygon_tests ... ok
+test geometric_hex_subzones_are_not_graph_containment ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+
+running 1 test
+test every_neighbor_matches_independent_shared_edge_geometry ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+
+running 4 tests
+test point_encoding_handles_both_poles_and_face_vertex_ties ... ok
+test cell_centers_roundtrip_at_every_supported_resolution ... ok
+test hash_lookup_matches_exhaustive_with_no_fallbacks_on_sphere_and_seams ... ok
+test tiny_face_at_a_bucket_boundary_is_not_lost_to_angular_roundoff ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+
+running 3 tests
+test rational_ids_contain_their_exact_input ... ok
+test high_resolution_hex_edge_frames_match_shared_integer_vertices ... ok
+test high_resolution_hex_shared_hierarchy_is_reciprocal ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+
+running 6 tests
+test invalid_hex_realizations_are_rejected_instead_of_returning_overlapping_polygons ... ok
+test high_resolution_implicit_hex_queries_do_not_materialize_the_globe ... ok
+test triangle_area_is_positive_and_additive_at_multiple_scales ... ok
+test spherical_encoding_is_rotation_equivariant_for_cell_interiors ... ok
+test rotated_and_deformed_meshes_preserve_lookup_completeness ... ok
+test higher_resolution_hex_base_meshes_are_supported ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+
+running 1 test
+test large_base_mesh_and_hex_geometry_stress ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.05s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Compiling samavati-mbd v0.1.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\samavati-mbd)
+    Finished `release` profile [optimized] target(s) in 9.13s
+     Running unittests src\lib.rs (target\release\deps\samavati_mbd-28794c2b071ce625.exe)
+     Running unittests src\bin\mbd.rs (target\release\deps\mbd-5a473dd0d4774e8f.exe)
+     Running tests\bim.rs (target\release\deps\bim-8c60475869fb932b.exe)
+     Running tests\geographic.rs (target\release\deps\geographic-1896deb5314aa670.exe)
+     Running tests\hex_a3.rs (target\release\deps\hex_a3-7852af2f490ce0b5.exe)
+     Running tests\hex_metric.rs (target\release\deps\hex_metric-e52d835f54adeb2a.exe)
+     Running tests\mesh_projection.rs (target\release\deps\mesh_projection-e90cb2f1c4364068.exe)
+     Running tests\native.rs (target\release\deps\native-c498970b98bdb7c3.exe)
+     Running tests\native_cli.rs (target\release\deps\native_cli-32d507e15467e608.exe)
+     Running tests\native_queries.rs (target\release\deps\native_queries-264d649874b32ba9.exe)
+     Running tests\neighbors.rs (target\release\deps\neighbors-7ab4f051b6002675.exe)
+     Running tests\point_location.rs (target\release\deps\point_location-89769e54157af448.exe)
+     Running tests\properties.rs (target\release\deps\properties-eb55d80e6ed4c8f3.exe)
+     Running tests\robustness.rs (target\release\deps\robustness-1c57ba1dac3e14fe.exe)
+     Running tests\stress.rs (target\release\deps\stress-9a62f045a3886d02.exe)
+     Running unittests examples\inspect.rs (target\release\examples\inspect-e58bb638916bbee9.exe)
+     Running unittests examples\report_data.rs (target\release\examples\report_data-4000d75a27397053.exe)

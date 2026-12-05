@@ -1,0 +1,21 @@
+   Compiling catalan-dggs v0.5.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.08s
+     Running unittests src\lib.rs (target/performance-check\debug\deps\catalan_dggs-b4cda700d5b1c9ef.exe)
+
+running 1 test
+
+thread 'hex_metric::face_cache_tests::repeated_boundary_reuses_every_validated_face' (29148) panicked at src\hex_metric.rs:228:9:
+assertion `left == right` failed: same-cell boundary recomputed validated faces
+  left: 6
+ right: 0
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test hex_metric::face_cache_tests::repeated_boundary_reuses_every_validated_face ... FAILED
+
+failures:
+
+failures:
+    hex_metric::face_cache_tests::repeated_boundary_reuses_every_validated_face
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `--lib`

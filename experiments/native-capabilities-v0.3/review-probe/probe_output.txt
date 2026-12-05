@@ -1,0 +1,66 @@
+slender accepted=0 rejected=24
+regular Triangle Interpolating level=0 shape_min=0.05695415804812469
+regular Triangle Interpolating level=1 shape_min=0.04963345248000757
+regular Triangle Interpolating level=5 shape_min=0.04716203798829254
+regular Triangle Interpolating level=30 shape_min=0.04715554923332261
+regular Triangle Intrinsic level=0 shape_min=0.05695415804812469
+regular Triangle Intrinsic level=1 shape_min=0.04963345248000757
+regular Triangle Intrinsic level=5 shape_min=0.04716203798829254
+regular Triangle Intrinsic level=30 shape_min=0.04715554923332261
+regular Hexagon Interpolating level=0 shape_min=0.07866236459548716
+regular Hexagon Interpolating level=1 shape_min=0.07224819134189903
+regular Hexagon Interpolating level=5 shape_min=0.06884593215944775
+regular Hexagon Interpolating level=30 shape_min=0.06881909602355867
+regular Hexagon Intrinsic level=0 shape_min=0.07866236459548716
+regular Hexagon Intrinsic level=1 shape_min=0.07224819134189904
+regular Hexagon Intrinsic level=5 shape_min=0.06884429779969402
+regular Hexagon Intrinsic level=30 shape_min=0.06881909602355872
+regular Hexagon4 Interpolating level=0 shape_min=0.07866236459548716
+regular Hexagon4 Interpolating level=1 shape_min=0.0712903822882596
+regular Hexagon4 Interpolating level=5 shape_min=0.068828774377843
+regular Hexagon4 Interpolating level=29 shape_min=0.06881909602355829
+regular Hexagon4 Intrinsic level=0 shape_min=0.07866236459548716
+regular Hexagon4 Intrinsic level=1 shape_min=0.0712903822882596
+regular Hexagon4 Intrinsic level=5 shape_min=0.068825633086419
+regular Hexagon4 Intrinsic level=29 shape_min=0.06881909602355797
+regular Hexagon7 Interpolating level=0 shape_min=0.07866236459548716
+regular Hexagon7 Interpolating level=1 shape_min=0.07008553162880127
+regular Hexagon7 Interpolating level=5 shape_min=0.06881942930817658
+regular Hexagon7 Interpolating level=21 shape_min=0.06881909602355074
+regular Hexagon7 Intrinsic level=0 shape_min=0.07866236459548716
+regular Hexagon7 Intrinsic level=1 shape_min=0.07008553162880127
+regular Hexagon7 Intrinsic level=5 shape_min=0.06881943702240968
+regular Hexagon7 Intrinsic level=21 shape_min=0.06881909602355765
+regular Hexagon13 Interpolating level=0 shape_min=0.07866236459548716
+regular Hexagon13 Interpolating level=1 shape_min=0.06944368993549917
+regular Hexagon13 Interpolating level=5 shape_min=0.06881911106171633
+regular Hexagon13 Interpolating level=16 shape_min=0.06881909602355797
+regular Hexagon13 Intrinsic level=0 shape_min=0.07866236459548716
+regular Hexagon13 Intrinsic level=1 shape_min=0.06944368993549917
+regular Hexagon13 Intrinsic level=5 shape_min=0.06881911234749413
+regular Hexagon13 Intrinsic level=16 shape_min=0.06881909602355606
+regular HexPower { aperture: Three, steps: 2 } Interpolating level=0 shape_min=0.07866236459548716
+regular HexPower { aperture: Three, steps: 2 } Interpolating level=1 shape_min=0.06988073713347275
+regular HexPower { aperture: Three, steps: 2 } Interpolating level=5 shape_min=0.06881915195813379
+regular HexPower { aperture: Three, steps: 2 } Interpolating level=15 shape_min=0.06881909602355867
+regular HexPower { aperture: Three, steps: 2 } Intrinsic level=0 shape_min=0.07866236459548716
+regular HexPower { aperture: Three, steps: 2 } Intrinsic level=1 shape_min=0.06981073300824396
+regular HexPower { aperture: Three, steps: 2 } Intrinsic level=5 shape_min=0.06881920606241773
+regular HexPower { aperture: Three, steps: 2 } Intrinsic level=15 shape_min=0.06881909602355872
+regular HexPower { aperture: Seven, steps: 2 } Interpolating level=0 shape_min=0.07866236459548716
+regular HexPower { aperture: Seven, steps: 2 } Interpolating level=1 shape_min=0.06898071297403985
+regular HexPower { aperture: Seven, steps: 2 } Interpolating level=5 shape_min=0.06881909603468594
+regular HexPower { aperture: Seven, steps: 2 } Interpolating level=10 shape_min=0.06881909602355832
+regular HexPower { aperture: Seven, steps: 2 } Intrinsic level=0 shape_min=0.07866236459548716
+regular HexPower { aperture: Seven, steps: 2 } Intrinsic level=1 shape_min=0.0689583041333088
+regular HexPower { aperture: Seven, steps: 2 } Intrinsic level=5 shape_min=0.06881909604477092
+regular HexPower { aperture: Seven, steps: 2 } Intrinsic level=10 shape_min=0.06881909602355862
+regular HexPower { aperture: Thirteen, steps: 2 } Interpolating level=0 shape_min=0.07866236459548716
+regular HexPower { aperture: Thirteen, steps: 2 } Interpolating level=1 shape_min=0.06886268824383614
+regular HexPower { aperture: Thirteen, steps: 2 } Interpolating level=5 shape_min=0.0688190960235842
+regular HexPower { aperture: Thirteen, steps: 2 } Interpolating level=8 shape_min=0.06881909602355797
+regular HexPower { aperture: Thirteen, steps: 2 } Intrinsic level=0 shape_min=0.07866236459548716
+regular HexPower { aperture: Thirteen, steps: 2 } Intrinsic level=1 shape_min=0.06885594996354615
+regular HexPower { aperture: Thirteen, steps: 2 } Intrinsic level=5 shape_min=0.06881909602360048
+regular HexPower { aperture: Thirteen, steps: 2 } Intrinsic level=8 shape_min=0.06881909602355606
+passed=3200 existing_geometry_errors=0 metric_failures=0

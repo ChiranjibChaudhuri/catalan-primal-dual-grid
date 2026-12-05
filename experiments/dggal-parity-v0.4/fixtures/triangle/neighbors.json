@@ -1,0 +1,17 @@
+[
+  {
+    "reverseSlot": 0,
+    "slot": 0,
+    "zoneId": "mbd1.41bbf5f2884e871dcd7e483282d22c9aba500292706a0aae848d927260c4bb56.t.0.14"
+  },
+  {
+    "reverseSlot": 2,
+    "slot": 1,
+    "zoneId": "mbd1.41bbf5f2884e871dcd7e483282d22c9aba500292706a0aae848d927260c4bb56.t.0.3"
+  },
+  {
+    "reverseSlot": 1,
+    "slot": 2,
+    "zoneId": "mbd1.41bbf5f2884e871dcd7e483282d22c9aba500292706a0aae848d927260c4bb56.t.0.12"
+  }
+]

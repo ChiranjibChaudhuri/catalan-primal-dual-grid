@@ -1,0 +1,23 @@
+Actual regression output excerpts, observed before the corresponding fixes.
+Command (CPU; no GPU required for these failing boundary checks):
+PYTHONPATH=gpu FV_TEST_DEVICE=CPU target/tinygrad-venv/Scripts/python.exe -m unittest discover -s gpu/tests -p test_finite_volume.py -k test_diffusion_rejects_steps -v
+
+Initial representability regression on an actual native radius-1e22 sphere:
+test_diffusion_rejects_steps_unrepresentable_in_execution_precision ...
+  (step=1.5888166169815775e+43) ... FAIL
+  (step=1e-100) ... FAIL
+AssertionError: ValueError not raised
+AssertionError: ValueError not raised
+Ran 1 test in 4.104s
+FAILED (failures=2)
+
+CFL endpoint regression after the initial representability guard:
+test_diffusion_rejects_steps_unrepresentable_in_execution_precision ... FAIL
+AssertionError: 0.3177633285522461 not less than or equal to 0.31776332339631547
+Ran 1 test in 3.693s
+FAILED (failures=1)
+
+The final guard rejects positive overflow/underflow in the selected execution
+precision, accepts zero, and rounds a nearest-cast value toward zero if it
+would exceed the declared CFL endpoint. The reproduction suite includes both
+regressions and checks that binary64 accepts the large finite physical step.

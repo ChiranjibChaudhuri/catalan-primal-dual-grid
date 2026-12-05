@@ -1,0 +1,54 @@
+warning: unnecessary parentheses around type
+  --> geometry.rs:11:20
+   |
+11 |   if l>0{let start:(u128)=(0..l).map(|k|g.count_zones(k).unwrap()).sum();assert_eq!(g.zone_from_numeric_id(start).unwrap().level(),l...
+   |                    ^    ^
+   |
+   = note: `#[warn(unused_parens)]` (part of `#[warn(unused)]`) on by default
+help: remove these parentheses
+   |
+11 -   if l>0{let start:(u128)=(0..l).map(|k|g.count_zones(k).unwrap()).sum();assert_eq!(g.zone_from_numeric_id(start).unwrap().level(),l);assert_eq!(g.zone_from_numeric_id(start-1).unwrap().level(),l-1);}
+11 +   if l>0{let start:u128=(0..l).map(|k|g.count_zones(k).unwrap()).sum();assert_eq!(g.zone_from_numeric_id(start).unwrap().level(),l);assert_eq!(g.zone_from_numeric_id(start-1).unwrap().level(),l-1);}
+   |
+
+topology PASS Triangle level 30
+topology PASS Hexagon level 30
+topology PASS Hexagon4 level 29
+topology PASS Hexagon7 level 21
+topology PASS Hexagon13 level 16
+topology PASS HexPower { aperture: Three, steps: 2 } level 15
+topology PASS HexPower { aperture: Three, steps: 3 } level 10
+topology PASS HexPower { aperture: Three, steps: 5 } level 6
+topology PASS HexPower { aperture: Three, steps: 8 } level 3
+topology PASS HexPower { aperture: Three, steps: 15 } level 2
+topology PASS HexPower { aperture: Three, steps: 30 } level 1
+topology PASS HexPower { aperture: Four, steps: 2 } level 14
+topology PASS HexPower { aperture: Four, steps: 3 } level 9
+topology PASS HexPower { aperture: Four, steps: 5 } level 5
+topology PASS HexPower { aperture: Four, steps: 8 } level 3
+topology PASS HexPower { aperture: Four, steps: 15 } level 1
+topology PASS HexPower { aperture: Seven, steps: 2 } level 10
+topology PASS HexPower { aperture: Seven, steps: 3 } level 7
+topology PASS HexPower { aperture: Seven, steps: 5 } level 4
+topology PASS HexPower { aperture: Seven, steps: 8 } level 2
+topology PASS HexPower { aperture: Seven, steps: 15 } level 1
+topology PASS HexPower { aperture: Thirteen, steps: 2 } level 8
+topology PASS HexPower { aperture: Thirteen, steps: 3 } level 5
+topology PASS HexPower { aperture: Thirteen, steps: 5 } level 3
+topology PASS HexPower { aperture: Thirteen, steps: 8 } level 2
+topology PASS HexPower { aperture: Thirteen, steps: 15 } level 1
+ordinal+topology 182 samples
+extent PASS Triangle Interpolating
+extent PASS Hexagon Interpolating
+extent PASS Hexagon Intrinsic
+extent PASS Hexagon4 Interpolating
+extent PASS Hexagon4 Intrinsic
+extent PASS Hexagon7 Interpolating
+extent PASS Hexagon7 Intrinsic
+extent PASS Hexagon13 Interpolating
+extent PASS Hexagon13 Intrinsic
+extent 1504 samples
+zero resolution -> Ok(())
+mixed regular -> Ok(())
+string resolution -> Ok(())
+invalid hex encoder with unavailable geometry: Err(Hex(ResourceLimit))

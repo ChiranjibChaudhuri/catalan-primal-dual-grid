@@ -1,0 +1,1 @@
+{"defaultIdentity": "5d5eddf278cd77f8b4a7a3465bc7861328b1790d28e8b1fc89db88f2f2219278", "level0Cells": 32, "releaseLegacyGoldenPreserved": true, "finiteVolumeCells": 122, "level4Cells": "7682", "level4Hexagons": "7670", "level4Pentagons": "12", "level4AreaCV": 0.004630543848782632}

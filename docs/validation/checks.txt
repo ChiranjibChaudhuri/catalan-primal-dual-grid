@@ -1,0 +1,1621 @@
+> rustc --version
+rustc 1.98.0 (88d9e12ae 2026-08-18)
+
+exit=0
+
+> cargo --version
+cargo 1.98.0 (797e8a9bc 2026-08-05)
+
+exit=0
+
+> cargo fmt --check
+
+exit=0
+
+> cargo clippy --locked --all-targets -- -D warnings
+    Checking catalan-dggs v0.5.0 (<REPO_ROOT>)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4.64s
+
+exit=0
+
+> cargo test --locked --all-targets
+
+running 38 tests
+test geographic::inverse_performance_tests::extent_contains_rejects_out_of_range_and_uses_periodic_dateline_shift ... ok
+test analytic_base::prepared_slice_tests::prepared_slice_frames_retain_historical_domain_and_barycentric_errors ... ok
+test geographic::inverse_performance_tests::surface_validate_rejects_underflowing_and_overflowing_radii ... ok
+test geographic::inverse_performance_tests::equatorial_authalic_and_inverse_retain_relative_accuracy ... ok
+test hex_a3::geometry::tests::all_intrinsic_child_charts_are_oriented_similarities ... ok
+test geographic::inverse_performance_tests::polar_extent_intersects_polygon_without_cancellation ... ok
+test analytic_base::prepared_slice_tests::warp_triangle_normalizes_vertices_and_checks_corner_after_bary_normalization ... ok
+test hex_metric::face_cache_tests::degenerate_interpolating_antipodal_edge_rejects_without_caching_nan ... ok
+test bim::unit_tests::finish_defensively_selects_in_bounds_axis ... ok
+test hex_a3::complexity_regressions::face_adjacency_follows_at_most_one_recursive_branch_per_level ... ok
+test hex_metric::face_cache_tests::repeated_boundary_reuses_every_validated_face ... ok
+test mesh::unit_tests::signed_triangle_area_preserves_precision_and_sign_on_slender_triangles ... ok
+test native::export::tests::clipping_reuses_boundary_vertices_without_spikes ... ok
+test native::export::tests::encode_dggs_json_returns_resource_limit_when_subzones_exceed_max_zones ... ok
+test native::export::tests::polar_dead_zone_and_consecutive_polar_samples_produce_valid_geojson ... ok
+test geographic::inverse_performance_tests::inverse_authalic_avoids_full_bisection_for_representative_latitudes ... ok
+test native::scale::tests::scale_and_meters_handle_extreme_exponents_without_overflow ... ok
+test hex_metric::face_cache_tests::face_cache_keys_include_resolution ... ok
+test native::sets::tests::compact_enforces_cumulative_max_visits_across_candidates ... ok
+test hex_metric::face_cache_tests::invalid_delaunay_face_is_rejected_again_without_caching_failure ... ok
+test spherical::unit_tests::angle_on_arc_and_spherical_clipping_are_accurate ... ok
+test native::transport::tests::transport_rejects_antipodal_and_coincident_edges ... ok
+test spherical::unit_tests::interpolate_handles_antipodal_near_antipodal_and_invalid_inputs ... ok
+test hex_metric::face_cache_tests::zero_and_tiny_site_budgets_preserve_historical_error_behavior ... ok
+test smooth_map::unit_tests::constants_match_certified_rational_count ... ok
+test hex_metric::face_cache_tests::saturated_or_disabled_face_cache_recomputes_without_resource_rejection ... ok
+test native::support::tests::recorded_factory_requirements_preserve_visit_and_site_budget_rejections ... ok
+test spherical::unit_tests::rejects_multi_wound_star_and_self_intersecting_polygons ... ok
+test hex_metric::face_cache_tests::cached_boundary_center_margin_and_area_bits_match_historical_all_apertures ... ok
+test native::smooth_catalan_tests::smooth_catalan_native_grid_snapshot_and_capabilities ... ok
+test native::support::tests::support_export_performs_no_geometric_center_evaluations ... ok
+test spherical::unit_tests::contains_holds_for_point_to_zone_across_deep_levels ... ok
+test analytic_base::prepared_slice_tests::prepared_slice_frames_preserve_all_root_face_bits_and_rotations ... ok
+test hex_a3::slice_dice::tests::slice_dice_shared_edges_and_inherited_corners_agree_at_deep_levels ... ok
+test hex_a3::geometry::tests::intrinsic_face_charts_agree_at_every_shared_vertex ... ok
+test hex_a3::geometry::tests::intrinsic_deep_defect_neighborhood_is_delaunay ... ok
+test hex_a3::slice_dice::tests::smooth_catalan_shared_edges_corners_and_warm_start_agree_across_apertures ... ok
+test hex_a3::geometry::tests::intrinsic_deep_shared_edges_and_corners_remain_consistent ... ok
+
+test result: ok. 38 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.30s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 11 tests
+test from_primal_with_lawson_validation_and_regular_tetrahedron_degree3 ... ok
+test invalid_radius_and_spherical_cap_overflow_guards ... ok
+test mixed_aperture_a4_a3_amr_transition ... ok
+test json_schema_export_and_error_handling ... ok
+test pentagon_apex_amr_grading_and_closure ... ok
+test storm_amr_l2_l3_l4_structure_lawson_and_operators ... ok
+test lts_diffuse_step_numerical_accuracy_and_safety_guards ... ok
+test vertex_grading_false_build_with_predicate_and_small_subface_cap ... ok
+test coarse_equal_fine_a3_barycenter_ring_and_refine_barycenter_faces ... ok
+test strict_max_faces_limit_and_deep_l2_to_l8_lawson_stability ... ok
+test conservative_lts_and_spherical_diffusion_accuracy_matches_uniform_l4 ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.29s
+
+
+running 4 tests
+test analytical_face_map_is_permutation_equivariant_and_seam_consistent ... ok
+test global_certificate_rejects_a_non_delaunay_embedding ... ok
+test base_creation_checks_frequency_overflow_and_budget ... ok
+test pentakis_refinement_has_low_area_variation_and_compact_faces ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.68s
+
+
+running 9 tests
+test maximum_resolution_children_and_malformed_inputs_do_not_overflow ... ok
+test paper_lattice_geometry_and_hierarchy_are_consistent ... ok
+test rejects_indices_whose_geometry_leaves_the_face ... ok
+test rejects_out_of_domain_barycentric_coordinates ... ok
+test uses_paper_floor_rule_and_vertex_correction ... ok
+test rational_encoding_is_exact_and_float_encoding_matches_on_dyadic_inputs ... ok
+test all_lattice_boundary_points_encode_to_a_containing_in_face_cell ... ok
+test all_valid_index_bands_have_exactly_four_to_the_w_cells ... ok
+test exhaustive_geometry_matches_independent_midpoint_refinement ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.90s
+
+
+running 2 tests
+test invalid_and_over_budget_commands_fail_without_successful_json ... ok
+test new_native_commands_have_consistent_metrics_graphs_and_validation ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.35s
+
+
+running 1 test
+test exact_configuration_snapshots_preserve_recorded_grid_fingerprints ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+
+running 10 tests
+test a_long_nearly_antipodal_edge_does_not_amplify_the_moment_sum ... ok
+test surface_centroid_agrees_with_high_precision_intermediate_angle_fixture ... ok
+test octant_polygon_has_analytic_perimeter_and_surface_moment ... ok
+test tiny_asymmetric_polygon_moments_do_not_cancel ... ok
+test physical_metrics_reject_underflow_instead_of_reporting_zero_area ... ok
+test unresolved_slender_polygon_centroids_return_errors ... ok
+test very_small_surface_moment_uses_scaled_normalization ... ok
+test unresolved_custom_grid_centroids_are_not_reported_as_valid_metrics ... ok
+test native_metrics_remain_stable_for_tiny_intrinsic_cells ... ok
+test native_metrics_scale_correctly_and_cover_every_cell_family ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+
+running 8 tests
+test csr_hierarchy_non_a4_grid_and_zarr_v3_metadata ... ok
+test forged_nan_inf_overflow_and_wire_magic_isolation ... ok
+test adversarial_corrupt_truncated_and_bitflipped_shards_never_panic ... ok
+test progressive_coarse_preview_and_partial_region_streaming ... ok
+test iper_guarantees_hard_linf_and_conservation_on_rough_and_constant_fields ... ok
+test wavelet_orthogonality_and_lossless_roundtrip_multilevel ... ok
+test ordering_digest_rejects_mismatched_hierarchy_ordering_and_keeps_legacy_compat ... ok
+test error_bounded_compression_conservation_and_hard_linf_a4_l1_l2_l3 ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.53s
+
+
+running 2 tests
+test cli_recognizes_composite_apertures_and_rejects_unimplemented_values ... ok
+test composed_apertures_preserve_geometry_and_hierarchy ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.86s
+
+
+running 5 tests
+test recorded_snapshot_replays_exact_bits_and_foreign_ids ... ok
+test replay_rejects_hex_geometry_substitution_and_impossible_families ... ok
+test snapshot_budgets_are_checked_before_mesh_materialization ... ok
+test replay_rejects_versions_domains_geometry_and_noncanonical_bits ... ok
+test procedural_grids_round_trip_within_the_current_runtime ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.34s
+
+
+running 9 tests
+test innovation1_slice_dice_forward_inverts_inverse_across_all_faces ... ok
+test tangent_transport_stencil_binary_seal_detects_per_field_tampering ... ok
+test b2_spherical_polygon_intersection_area_symmetric_at_disparate_scales ... ok
+test b2_deep_level_geometric_hierarchy_stencil_preserves_area_closure ... ok
+test innovation1_deep_lookup_uses_constant_sites_all_apertures ... ok
+test b5_geojson_rejects_zero_segments_and_mbd_list_rejects_grid_flags ... ok
+test compact_small_site_budget_does_not_poison_subsequent_candidates ... ok
+test b1_materialize_small_cap_mobius_mesh_matches_sparse_query ... ok
+test innovation1_warm_start_matches_materialized_voronoi_all_apertures ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.15s
+
+
+running 8 tests
+test test_trisk_deep_review_regressions ... ok
+test test_json_export_and_untrusted_error_paths ... ok
+test test_dec_from_amr_2_to_1_complex ... ok
+test test_dec_complex_identities_uniform_and_apertures ... ok
+test test_spherical_helmholtz_hodge_decomposition_and_projection ... ok
+test test_trisk_on_amr_2_to_1_mesh ... ok
+test test_trisk_williamson5_isolated_mountain ... ok
+test test_trisk_williamson2_geostrophic_balance_and_convergence ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.45s
+
+
+running 2 tests
+test geometry_derived_finite_volume_coefficients_are_exported ... ok
+test portable_configuration_and_support_are_exported_for_consumers ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.41s
+
+
+running 8 tests
+test finite_volume_uses_existing_dual_checks_to_reject_non_delaunay_geometry ... ok
+test regular_icosahedral_dual_has_analytic_edge_lengths_and_masses ... ok
+test finite_volume_checks_halo_metric_visit_budget_and_keeps_unit_geometry_radius_independent ... ok
+test finite_volume_rejects_invalid_selection_foreign_configuration_and_resource_budgets ... ok
+test fine_resolution_finite_volume_patches_need_only_bounded_halo_geometry ... ok
+test closed_finite_volume_preserves_constants_mass_adjointness_and_dissipates_energy ... ok
+test finite_volume_patch_rows_are_identical_to_whole_level_rows ... ok
+test finite_volume_exports_native_graph_and_positive_reciprocal_edge_geometry ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+
+running 6 tests
+test authalic_coordinates_round_trip_and_honor_crs_axis_order ... ok
+test convex_spherical_intersection_distinguishes_contact_from_area ... ok
+test extent_longitude_identifies_both_dateline_representations ... ok
+test polygon_constructor_rejects_repeated_traversal ... ok
+test geographic_bounds_include_arc_extrema_and_wrap_dateline ... ok
+test adjacent_fine_triangles_have_zero_area_intersection ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 3 tests
+test extreme_unit_vectors_remain_finite_and_preserve_polar_accuracy ... ok
+test dense_geodetic_round_trips_preserve_latitude_and_dateline_axes ... ok
+test inverse_agrees_with_historical_bisection_across_hemispheres_and_poles ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+
+running 6 tests
+test invalid_selection_and_small_metric_budgets_fail ... ok
+test geometric_halos_include_every_parent_not_only_logical_parent ... ok
+test weighted_transfer_preserves_constants_integrals_and_mass_adjoint ... ok
+test fine_resolution_patches_close_without_materializing_the_globe ... ok
+test geometric_cli_exposes_complete_center_and_cyclic_permutations ... ok
+test overlaps_match_all_pairs_clipping_and_both_direction_weights ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s
+
+
+running 2 tests
+test graph_scalar_and_ring_traversal_use_visit_not_collection_budget ... ok
+test graph_queries_match_independent_all_pairs_shortest_paths ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.30s
+
+
+running 5 tests
+test hex_input_and_resource_limits_fail_cleanly ... ok
+test analytical_faces_and_edge_frames_form_a_closed_sphere ... ok
+test polygon_vertices_and_edge_ties_choose_the_smallest_closest_site ... ok
+test validated_hex_geometry_tiles_sphere_and_matches_nearest_site_oracle ... ok
+test implicit_a3_counts_and_shared_hierarchy_are_exact ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.82s
+
+
+running 7 tests
+test fine_level_shared_midpoint_has_deterministic_lowest_id ... ok
+test aperture_seven_has_unique_logical_parent_and_seven_or_six_children ... ok
+test materialized_and_sparse_lookup_agree_on_either_side_of_an_edge ... ok
+test sparse_metric_geometry_matches_globally_validated_levels ... ok
+test optimized_base_supports_each_aperture_and_locates_centers ... ok
+test implicit_faces_are_manifold_and_have_exact_aperture_counts ... ok
+test aperture_thirteen_preserves_manifold_and_hierarchy ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.22s
+
+
+running 8 tests
+test grouped_intrinsic_geometry_matches_primitive_refinement_steps ... ok
+test correction_is_rotation_equivariant_and_retains_birth_coordinates ... ok
+test native_geometry_policy_has_a_distinct_identity_and_preserves_legacy ... ok
+test cli_selects_intrinsic_geometry_and_rejects_inapplicable_choices ... ok
+test intrinsic_sparse_and_materialized_geometry_and_lookup_agree ... ok
+test legacy_pentagon_contraction_matches_the_planar_stencil_prediction ... ok
+test intrinsic_refinement_prevents_exponential_pentagon_area_decay ... ok
+test intrinsic_sparse_centers_and_areas_cover_the_checked_upper_domain ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.49s
+
+
+running 5 tests
+test small_triangle_area_avoids_global_cross_product_cancellation ... ok
+test invalid_indices_and_sparse_budgets_are_checked ... ok
+test fine_queries_remain_local_and_preserve_center_identity ... ok
+test sparse_metrics_match_independently_materialized_levels ... ok
+test sparse_random_queries_cover_every_supported_level ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.85s
+
+
+running 5 tests
+test stencil_rejects_invalid_families_selection_and_preflights_budgets ... ok
+test max_level_patches_need_no_geometry_or_whole_globe ... ok
+test patches_have_exact_halos_and_agree_with_whole_level_rows ... ok
+test whole_level_stencils_match_integer_neighbor_order_and_twelve_pentagons ... ok
+test cli_exports_checked_stencils_and_preserves_output_on_error ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s
+
+
+running 5 tests
+test boundaries_duplicates_wrong_levels_and_budgets_fail ... ok
+test high_level_patches_are_integer_only_with_large_global_ranks ... ok
+test patches_have_complete_related_input_union_and_exact_full_rows ... ok
+test exact_heterogeneous_rows_and_reciprocal_edges_for_all_families ... ok
+test cli_exports_exact_schema_and_rejects_invalid_relation ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s
+
+
+running 4 tests
+test invalid_embedding_fails_the_complete_audit_instead_of_skipping_cells ... ok
+test audit_preflights_visits_and_site_cache_and_handles_grouped_levels ... ok
+test scalar_triangle_audit_ignores_collection_limit_and_matches_paper_fixture ... ok
+test complete_hex_audits_match_independent_materialized_statistics ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.89s
+
+
+running 8 tests
+test disconnected_meshes_and_extreme_vectors_are_handled ... ok
+test finite_huge_off_plane_inputs_cannot_bypass_barycentric_validation ... ok
+test mesh_validation_rejects_unused_vertices_and_malformed_surfaces ... ok
+test closed_meshes_have_reciprocal_edges_and_spherical_area ... ok
+test front_side_projection_remains_finite_as_the_horizon_is_approached ... ok
+test projection_rejects_invalid_direction_face_and_horizon ... ok
+test public_icosahedron_has_twenty_regular_faces_and_twelve_vertices ... ok
+test projection_reconstructs_barycentrics_and_spherical_directions ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 4 tests
+test reference_scale_selection_is_checked_and_monotone ... ok
+test invalid_queries_are_rejected_even_when_a_predicate_can_short_circuit ... ok
+test native_geometry_and_hierarchy_preserve_underlying_contracts ... ok
+test dense_identity_is_a_bijection_and_rejects_foreign_configs ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.30s
+
+
+running 3 tests
+test native_apertures_expose_complete_grid_operations_and_distinct_identity ... ok
+test cli_can_select_analytical_base_and_aperture ... ok
+test large_base_hex_lookup_does_not_cache_every_base_site ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.79s
+
+
+running 7 tests
+test polar_boundary_does_not_create_an_extra_longitude_wedge ... ok
+test polar_caps_have_no_artificial_internal_meridian ... ok
+test geojson_closes_and_splits_seam_and_polar_rings ... ok
+test scalar_data_and_single_feature_limits_are_validated ... ok
+test file_compaction_and_dggs_data_round_trip ... ok
+test cli_rejects_invalid_or_over_budget_requests ... ok
+test cli_workflows_use_native_ids_and_parseable_json ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.22s
+
+
+running 3 tests
+test ordinals_are_bijective_across_level_boundaries_and_full_native_domain ... ok
+test crs_extents_preserve_axis_order_wrapping_and_boundary_coverage ... ok
+test typed_neighbors_are_reciprocal_and_geometry_free ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+
+running 5 tests
+test query_limits_reject_large_results_without_partial_success ... ok
+test triangular_subzone_random_access_is_exact_at_depth_thirty ... ok
+test compaction_preserves_declared_expansion_set_for_both_families ... ok
+test regional_flood_matches_exhaustive_polygon_tests ... ok
+test geometric_hex_subzones_are_not_graph_containment ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.92s
+
+
+running 5 tests
+test tensor_encoder_rejects_invalid_axes_and_non_scalar_values ... ok
+test null_singleton_and_regular_dimension_metadata_are_preserved ... ok
+test tensor_shapes_layout_and_axis_selections_are_strictly_validated ... ok
+test tensor_budgets_cover_all_fields_coordinates_and_checked_products ... ok
+test tensor_round_trip_uses_declared_axis_order_and_last_axis_fastest ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+
+running 1 test
+test every_neighbor_matches_independent_shared_edge_geometry ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+
+running 19 tests
+test earth_radius_matches_wgs84_authalic_exact_bits ... ok
+test handover_schedule_achieves_provably_minimum_switchover_count ... ok
+test handover_schedule_grazing_sub_nanosecond_pass_terminates ... ok
+test invalid_orbits_and_walker_parameters_rejected ... ok
+test keplerian_iss_period_and_swath_geometry ... ok
+test eccentric_kepler_equation_residual_and_ecef_rotation ... ok
+test key_interval_normalization_and_u128_max_overflow_safety ... ok
+test intersect_intervals_merges_adjacent_unmerged_inputs ... ok
+test sun_synchronous_700km_inclination_and_j2_precession_exact ... ok
+test zero_width_nadir_swath_and_hovering_uav_edge_cases ... ok
+test refine_visibility_passes_multi_day_grazing_pass_not_missed ... ok
+test key_interval_intersect_and_union_match_bruteforce_oracle ... ok
+test input_budget_and_error_hardening ... ok
+test uav_altitude_shell_closed_envelope_boundary_collision ... ok
+test uav_3d1d_corridor_conflict_detection_separates_space_altitude_and_time ... ok
+test cross_epoch_decompose_budget_cap_and_try_detect_corridor_conflicts ... ok
+test cover_swath_4d_coarse_dt_long_arc_and_near_antipodal_polar_step ... ok
+test sun_synchronous_revisit_and_morton_hilbert_agreement ... ok
+test leo_walker_delta_4d_swath_revisit_matches_direct_oracle_and_compresses ... ok
+
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.39s
+
+
+running 8 tests
+test slice_dice_rejects_ill_conditioned_nearly_antipodal_edges ... ok
+test slice_dice_preserves_local_area_by_independent_finite_difference ... ok
+test slice_dice_matches_spherical_area_partition_and_reflection ... ok
+test paper_pentakis_matches_published_base_area_statistics ... ok
+test paper_reference_descendant_area_and_base_compactness_match_tables ... ok
+test paper_compactness_table_matches_total_refinement_depth_six ... ok
+test paper_reference_level_six_angular_distortion_matches_table ... ok
+test paper_reference_is_available_natively_and_through_the_cli ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.07s
+
+
+running 4 tests
+test native_and_cli_expose_paper_based_hex_extension ... ok
+test paper_base_supports_validated_voronoi_dual ... ok
+test paper_refined_base_hex_second_levels_tile_sphere ... ok
+test paper_base_hex_first_refinements_are_delaunay_and_have_twelve_pentagons ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.03s
+
+
+running 3 tests
+test mbd_can_use_intersection_buckets ... ok
+test intersected_buckets_are_small_and_keep_points_and_edges ... ok
+test intersection_lookup_matches_exhaustive_on_rotated_refined_base ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.67s
+
+
+running 6 tests
+test tensor_native_api_is_available_without_cli_or_dggal_runtime ... ok
+test discovery_maps_all_58_reference_methods_with_explicit_limits ... ok
+test numeric_neighbor_and_extent_commands_match_native_contracts ... ok
+test delimiter_dimension_names_round_trip_with_structured_slice_pairs ... ok
+test new_commands_reject_inapplicable_options_and_invalid_ids ... ok
+test encode_data_and_slice_cli_round_trip_and_reject_ambiguous_slices ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.41s
+
+
+running 4 tests
+test point_encoding_handles_both_poles_and_face_vertex_ties ... ok
+test cell_centers_roundtrip_at_every_supported_resolution ... ok
+test tiny_face_at_a_bucket_boundary_is_not_lost_to_angular_roundoff ... ok
+test hash_lookup_matches_exhaustive_with_no_fallbacks_on_sphere_and_seams ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+
+running 2 tests
+test primal_snapshot_replays_exact_bits_and_metric_scoped_ids ... ok
+test primal_snapshot_rejects_metric_substitution_and_identity_tampering ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 5 tests
+test default_cli_uses_the_unshifted_catalan_primal_dual_levels ... ok
+test explicit_triangle_and_legacy_hex_recipes_keep_historical_identity ... ok
+test default_snapshot_replays_its_geometry_and_allows_resource_overrides ... ok
+test catalan_base_rejects_hidden_refinement_offsets_and_triangle_mode ... ok
+test explicit_catalan_recipe_and_generic_hex_selector_match_default ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.73s
+
+
+running 3 tests
+test primal_dual_factory_rejects_triangle_and_invalid_configuration ... ok
+test primal_dual_factory_preserves_explicit_family_surface_and_budgets ... ok
+test default_native_factory_selects_unshifted_catalan_hex4 ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 4 tests
+test primal_slice_dice_retains_sites_and_evaluates_fine_cells_with_small_budgets ... ok
+test projection_domain_accepts_rigid_reindexings_and_rejects_incompatible_bases ... ok
+test primal_point_lookup_matches_an_exhaustive_nearest_site_reference ... ok
+test aperture_four_direct_primal_levels_match_paper_mapped_meshes ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.49s
+
+
+running 3 tests
+test rational_ids_contain_their_exact_input ... ok
+test high_resolution_hex_edge_frames_match_shared_integer_vertices ... ok
+test high_resolution_hex_shared_hierarchy_is_reciprocal ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.54s
+
+
+running 9 tests
+test tiny_regional_cells_bvh_and_cap_radius_cancellation_free ... ok
+test error_handling_and_resource_limits ... ok
+test global_mesh_constructors_close_to_4pi ... ok
+test second_order_small_amplitude_preserves_positivity_and_dmp ... ok
+test catalan_cross_aperture_a3_a4_a7_chain_conservation_and_accuracy ... ok
+test cubed_sphere_s2_and_catalan_a4_bidirectional_bvh_and_conservation ... ok
+test healpix_like_and_catalan_a4_bidirectional_bvh_and_conservation ... ok
+test latlon_and_catalan_a4_bidirectional_bvh_and_conservation ... ok
+test amr_dec_and_smooth_catalan_conservative_remapping_and_json_fields ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.43s
+
+
+running 9 tests
+test analytical_warp_accepts_all_corner_permutations ... ok
+test base_constructors_validate_configuration_before_base_generation ... ok
+test inverse_thin_face_slices_stay_on_arc_and_respect_reflection ... ok
+test inverse_normalizes_accepted_near_unit_vertices ... ok
+test inverse_rejects_nearly_flat_spherical_faces_in_either_orientation ... ok
+test inverse_matches_high_precision_oracle_for_near_endpoint_slice ... ok
+test unsupported_paper_lookup_dimensions_are_rejected_before_base_generation ... ok
+test lookup_limits_total_candidate_storage_including_polar_faces ... ok
+test scalar_centroid_relationships_do_not_enumerate_child_collections ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 6 tests
+test invalid_hex_realizations_are_rejected_instead_of_returning_overlapping_polygons ... ok
+test high_resolution_implicit_hex_queries_do_not_materialize_the_globe ... ok
+test triangle_area_is_positive_and_additive_at_multiple_scales ... ok
+test spherical_encoding_is_rotation_equivariant_for_cell_interiors ... ok
+test higher_resolution_hex_base_meshes_are_supported ... ok
+test rotated_and_deformed_meshes_preserve_lookup_completeness ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.37s
+
+
+running 3 tests
+test scalar_encoder_budgets_all_property_values ... ok
+test scalar_decoder_preserves_values_at_the_budget_boundary ... ok
+test scalar_decoder_budgets_all_selected_property_values ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 7 tests
+test rejects_misordered_and_non_pentakis_triangles ... ok
+test forward_rejects_points_behind_apex_and_round_trips_near_apex_to_1e_15 ... ok
+test ih_reflection_symmetry_and_all_90_seams_match_to_machine_precision ... ok
+test forward_inverse_round_trip_and_domain_error_rejections ... ok
+test c1_seam_derivative_continuity_across_all_90_seams_vs_slice_dice_kink ... ok
+test smooth_pentakis_base_is_strict_delaunay_for_a4_l0_through_l4 ... ok
+test head_to_head_smooth_catalan_beats_slice_dice_on_voronoi_and_distortion ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.97s
+
+
+running 15 tests
+test coalesce_key_ranges_handles_edge_cases_and_dedup ... ok
+test coalesce_key_ranges_handles_unsorted_single_zero_gap_overlap_and_u64_max_overflow ... ok
+test physical_constants_and_cfl_shear_bound_are_exact ... ok
+test untrusted_spacetime_key_rejects_corrupt_metadata_and_trailing_bits_without_panic ... ok
+test hamiltonian_face_sfc_cycle_is_valid_permutation_and_edge_adjacent_on_pentakis_seed ... ok
+test hilbert_5d_exhaustive_and_curve_error_paths ... ok
+test boundary_values_all_pentagons_corners_and_full_78bit_payload ... ok
+test lattice_to_hex_cell_rejects_invalid_canonical_coordinates ... ok
+test primal_a4_digits_prefix_nesting_and_hilbert_rejection ... ok
+test lts_amr_prefix_nesting_exact_for_2to1_hyperbolic_and_4to1_diffusive_subcycling ... ok
+test error_validation_paths_reject_invalid_inputs ... ok
+test skilling_hilbert_2d_3d_4d_exhaustive_bijective_continuous_and_prefix_preserving ... ok
+test dual_hex_and_primal_face_bijections_are_exact_from_l0_to_l26 ... ok
+test full_128bit_key_roundtrip_all_regimes_curves_and_deep_levels_zero_bit_errors ... ok
+test moving_cyclone_trajectory_tube_coalesced_range_reads_beat_naive_time_first ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.55s
+
+
+running 1 test
+test large_base_mesh_and_hex_geometry_stress ... ignored, larger release-mode validation, run explicitly
+
+test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 8 tests
+test graph_support_checks_actual_neighbors_degree_and_pentagon_padding ... ok
+test geometric_support_rejects_tampering_in_all_public_array_contracts ... ok
+test support_documents_reject_foreign_grid_bounds_and_resource_limits ... ok
+test graph_support_distinguishes_complete_rows_from_complete_level_domains ... ok
+test support_provenance_binds_the_factory_configuration_even_when_topology_matches ... ok
+test provenance_rejects_area_bit_changes_that_still_satisfy_closure ... ok
+test parent_order_is_global_rank_order_and_does_not_change_physical_roles ... ok
+test geometric_support_covers_every_output_without_claiming_partial_input_columns ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+
+
+running 3 tests
+test full_cross_module_scientific_cascade_amr_dec_remap_codec_orbital ... ok
+test smooth_catalan_all_four_apertures_delaunay_and_locate_cascade ... ok
+test smooth_catalan_vs_slice_dice_trisk_williamson2_benchmark ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.03s
+
+
+running 4 tests
+test transport_triangle_holonomy_records_spherical_curvature ... ok
+test transport_preserves_bounded_halos_and_resource_rejection ... ok
+test transport_has_resolved_frames_at_poles_and_seals_public_geometry ... ok
+test native_transport_covers_pentagons_hexagons_and_exact_reciprocals ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 1 test
+test tests::records_all_twelve_pentagons_for_both_policies_and_every_aperture ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 1 test
+test tests::export_preserves_native_neighbors_and_explicit_pentagon_padding ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Compiling catalan-dggs v0.5.0 (<REPO_ROOT>)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 21.96s
+     Running unittests src\lib.rs (target\debug\deps\catalan_dggs-b4cda700d5b1c9ef.exe)
+     Running unittests src\bin\mbd.rs (target\debug\deps\mbd-3ab43fc14cd32adb.exe)
+     Running tests\amr.rs (target\debug\deps\amr-eb505cdd975dcaf0.exe)
+     Running tests\analytic_base.rs (target\debug\deps\analytic_base-8cc4ef7fd7a6ec79.exe)
+     Running tests\bim.rs (target\debug\deps\bim-556b345396cc8ca9.exe)
+     Running tests\capability_cli.rs (target\debug\deps\capability_cli-e3586fbf28ac8c90.exe)
+     Running tests\capability_compatibility.rs (target\debug\deps\capability_compatibility-7d9dfdecf02f3ed6.exe)
+     Running tests\cell_metrics.rs (target\debug\deps\cell_metrics-a228230f1513d4e6.exe)
+     Running tests\codec.rs (target\debug\deps\codec-eb372fc41759dfa9.exe)
+     Running tests\composite_apertures.rs (target\debug\deps\composite_apertures-201e271fba261959.exe)
+     Running tests\configuration_snapshot.rs (target\debug\deps\configuration_snapshot-25892d3556a512de.exe)
+     Running tests\debug_and_innovations.rs (target\debug\deps\debug_and_innovations-59ca339ab3ce26bc.exe)
+     Running tests\dec.rs (target\debug\deps\dec-e54c3be523ea9391.exe)
+     Running tests\embedding_provider_cli.rs (target\debug\deps\embedding_provider_cli-42ff4da4f8da8841.exe)
+     Running tests\finite_volume.rs (target\debug\deps\finite_volume-3dd897d1d6504fe1.exe)
+     Running tests\geographic.rs (target\debug\deps\geographic-2c7b1559d09ebfe8.exe)
+     Running tests\geographic_inverse.rs (target\debug\deps\geographic_inverse-ccfa59feabdd743f.exe)
+     Running tests\geometric_hierarchy.rs (target\debug\deps\geometric_hierarchy-80c01827625bad02.exe)
+     Running tests\graph_queries.rs (target\debug\deps\graph_queries-6a13a9ba63a5a023.exe)
+     Running tests\hex_a3.rs (target\debug\deps\hex_a3-f2e5829a3565c81a.exe)
+     Running tests\hex_apertures.rs (target\debug\deps\hex_apertures-979fb756ffcee163.exe)
+     Running tests\hex_geometry.rs (target\debug\deps\hex_geometry-4a91fb8d99ef1f69.exe)
+     Running tests\hex_metric.rs (target\debug\deps\hex_metric-2713374a4d530179.exe)
+     Running tests\hex_stencil.rs (target\debug\deps\hex_stencil-b11b9b5b8bb08a5b.exe)
+     Running tests\hierarchy_stencil.rs (target\debug\deps\hierarchy_stencil-faf9ccc7c74f7816.exe)
+     Running tests\level_validation.rs (target\debug\deps\level_validation-fb081236af1f5def.exe)
+     Running tests\mesh_projection.rs (target\debug\deps\mesh_projection-ce033890810b964c.exe)
+     Running tests\native.rs (target\debug\deps\native-ad5b688b3740bbfa.exe)
+     Running tests\native_apertures.rs (target\debug\deps\native_apertures-3de7786a3aa61209.exe)
+     Running tests\native_cli.rs (target\debug\deps\native_cli-134fd60ed2e05b9f.exe)
+     Running tests\native_interop.rs (target\debug\deps\native_interop-bb9e7784fa5563e9.exe)
+     Running tests\native_queries.rs (target\debug\deps\native_queries-de1030a194dd21bc.exe)
+     Running tests\native_tensor.rs (target\debug\deps\native_tensor-59f89ab206515ace.exe)
+     Running tests\neighbors.rs (target\debug\deps\neighbors-1da87e411b236e53.exe)
+     Running tests\orbital.rs (target\debug\deps\orbital-8d9bcea4ce2c9a14.exe)
+     Running tests\paper_base.rs (target\debug\deps\paper_base-d64d031b7349a315.exe)
+     Running tests\paper_hex_compatibility.rs (target\debug\deps\paper_hex_compatibility-271c450a4900d375.exe)
+     Running tests\paper_lookup.rs (target\debug\deps\paper_lookup-dc1fec631bc58c7f.exe)
+     Running tests\parity_cli.rs (target\debug\deps\parity_cli-5afaf55640ed1ae2.exe)
+     Running tests\point_location.rs (target\debug\deps\point_location-03f905344a331d35.exe)
+     Running tests\primal_configuration_snapshot.rs (target\debug\deps\primal_configuration_snapshot-23dceb79a401aa23.exe)
+     Running tests\primal_default_cli.rs (target\debug\deps\primal_default_cli-98e96c9a3ae35d06.exe)
+     Running tests\primal_default_native.rs (target\debug\deps\primal_default_native-474cdb3775b5753c.exe)
+     Running tests\primal_slice_dice.rs (target\debug\deps\primal_slice_dice-7ba730aa15a73d8c.exe)
+     Running tests\properties.rs (target\debug\deps\properties-cf18fca141d5efd1.exe)
+     Running tests\remap.rs (target\debug\deps\remap-525b4e39dd8e4350.exe)
+     Running tests\review_regressions.rs (target\debug\deps\review_regressions-659c8a312b103614.exe)
+     Running tests\robustness.rs (target\debug\deps\robustness-c9f0854dbe4fac78.exe)
+     Running tests\scalar_data_budget.rs (target\debug\deps\scalar_data_budget-2afdcc0c2e8e3030.exe)
+     Running tests\smooth_map.rs (target\debug\deps\smooth_map-daf3d36b7223900f.exe)
+     Running tests\spatiotemporal.rs (target\debug\deps\spatiotemporal-2be0d25e143f62a0.exe)
+     Running tests\stress.rs (target\debug\deps\stress-c5db35a5a8d38cae.exe)
+     Running tests\support_metadata.rs (target\debug\deps\support_metadata-7116a112cdd59196.exe)
+     Running tests\system_cascade.rs (target\debug\deps\system_cascade-af7b9c5e48a0c859.exe)
+     Running tests\tangent_transport.rs (target\debug\deps\tangent_transport-262584837a8d5e6d.exe)
+     Running unittests examples\aperture_quality.rs (target\debug\examples\aperture_quality-1af31ef8a0b74a23.exe)
+     Running unittests examples\capability_snapshot.rs (target\debug\examples\capability_snapshot-a93e476ca2e42df7.exe)
+     Running unittests examples\case_study_export.rs (target\debug\examples\case_study_export-a95fdab362c511f3.exe)
+     Running unittests examples\cpdg_export.rs (target\debug\examples\cpdg_export-533ead930f1bbea0.exe)
+     Running unittests examples\hex_area_sample.rs (target\debug\examples\hex_area_sample-ff365f1819d545a4.exe)
+     Running unittests examples\hex_defect_experiment.rs (target\debug\examples\hex_defect_experiment-78e3903fdaed1895.exe)
+     Running unittests examples\hex_research_benchmark.rs (target\debug\examples\hex_research_benchmark-71dad09191b39c8f.exe)
+     Running unittests examples\hex_research_experiment.rs (target\debug\examples\hex_research_experiment-e23bc4c096acf7b6.exe)
+     Running unittests examples\inspect.rs (target\debug\examples\inspect-99cf210e83901070.exe)
+     Running unittests examples\lookup_site_count.rs (target\debug\examples\lookup_site_count-dfe2ff053b61ca60.exe)
+     Running unittests examples\paper_benchmark.rs (target\debug\examples\paper_benchmark-6bc96745bb69fbda.exe)
+     Running unittests examples\paper_defect_export.rs (target\debug\examples\paper_defect_export-4f98868fe4f47475.exe)
+     Running unittests examples\paper_grid_export.rs (target\debug\examples\paper_grid_export-dcd159367f4f3a39.exe)
+     Running unittests examples\paper_hex_area_sample.rs (target\debug\examples\paper_hex_area_sample-935db0ae8676472b.exe)
+     Running unittests examples\paper_hex_quality.rs (target\debug\examples\paper_hex_quality-f5cd8a425b3c10e4.exe)
+     Running unittests examples\paper_lookup_stats.rs (target\debug\examples\paper_lookup_stats-50b0410381d76646.exe)
+     Running unittests examples\paper_table_validation.rs (target\debug\examples\paper_table_validation-8ac34ccdd08700b5.exe)
+     Running unittests examples\report_current.rs (target\debug\examples\report_current-704150b12b395ec5.exe)
+     Running unittests examples\report_data.rs (target\debug\examples\report_data-d9bca5e239118ed9.exe)
+
+exit=0
+
+> cargo test --locked --doc
+
+running 2 tests
+test src\../README.md - (line 250) ... ok
+test src\../README.md - (line 267) ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+all doctests ran in 1.51s; merged doctests compilation took 1.21s
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.21s
+   Doc-tests catalan_dggs
+
+exit=0
+
+> cargo test --locked --release --all-targets -- --include-ignored
+
+running 38 tests
+test analytic_base::prepared_slice_tests::prepared_slice_frames_retain_historical_domain_and_barycentric_errors ... ok
+test analytic_base::prepared_slice_tests::warp_triangle_normalizes_vertices_and_checks_corner_after_bary_normalization ... ok
+test bim::unit_tests::finish_defensively_selects_in_bounds_axis ... ok
+test geographic::inverse_performance_tests::equatorial_authalic_and_inverse_retain_relative_accuracy ... ok
+test geographic::inverse_performance_tests::surface_validate_rejects_underflowing_and_overflowing_radii ... ok
+test geographic::inverse_performance_tests::polar_extent_intersects_polygon_without_cancellation ... ok
+test hex_a3::geometry::tests::all_intrinsic_child_charts_are_oriented_similarities ... ok
+test hex_a3::complexity_regressions::face_adjacency_follows_at_most_one_recursive_branch_per_level ... ok
+test geographic::inverse_performance_tests::extent_contains_rejects_out_of_range_and_uses_periodic_dateline_shift ... ok
+test geographic::inverse_performance_tests::inverse_authalic_avoids_full_bisection_for_representative_latitudes ... ok
+test hex_metric::face_cache_tests::degenerate_interpolating_antipodal_edge_rejects_without_caching_nan ... ok
+test hex_metric::face_cache_tests::repeated_boundary_reuses_every_validated_face ... ok
+test mesh::unit_tests::signed_triangle_area_preserves_precision_and_sign_on_slender_triangles ... ok
+test native::export::tests::clipping_reuses_boundary_vertices_without_spikes ... ok
+test native::export::tests::encode_dggs_json_returns_resource_limit_when_subzones_exceed_max_zones ... ok
+test hex_metric::face_cache_tests::face_cache_keys_include_resolution ... ok
+test native::export::tests::polar_dead_zone_and_consecutive_polar_samples_produce_valid_geojson ... ok
+test hex_metric::face_cache_tests::invalid_delaunay_face_is_rejected_again_without_caching_failure ... ok
+test hex_metric::face_cache_tests::zero_and_tiny_site_budgets_preserve_historical_error_behavior ... ok
+test native::scale::tests::scale_and_meters_handle_extreme_exponents_without_overflow ... ok
+test native::sets::tests::compact_enforces_cumulative_max_visits_across_candidates ... ok
+test native::transport::tests::transport_rejects_antipodal_and_coincident_edges ... ok
+test spherical::unit_tests::angle_on_arc_and_spherical_clipping_are_accurate ... ok
+test spherical::unit_tests::interpolate_handles_antipodal_near_antipodal_and_invalid_inputs ... ok
+test smooth_map::unit_tests::constants_match_certified_rational_count ... ok
+test hex_metric::face_cache_tests::saturated_or_disabled_face_cache_recomputes_without_resource_rejection ... ok
+test native::support::tests::recorded_factory_requirements_preserve_visit_and_site_budget_rejections ... ok
+test spherical::unit_tests::rejects_multi_wound_star_and_self_intersecting_polygons ... ok
+test hex_metric::face_cache_tests::cached_boundary_center_margin_and_area_bits_match_historical_all_apertures ... ok
+test hex_a3::slice_dice::tests::slice_dice_shared_edges_and_inherited_corners_agree_at_deep_levels ... ok
+test native::smooth_catalan_tests::smooth_catalan_native_grid_snapshot_and_capabilities ... ok
+test native::support::tests::support_export_performs_no_geometric_center_evaluations ... ok
+test hex_a3::geometry::tests::intrinsic_face_charts_agree_at_every_shared_vertex ... ok
+test spherical::unit_tests::contains_holds_for_point_to_zone_across_deep_levels ... ok
+test analytic_base::prepared_slice_tests::prepared_slice_frames_preserve_all_root_face_bits_and_rotations ... ok
+test hex_a3::geometry::tests::intrinsic_deep_defect_neighborhood_is_delaunay ... ok
+test hex_a3::geometry::tests::intrinsic_deep_shared_edges_and_corners_remain_consistent ... ok
+test hex_a3::slice_dice::tests::smooth_catalan_shared_edges_corners_and_warm_start_agree_across_apertures ... ok
+
+test result: ok. 38 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 11 tests
+test from_primal_with_lawson_validation_and_regular_tetrahedron_degree3 ... ok
+test invalid_radius_and_spherical_cap_overflow_guards ... ok
+test mixed_aperture_a4_a3_amr_transition ... ok
+test json_schema_export_and_error_handling ... ok
+test storm_amr_l2_l3_l4_structure_lawson_and_operators ... ok
+test pentagon_apex_amr_grading_and_closure ... ok
+test lts_diffuse_step_numerical_accuracy_and_safety_guards ... ok
+test vertex_grading_false_build_with_predicate_and_small_subface_cap ... ok
+test coarse_equal_fine_a3_barycenter_ring_and_refine_barycenter_faces ... ok
+test strict_max_faces_limit_and_deep_l2_to_l8_lawson_stability ... ok
+test conservative_lts_and_spherical_diffusion_accuracy_matches_uniform_l4 ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+
+running 4 tests
+test analytical_face_map_is_permutation_equivariant_and_seam_consistent ... ok
+test global_certificate_rejects_a_non_delaunay_embedding ... ok
+test base_creation_checks_frequency_overflow_and_budget ... ok
+test pentakis_refinement_has_low_area_variation_and_compact_faces ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.31s
+
+
+running 9 tests
+test maximum_resolution_children_and_malformed_inputs_do_not_overflow ... ok
+test paper_lattice_geometry_and_hierarchy_are_consistent ... ok
+test rejects_indices_whose_geometry_leaves_the_face ... ok
+test rejects_out_of_domain_barycentric_coordinates ... ok
+test uses_paper_floor_rule_and_vertex_correction ... ok
+test rational_encoding_is_exact_and_float_encoding_matches_on_dyadic_inputs ... ok
+test all_lattice_boundary_points_encode_to_a_containing_in_face_cell ... ok
+test all_valid_index_bands_have_exactly_four_to_the_w_cells ... ok
+test exhaustive_geometry_matches_independent_midpoint_refinement ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+
+running 2 tests
+test invalid_and_over_budget_commands_fail_without_successful_json ... ok
+test new_native_commands_have_consistent_metrics_graphs_and_validation ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.28s
+
+
+running 1 test
+test exact_configuration_snapshots_preserve_recorded_grid_fingerprints ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 10 tests
+test a_long_nearly_antipodal_edge_does_not_amplify_the_moment_sum ... ok
+test surface_centroid_agrees_with_high_precision_intermediate_angle_fixture ... ok
+test octant_polygon_has_analytic_perimeter_and_surface_moment ... ok
+test native_metrics_remain_stable_for_tiny_intrinsic_cells ... ok
+test tiny_asymmetric_polygon_moments_do_not_cancel ... ok
+test unresolved_slender_polygon_centroids_return_errors ... ok
+test very_small_surface_moment_uses_scaled_normalization ... ok
+test physical_metrics_reject_underflow_instead_of_reporting_zero_area ... ok
+test unresolved_custom_grid_centroids_are_not_reported_as_valid_metrics ... ok
+test native_metrics_scale_correctly_and_cover_every_cell_family ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 8 tests
+test csr_hierarchy_non_a4_grid_and_zarr_v3_metadata ... ok
+test forged_nan_inf_overflow_and_wire_magic_isolation ... ok
+test adversarial_corrupt_truncated_and_bitflipped_shards_never_panic ... ok
+test iper_guarantees_hard_linf_and_conservation_on_rough_and_constant_fields ... ok
+test progressive_coarse_preview_and_partial_region_streaming ... ok
+test wavelet_orthogonality_and_lossless_roundtrip_multilevel ... ok
+test error_bounded_compression_conservation_and_hard_linf_a4_l1_l2_l3 ... ok
+test ordering_digest_rejects_mismatched_hierarchy_ordering_and_keeps_legacy_compat ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.28s
+
+
+running 2 tests
+test composed_apertures_preserve_geometry_and_hierarchy ... ok
+test cli_recognizes_composite_apertures_and_rejects_unimplemented_values ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+
+
+running 5 tests
+test recorded_snapshot_replays_exact_bits_and_foreign_ids ... ok
+test snapshot_budgets_are_checked_before_mesh_materialization ... ok
+test replay_rejects_hex_geometry_substitution_and_impossible_families ... ok
+test replay_rejects_versions_domains_geometry_and_noncanonical_bits ... ok
+test procedural_grids_round_trip_within_the_current_runtime ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.81s
+
+
+running 9 tests
+test innovation1_slice_dice_forward_inverts_inverse_across_all_faces ... ok
+test b2_spherical_polygon_intersection_area_symmetric_at_disparate_scales ... ok
+test tangent_transport_stencil_binary_seal_detects_per_field_tampering ... ok
+test b2_deep_level_geometric_hierarchy_stencil_preserves_area_closure ... ok
+test innovation1_deep_lookup_uses_constant_sites_all_apertures ... ok
+test compact_small_site_budget_does_not_poison_subsequent_candidates ... ok
+test b5_geojson_rejects_zero_segments_and_mbd_list_rejects_grid_flags ... ok
+test b1_materialize_small_cap_mobius_mesh_matches_sparse_query ... ok
+test innovation1_warm_start_matches_materialized_voronoi_all_apertures ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.39s
+
+
+running 8 tests
+test test_trisk_deep_review_regressions ... ok
+test test_json_export_and_untrusted_error_paths ... ok
+test test_dec_from_amr_2_to_1_complex ... ok
+test test_dec_complex_identities_uniform_and_apertures ... ok
+test test_spherical_helmholtz_hodge_decomposition_and_projection ... ok
+test test_trisk_on_amr_2_to_1_mesh ... ok
+test test_trisk_williamson5_isolated_mountain ... ok
+test test_trisk_williamson2_geostrophic_balance_and_convergence ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.83s
+
+
+running 2 tests
+test geometry_derived_finite_volume_coefficients_are_exported ... ok
+test portable_configuration_and_support_are_exported_for_consumers ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.28s
+
+
+running 8 tests
+test regular_icosahedral_dual_has_analytic_edge_lengths_and_masses ... ok
+test finite_volume_uses_existing_dual_checks_to_reject_non_delaunay_geometry ... ok
+test finite_volume_checks_halo_metric_visit_budget_and_keeps_unit_geometry_radius_independent ... ok
+test finite_volume_rejects_invalid_selection_foreign_configuration_and_resource_budgets ... ok
+test fine_resolution_finite_volume_patches_need_only_bounded_halo_geometry ... ok
+test closed_finite_volume_preserves_constants_mass_adjointness_and_dissipates_energy ... ok
+test finite_volume_patch_rows_are_identical_to_whole_level_rows ... ok
+test finite_volume_exports_native_graph_and_positive_reciprocal_edge_geometry ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 6 tests
+test authalic_coordinates_round_trip_and_honor_crs_axis_order ... ok
+test convex_spherical_intersection_distinguishes_contact_from_area ... ok
+test extent_longitude_identifies_both_dateline_representations ... ok
+test adjacent_fine_triangles_have_zero_area_intersection ... ok
+test geographic_bounds_include_arc_extrema_and_wrap_dateline ... ok
+test polygon_constructor_rejects_repeated_traversal ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 3 tests
+test extreme_unit_vectors_remain_finite_and_preserve_polar_accuracy ... ok
+test dense_geodetic_round_trips_preserve_latitude_and_dateline_axes ... ok
+test inverse_agrees_with_historical_bisection_across_hemispheres_and_poles ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+
+running 6 tests
+test invalid_selection_and_small_metric_budgets_fail ... ok
+test geometric_halos_include_every_parent_not_only_logical_parent ... ok
+test fine_resolution_patches_close_without_materializing_the_globe ... ok
+test weighted_transfer_preserves_constants_integrals_and_mass_adjoint ... ok
+test overlaps_match_all_pairs_clipping_and_both_direction_weights ... ok
+test geometric_cli_exposes_complete_center_and_cyclic_permutations ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+
+running 2 tests
+test graph_scalar_and_ring_traversal_use_visit_not_collection_budget ... ok
+test graph_queries_match_independent_all_pairs_shortest_paths ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 5 tests
+test hex_input_and_resource_limits_fail_cleanly ... ok
+test analytical_faces_and_edge_frames_form_a_closed_sphere ... ok
+test polygon_vertices_and_edge_ties_choose_the_smallest_closest_site ... ok
+test validated_hex_geometry_tiles_sphere_and_matches_nearest_site_oracle ... ok
+test implicit_a3_counts_and_shared_hierarchy_are_exact ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+
+
+running 7 tests
+test fine_level_shared_midpoint_has_deterministic_lowest_id ... ok
+test aperture_seven_has_unique_logical_parent_and_seven_or_six_children ... ok
+test materialized_and_sparse_lookup_agree_on_either_side_of_an_edge ... ok
+test sparse_metric_geometry_matches_globally_validated_levels ... ok
+test optimized_base_supports_each_aperture_and_locates_centers ... ok
+test implicit_faces_are_manifold_and_have_exact_aperture_counts ... ok
+test aperture_thirteen_preserves_manifold_and_hierarchy ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.44s
+
+
+running 8 tests
+test grouped_intrinsic_geometry_matches_primitive_refinement_steps ... ok
+test correction_is_rotation_equivariant_and_retains_birth_coordinates ... ok
+test native_geometry_policy_has_a_distinct_identity_and_preserves_legacy ... ok
+test intrinsic_refinement_prevents_exponential_pentagon_area_decay ... ok
+test legacy_pentagon_contraction_matches_the_planar_stencil_prediction ... ok
+test intrinsic_sparse_and_materialized_geometry_and_lookup_agree ... ok
+test cli_selects_intrinsic_geometry_and_rejects_inapplicable_choices ... ok
+test intrinsic_sparse_centers_and_areas_cover_the_checked_upper_domain ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.41s
+
+
+running 5 tests
+test small_triangle_area_avoids_global_cross_product_cancellation ... ok
+test invalid_indices_and_sparse_budgets_are_checked ... ok
+test fine_queries_remain_local_and_preserve_center_identity ... ok
+test sparse_metrics_match_independently_materialized_levels ... ok
+test sparse_random_queries_cover_every_supported_level ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+
+running 5 tests
+test stencil_rejects_invalid_families_selection_and_preflights_budgets ... ok
+test max_level_patches_need_no_geometry_or_whole_globe ... ok
+test patches_have_exact_halos_and_agree_with_whole_level_rows ... ok
+test whole_level_stencils_match_integer_neighbor_order_and_twelve_pentagons ... ok
+test cli_exports_checked_stencils_and_preserves_output_on_error ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+
+running 5 tests
+test boundaries_duplicates_wrong_levels_and_budgets_fail ... ok
+test high_level_patches_are_integer_only_with_large_global_ranks ... ok
+test patches_have_complete_related_input_union_and_exact_full_rows ... ok
+test exact_heterogeneous_rows_and_reciprocal_edges_for_all_families ... ok
+test cli_exports_exact_schema_and_rejects_invalid_relation ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+
+running 4 tests
+test invalid_embedding_fails_the_complete_audit_instead_of_skipping_cells ... ok
+test audit_preflights_visits_and_site_cache_and_handles_grouped_levels ... ok
+test scalar_triangle_audit_ignores_collection_limit_and_matches_paper_fixture ... ok
+test complete_hex_audits_match_independent_materialized_statistics ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.35s
+
+
+running 8 tests
+test disconnected_meshes_and_extreme_vectors_are_handled ... ok
+test closed_meshes_have_reciprocal_edges_and_spherical_area ... ok
+test finite_huge_off_plane_inputs_cannot_bypass_barycentric_validation ... ok
+test front_side_projection_remains_finite_as_the_horizon_is_approached ... ok
+test mesh_validation_rejects_unused_vertices_and_malformed_surfaces ... ok
+test projection_reconstructs_barycentrics_and_spherical_directions ... ok
+test projection_rejects_invalid_direction_face_and_horizon ... ok
+test public_icosahedron_has_twenty_regular_faces_and_twelve_vertices ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 4 tests
+test reference_scale_selection_is_checked_and_monotone ... ok
+test invalid_queries_are_rejected_even_when_a_predicate_can_short_circuit ... ok
+test native_geometry_and_hierarchy_preserve_underlying_contracts ... ok
+test dense_identity_is_a_bijection_and_rejects_foreign_configs ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.53s
+
+
+running 3 tests
+test native_apertures_expose_complete_grid_operations_and_distinct_identity ... ok
+test large_base_hex_lookup_does_not_cache_every_base_site ... ok
+test cli_can_select_analytical_base_and_aperture ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.38s
+
+
+running 7 tests
+test polar_boundary_does_not_create_an_extra_longitude_wedge ... ok
+test polar_caps_have_no_artificial_internal_meridian ... ok
+test geojson_closes_and_splits_seam_and_polar_rings ... ok
+test scalar_data_and_single_feature_limits_are_validated ... ok
+test file_compaction_and_dggs_data_round_trip ... ok
+test cli_rejects_invalid_or_over_budget_requests ... ok
+test cli_workflows_use_native_ids_and_parseable_json ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.93s
+
+
+running 3 tests
+test ordinals_are_bijective_across_level_boundaries_and_full_native_domain ... ok
+test crs_extents_preserve_axis_order_wrapping_and_boundary_coverage ... ok
+test typed_neighbors_are_reciprocal_and_geometry_free ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+
+running 5 tests
+test query_limits_reject_large_results_without_partial_success ... ok
+test triangular_subzone_random_access_is_exact_at_depth_thirty ... ok
+test compaction_preserves_declared_expansion_set_for_both_families ... ok
+test regional_flood_matches_exhaustive_polygon_tests ... ok
+test geometric_hex_subzones_are_not_graph_containment ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+
+running 5 tests
+test tensor_encoder_rejects_invalid_axes_and_non_scalar_values ... ok
+test null_singleton_and_regular_dimension_metadata_are_preserved ... ok
+test tensor_shapes_layout_and_axis_selections_are_strictly_validated ... ok
+test tensor_budgets_cover_all_fields_coordinates_and_checked_products ... ok
+test tensor_round_trip_uses_declared_axis_order_and_last_axis_fastest ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 1 test
+test every_neighbor_matches_independent_shared_edge_geometry ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+
+running 19 tests
+test earth_radius_matches_wgs84_authalic_exact_bits ... ok
+test handover_schedule_achieves_provably_minimum_switchover_count ... ok
+test intersect_intervals_merges_adjacent_unmerged_inputs ... ok
+test eccentric_kepler_equation_residual_and_ecef_rotation ... ok
+test invalid_orbits_and_walker_parameters_rejected ... ok
+test keplerian_iss_period_and_swath_geometry ... ok
+test handover_schedule_grazing_sub_nanosecond_pass_terminates ... ok
+test key_interval_normalization_and_u128_max_overflow_safety ... ok
+test sun_synchronous_700km_inclination_and_j2_precession_exact ... ok
+test zero_width_nadir_swath_and_hovering_uav_edge_cases ... ok
+test key_interval_intersect_and_union_match_bruteforce_oracle ... ok
+test refine_visibility_passes_multi_day_grazing_pass_not_missed ... ok
+test uav_altitude_shell_closed_envelope_boundary_collision ... ok
+test input_budget_and_error_hardening ... ok
+test uav_3d1d_corridor_conflict_detection_separates_space_altitude_and_time ... ok
+test cross_epoch_decompose_budget_cap_and_try_detect_corridor_conflicts ... ok
+test cover_swath_4d_coarse_dt_long_arc_and_near_antipodal_polar_step ... ok
+test sun_synchronous_revisit_and_morton_hilbert_agreement ... ok
+test leo_walker_delta_4d_swath_revisit_matches_direct_oracle_and_compresses ... ok
+
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.00s
+
+
+running 8 tests
+test slice_dice_rejects_ill_conditioned_nearly_antipodal_edges ... ok
+test slice_dice_matches_spherical_area_partition_and_reflection ... ok
+test slice_dice_preserves_local_area_by_independent_finite_difference ... ok
+test paper_reference_descendant_area_and_base_compactness_match_tables ... ok
+test paper_pentakis_matches_published_base_area_statistics ... ok
+test paper_reference_level_six_angular_distortion_matches_table ... ok
+test paper_compactness_table_matches_total_refinement_depth_six ... ok
+test paper_reference_is_available_natively_and_through_the_cli ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.76s
+
+
+running 4 tests
+test paper_base_supports_validated_voronoi_dual ... ok
+test native_and_cli_expose_paper_based_hex_extension ... ok
+test paper_refined_base_hex_second_levels_tile_sphere ... ok
+test paper_base_hex_first_refinements_are_delaunay_and_have_twelve_pentagons ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.80s
+
+
+running 3 tests
+test mbd_can_use_intersection_buckets ... ok
+test intersected_buckets_are_small_and_keep_points_and_edges ... ok
+test intersection_lookup_matches_exhaustive_on_rotated_refined_base ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+
+running 6 tests
+test tensor_native_api_is_available_without_cli_or_dggal_runtime ... ok
+test discovery_maps_all_58_reference_methods_with_explicit_limits ... ok
+test numeric_neighbor_and_extent_commands_match_native_contracts ... ok
+test delimiter_dimension_names_round_trip_with_structured_slice_pairs ... ok
+test new_commands_reject_inapplicable_options_and_invalid_ids ... ok
+test encode_data_and_slice_cli_round_trip_and_reject_ambiguous_slices ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.40s
+
+
+running 4 tests
+test point_encoding_handles_both_poles_and_face_vertex_ties ... ok
+test cell_centers_roundtrip_at_every_supported_resolution ... ok
+test hash_lookup_matches_exhaustive_with_no_fallbacks_on_sphere_and_seams ... ok
+test tiny_face_at_a_bucket_boundary_is_not_lost_to_angular_roundoff ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+
+running 2 tests
+test primal_snapshot_replays_exact_bits_and_metric_scoped_ids ... ok
+test primal_snapshot_rejects_metric_substitution_and_identity_tampering ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 5 tests
+test default_cli_uses_the_unshifted_catalan_primal_dual_levels ... ok
+test explicit_triangle_and_legacy_hex_recipes_keep_historical_identity ... ok
+test default_snapshot_replays_its_geometry_and_allows_resource_overrides ... ok
+test catalan_base_rejects_hidden_refinement_offsets_and_triangle_mode ... ok
+test explicit_catalan_recipe_and_generic_hex_selector_match_default ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.69s
+
+
+running 3 tests
+test primal_dual_factory_rejects_triangle_and_invalid_configuration ... ok
+test primal_dual_factory_preserves_explicit_family_surface_and_budgets ... ok
+test default_native_factory_selects_unshifted_catalan_hex4 ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 4 tests
+test primal_slice_dice_retains_sites_and_evaluates_fine_cells_with_small_budgets ... ok
+test projection_domain_accepts_rigid_reindexings_and_rejects_incompatible_bases ... ok
+test primal_point_lookup_matches_an_exhaustive_nearest_site_reference ... ok
+test aperture_four_direct_primal_levels_match_paper_mapped_meshes ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+
+running 3 tests
+test rational_ids_contain_their_exact_input ... ok
+test high_resolution_hex_edge_frames_match_shared_integer_vertices ... ok
+test high_resolution_hex_shared_hierarchy_is_reciprocal ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+
+running 9 tests
+test error_handling_and_resource_limits ... ok
+test tiny_regional_cells_bvh_and_cap_radius_cancellation_free ... ok
+test global_mesh_constructors_close_to_4pi ... ok
+test second_order_small_amplitude_preserves_positivity_and_dmp ... ok
+test cubed_sphere_s2_and_catalan_a4_bidirectional_bvh_and_conservation ... ok
+test catalan_cross_aperture_a3_a4_a7_chain_conservation_and_accuracy ... ok
+test healpix_like_and_catalan_a4_bidirectional_bvh_and_conservation ... ok
+test latlon_and_catalan_a4_bidirectional_bvh_and_conservation ... ok
+test amr_dec_and_smooth_catalan_conservative_remapping_and_json_fields ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.10s
+
+
+running 9 tests
+test analytical_warp_accepts_all_corner_permutations ... ok
+test base_constructors_validate_configuration_before_base_generation ... ok
+test inverse_rejects_nearly_flat_spherical_faces_in_either_orientation ... ok
+test inverse_thin_face_slices_stay_on_arc_and_respect_reflection ... ok
+test inverse_normalizes_accepted_near_unit_vertices ... ok
+test inverse_matches_high_precision_oracle_for_near_endpoint_slice ... ok
+test lookup_limits_total_candidate_storage_including_polar_faces ... ok
+test unsupported_paper_lookup_dimensions_are_rejected_before_base_generation ... ok
+test scalar_centroid_relationships_do_not_enumerate_child_collections ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 6 tests
+test invalid_hex_realizations_are_rejected_instead_of_returning_overlapping_polygons ... ok
+test high_resolution_implicit_hex_queries_do_not_materialize_the_globe ... ok
+test triangle_area_is_positive_and_additive_at_multiple_scales ... ok
+test spherical_encoding_is_rotation_equivariant_for_cell_interiors ... ok
+test rotated_and_deformed_meshes_preserve_lookup_completeness ... ok
+test higher_resolution_hex_base_meshes_are_supported ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+
+running 3 tests
+test scalar_encoder_budgets_all_property_values ... ok
+test scalar_decoder_budgets_all_selected_property_values ... ok
+test scalar_decoder_preserves_values_at_the_budget_boundary ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 7 tests
+test rejects_misordered_and_non_pentakis_triangles ... ok
+test forward_rejects_points_behind_apex_and_round_trips_near_apex_to_1e_15 ... ok
+test forward_inverse_round_trip_and_domain_error_rejections ... ok
+test ih_reflection_symmetry_and_all_90_seams_match_to_machine_precision ... ok
+test c1_seam_derivative_continuity_across_all_90_seams_vs_slice_dice_kink ... ok
+test smooth_pentakis_base_is_strict_delaunay_for_a4_l0_through_l4 ... ok
+test head_to_head_smooth_catalan_beats_slice_dice_on_voronoi_and_distortion ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+
+
+running 15 tests
+test coalesce_key_ranges_handles_edge_cases_and_dedup ... ok
+test coalesce_key_ranges_handles_unsorted_single_zero_gap_overlap_and_u64_max_overflow ... ok
+test physical_constants_and_cfl_shear_bound_are_exact ... ok
+test lts_amr_prefix_nesting_exact_for_2to1_hyperbolic_and_4to1_diffusive_subcycling ... ok
+test hamiltonian_face_sfc_cycle_is_valid_permutation_and_edge_adjacent_on_pentakis_seed ... ok
+test untrusted_spacetime_key_rejects_corrupt_metadata_and_trailing_bits_without_panic ... ok
+test hilbert_5d_exhaustive_and_curve_error_paths ... ok
+test boundary_values_all_pentagons_corners_and_full_78bit_payload ... ok
+test skilling_hilbert_2d_3d_4d_exhaustive_bijective_continuous_and_prefix_preserving ... ok
+test lattice_to_hex_cell_rejects_invalid_canonical_coordinates ... ok
+test primal_a4_digits_prefix_nesting_and_hilbert_rejection ... ok
+test error_validation_paths_reject_invalid_inputs ... ok
+test dual_hex_and_primal_face_bijections_are_exact_from_l0_to_l26 ... ok
+test full_128bit_key_roundtrip_all_regimes_curves_and_deep_levels_zero_bit_errors ... ok
+test moving_cyclone_trajectory_tube_coalesced_range_reads_beat_naive_time_first ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+
+running 1 test
+test large_base_mesh_and_hex_geometry_stress ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.63s
+
+
+running 8 tests
+test graph_support_checks_actual_neighbors_degree_and_pentagon_padding ... ok
+test geometric_support_rejects_tampering_in_all_public_array_contracts ... ok
+test support_documents_reject_foreign_grid_bounds_and_resource_limits ... ok
+test provenance_rejects_area_bit_changes_that_still_satisfy_closure ... ok
+test graph_support_distinguishes_complete_rows_from_complete_level_domains ... ok
+test support_provenance_binds_the_factory_configuration_even_when_topology_matches ... ok
+test parent_order_is_global_rank_order_and_does_not_change_physical_roles ... ok
+test geometric_support_covers_every_output_without_claiming_partial_input_columns ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+
+running 3 tests
+test full_cross_module_scientific_cascade_amr_dec_remap_codec_orbital ... ok
+test smooth_catalan_all_four_apertures_delaunay_and_locate_cascade ... ok
+test smooth_catalan_vs_slice_dice_trisk_williamson2_benchmark ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.76s
+
+
+running 4 tests
+test transport_triangle_holonomy_records_spherical_curvature ... ok
+test transport_has_resolved_frames_at_poles_and_seals_public_geometry ... ok
+test transport_preserves_bounded_halos_and_resource_rejection ... ok
+test native_transport_covers_pentagons_hexagons_and_exact_reciprocals ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 1 test
+test tests::records_all_twelve_pentagons_for_both_policies_and_every_aperture ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 1 test
+test tests::export_preserves_native_neighbors_and_explicit_pentagon_padding ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Compiling catalan-dggs v0.5.0 (<REPO_ROOT>)
+    Finished `release` profile [optimized] target(s) in 1m 18s
+     Running unittests src\lib.rs (target\release\deps\catalan_dggs-15024ba06dbabd83.exe)
+     Running unittests src\bin\mbd.rs (target\release\deps\mbd-774c0957d9ac5bd8.exe)
+     Running tests\amr.rs (target\release\deps\amr-2d7010124c73731f.exe)
+     Running tests\analytic_base.rs (target\release\deps\analytic_base-a8e5dbca9f8c0903.exe)
+     Running tests\bim.rs (target\release\deps\bim-fae06810d5186ba3.exe)
+     Running tests\capability_cli.rs (target\release\deps\capability_cli-38f1cb9bb0f1f93d.exe)
+     Running tests\capability_compatibility.rs (target\release\deps\capability_compatibility-22f3caf4f40d1840.exe)
+     Running tests\cell_metrics.rs (target\release\deps\cell_metrics-bcc36146007c5d27.exe)
+     Running tests\codec.rs (target\release\deps\codec-02a29009835b16d6.exe)
+     Running tests\composite_apertures.rs (target\release\deps\composite_apertures-f0ed9ecb161f3889.exe)
+     Running tests\configuration_snapshot.rs (target\release\deps\configuration_snapshot-6f66c43258bda89b.exe)
+     Running tests\debug_and_innovations.rs (target\release\deps\debug_and_innovations-1023367ee29b4d96.exe)
+     Running tests\dec.rs (target\release\deps\dec-39da7261ea6257a2.exe)
+     Running tests\embedding_provider_cli.rs (target\release\deps\embedding_provider_cli-f8401386a6733563.exe)
+     Running tests\finite_volume.rs (target\release\deps\finite_volume-70d5a69b66694788.exe)
+     Running tests\geographic.rs (target\release\deps\geographic-5219d484840542e4.exe)
+     Running tests\geographic_inverse.rs (target\release\deps\geographic_inverse-80a497ae8cae4d31.exe)
+     Running tests\geometric_hierarchy.rs (target\release\deps\geometric_hierarchy-aed37e345c95d741.exe)
+     Running tests\graph_queries.rs (target\release\deps\graph_queries-1871e82ea5b8df6b.exe)
+     Running tests\hex_a3.rs (target\release\deps\hex_a3-e80c8eb963efec2b.exe)
+     Running tests\hex_apertures.rs (target\release\deps\hex_apertures-513492b5335ffe87.exe)
+     Running tests\hex_geometry.rs (target\release\deps\hex_geometry-db09e5081e48371d.exe)
+     Running tests\hex_metric.rs (target\release\deps\hex_metric-6b719be52e9e0f96.exe)
+     Running tests\hex_stencil.rs (target\release\deps\hex_stencil-c75c00193f543c79.exe)
+     Running tests\hierarchy_stencil.rs (target\release\deps\hierarchy_stencil-1e9613cf74196d29.exe)
+     Running tests\level_validation.rs (target\release\deps\level_validation-173cc2f80b7ef260.exe)
+     Running tests\mesh_projection.rs (target\release\deps\mesh_projection-81080cf3f70e9fca.exe)
+     Running tests\native.rs (target\release\deps\native-2cd3abb0c79fcfa9.exe)
+     Running tests\native_apertures.rs (target\release\deps\native_apertures-88aace4afb9f0669.exe)
+     Running tests\native_cli.rs (target\release\deps\native_cli-458a487e98b3c662.exe)
+     Running tests\native_interop.rs (target\release\deps\native_interop-7a80532fae4ba619.exe)
+     Running tests\native_queries.rs (target\release\deps\native_queries-c7797b1c36a84db5.exe)
+     Running tests\native_tensor.rs (target\release\deps\native_tensor-b26aa3df388b2aed.exe)
+     Running tests\neighbors.rs (target\release\deps\neighbors-822e694454fdb785.exe)
+     Running tests\orbital.rs (target\release\deps\orbital-94d2788c4c3c1077.exe)
+     Running tests\paper_base.rs (target\release\deps\paper_base-d68b3381df3033db.exe)
+     Running tests\paper_hex_compatibility.rs (target\release\deps\paper_hex_compatibility-8e1667e4fd771b47.exe)
+     Running tests\paper_lookup.rs (target\release\deps\paper_lookup-aba7b61b0c374a9e.exe)
+     Running tests\parity_cli.rs (target\release\deps\parity_cli-7c617ddd738dcd4b.exe)
+     Running tests\point_location.rs (target\release\deps\point_location-7f84c1608407ae78.exe)
+     Running tests\primal_configuration_snapshot.rs (target\release\deps\primal_configuration_snapshot-715c9d47a863f46e.exe)
+     Running tests\primal_default_cli.rs (target\release\deps\primal_default_cli-b75927a80bbe1941.exe)
+     Running tests\primal_default_native.rs (target\release\deps\primal_default_native-e8d1a6529fdcb543.exe)
+     Running tests\primal_slice_dice.rs (target\release\deps\primal_slice_dice-28f128c7cd502606.exe)
+     Running tests\properties.rs (target\release\deps\properties-02fa7450c5ab15c5.exe)
+     Running tests\remap.rs (target\release\deps\remap-f15b27ae01aa82d2.exe)
+     Running tests\review_regressions.rs (target\release\deps\review_regressions-ae881136635c470a.exe)
+     Running tests\robustness.rs (target\release\deps\robustness-5b9b7419fc661e68.exe)
+     Running tests\scalar_data_budget.rs (target\release\deps\scalar_data_budget-f651eced3440abf6.exe)
+     Running tests\smooth_map.rs (target\release\deps\smooth_map-c7f7813bb4a68419.exe)
+     Running tests\spatiotemporal.rs (target\release\deps\spatiotemporal-534e05b2c739c86f.exe)
+     Running tests\stress.rs (target\release\deps\stress-035fdcbfa0138d2b.exe)
+     Running tests\support_metadata.rs (target\release\deps\support_metadata-49336d91836f1ca7.exe)
+     Running tests\system_cascade.rs (target\release\deps\system_cascade-b5bc4dfbb80bb038.exe)
+     Running tests\tangent_transport.rs (target\release\deps\tangent_transport-4cff061a0adae99d.exe)
+     Running unittests examples\aperture_quality.rs (target\release\examples\aperture_quality-fd9a4984b0d494e4.exe)
+     Running unittests examples\capability_snapshot.rs (target\release\examples\capability_snapshot-7135e0c4586aff7a.exe)
+     Running unittests examples\case_study_export.rs (target\release\examples\case_study_export-f0dac1288c32b1af.exe)
+     Running unittests examples\cpdg_export.rs (target\release\examples\cpdg_export-461f77926cf08c8a.exe)
+     Running unittests examples\hex_area_sample.rs (target\release\examples\hex_area_sample-fdee09cd130c826c.exe)
+     Running unittests examples\hex_defect_experiment.rs (target\release\examples\hex_defect_experiment-a9669beafefa683e.exe)
+     Running unittests examples\hex_research_benchmark.rs (target\release\examples\hex_research_benchmark-1c6be14007fe74e6.exe)
+     Running unittests examples\hex_research_experiment.rs (target\release\examples\hex_research_experiment-7304ce5f3575078e.exe)
+     Running unittests examples\inspect.rs (target\release\examples\inspect-69e8d5c6f7874bde.exe)
+     Running unittests examples\lookup_site_count.rs (target\release\examples\lookup_site_count-11b5de42feddd82c.exe)
+     Running unittests examples\paper_benchmark.rs (target\release\examples\paper_benchmark-1e511d5bffb21bc8.exe)
+     Running unittests examples\paper_defect_export.rs (target\release\examples\paper_defect_export-9d8c336b551f2ce5.exe)
+     Running unittests examples\paper_grid_export.rs (target\release\examples\paper_grid_export-57916bec3b062bac.exe)
+     Running unittests examples\paper_hex_area_sample.rs (target\release\examples\paper_hex_area_sample-fa0afcc5eae5324b.exe)
+     Running unittests examples\paper_hex_quality.rs (target\release\examples\paper_hex_quality-f8dab45f45f78686.exe)
+     Running unittests examples\paper_lookup_stats.rs (target\release\examples\paper_lookup_stats-bb960969cc9abcdb.exe)
+     Running unittests examples\paper_table_validation.rs (target\release\examples\paper_table_validation-057098bcc1c7ed01.exe)
+     Running unittests examples\report_current.rs (target\release\examples\report_current-bca78bbe50360524.exe)
+     Running unittests examples\report_data.rs (target\release\examples\report_data-0e5a6c9ad900276e.exe)
+
+exit=0
+
+> cargo run --locked --release --example inspect
+Triangular MBD: BimCell { face: 5, resolution: 12, a: 3624, b: 1284, c: 3282 }; area=0.00000003585695277637082 sr
+Triangle neighbors: [BimCell { face: 5, resolution: 12, a: 3625, b: 1284, c: 3282 }, BimCell { face: 5, resolution: 12, a: 3624, b: 1285, c: 3282 }, BimCell { face: 5, resolution: 12, a: 3624, b: 1284, c: 3283 }]
+Exact rational BIM: BimCell { face: 0, resolution: 12, a: 3413, b: 2730, c: 2048 }
+Aperture-3 dual: 812 cells; HexCell { resolution: 4, vertex: 309 }; area=0.015545017375586959 sr
+Hex neighbors: [HexCell { resolution: 4, vertex: 48 }, HexCell { resolution: 4, vertex: 424 }, HexCell { resolution: 4, vertex: 142 }, HexCell { resolution: 4, vertex: 423 }, HexCell { resolution: 4, vertex: 104 }, HexCell { resolution: 4, vertex: 418 }]
+Incident coarse parents: [HexCell { resolution: 3, vertex: 48 }, HexCell { resolution: 3, vertex: 142 }, HexCell { resolution: 3, vertex: 104 }]
+   Compiling catalan-dggs v0.5.0 (<REPO_ROOT>)
+    Finished `release` profile [optimized] target(s) in 0.89s
+     Running `target\release\examples\inspect.exe`
+
+exit=0
+

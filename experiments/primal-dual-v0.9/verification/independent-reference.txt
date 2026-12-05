@@ -1,0 +1,15 @@
+a13 L0: N=32 failures=0 oracle-neighbor-mismatches=0 CV=0.0290324199
+a13 L1: N=392 failures=0 oracle-neighbor-mismatches=0 CV=0.0234184476
+a13 L2: N=5072 failures=0 oracle-neighbor-mismatches=0 CV=0.00700538811
+a3 L0: N=32 failures=0 oracle-neighbor-mismatches=0 CV=0.0290324199
+a3 L1: N=92 failures=0 oracle-neighbor-mismatches=0 CV=0.047624477
+a3 L2: N=272 failures=0 oracle-neighbor-mismatches=0 CV=0.0232059543
+a4 L0: N=32 failures=0 oracle-neighbor-mismatches=0 CV=0.0290324199
+a4 L1: N=122 failures=0 oracle-neighbor-mismatches=0 CV=0.0319302479
+a4 L2: N=482 failures=0 oracle-neighbor-mismatches=0 CV=0.0179132055
+a4 L3: N=1922 failures=0 oracle-neighbor-mismatches=0 CV=0.00920061882
+a4 L4: N=7682 failures=0 oracle-neighbor-mismatches=0 CV=0.00463054385
+a7 L0: N=32 failures=0 oracle-neighbor-mismatches=0 CV=0.0290324199
+a7 L1: N=212 failures=0 oracle-neighbor-mismatches=0 CV=0.0321404433
+a7 L2: N=1472 failures=0 oracle-neighbor-mismatches=0 CV=0.0129232577
+C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\primal-dual-v0.9\reference-results.json

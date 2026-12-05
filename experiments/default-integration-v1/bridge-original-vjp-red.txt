@@ -1,0 +1,48 @@
+C:\Users\Chiranjib Chaudhuri\AppData\Roaming\Python\Python313\site-packages\pytest_asyncio\plugin.py:247: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session"
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+.F
+================================== FAILURES ===================================
+______ test_bridge_ordered_operator_matches_independent_torch[neighbor] _______
+
+kind = 'neighbor'
+
+    @pytest.mark.parametrize('kind',['neighbor','child','parent','prefix'])
+    def test_bridge_ordered_operator_matches_independent_torch(kind):
+        from pathlib import Path
+        from test_model_ops import make_layers
+        root=Path(__file__).resolve().parents[2]
+        names={'neighbor':('weight',),'child':('center_weight','center_bias','side_weight','side_bias'),
+               'parent':('weight',),'prefix':()}[kind]
+        labels={'neighbor':('dw',),'child':('dcenter_weight','dcenter_bias','dside_weight','dside_bias'),
+                'parent':('dw',),'prefix':()}[kind]
+        with np.load(root/'experiments/model-equivalence-v0.7/model-reference.npz',allow_pickle=False) as data:
+            layer=make_layers(data)[kind]
+            parameters=tuple(torch.tensor(getattr(layer,name).numpy(),requires_grad=True) for name in names)
+            key=kind+'_hidden_nan'
+            x=torch.tensor(data[key+'_x'],requires_grad=True)
+            visible=torch.tensor(data[key+'_visibility'])
+            y=torch_apply(layer,x,visible,parameters=parameters,parameter_names=names)
+            actual=torch.autograd.grad(y,(x,*parameters),torch.tensor(data[key+'_up']))
+            np.testing.assert_allclose(y.detach().numpy(),data[key+'_y'],atol=3e-5,rtol=3e-5)
+            for value,label in zip(actual,('dx',*labels)):
+>               np.testing.assert_allclose(value.numpy(),data[key+'_'+label],atol=3e-5,rtol=3e-5)
+E               AssertionError: 
+E               Not equal to tolerance rtol=3e-05, atol=3e-05
+E               
+E               Mismatched elements: 27 / 48 (56.2%)
+E               Max absolute difference among violations: 0.63382226
+E               Max relative difference among violations: 1.
+E                ACTUAL: array([[[0., 0., 0.],
+E                       [0., 0., 0.],
+E                       [0., 0., 0.],...
+E                DESIRED: array([[[ 0.      ,  0.      ,  0.      ],
+E                       [-0.074847,  0.003206, -0.046266],
+E                       [-0.082712,  0.016336, -0.038751],...
+
+gpu\tests\test_torch_bridge.py:47: AssertionError
+=========================== short test summary info ===========================
+FAILED gpu\tests\test_torch_bridge.py::test_bridge_ordered_operator_matches_independent_torch[neighbor]
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 1 passed in 17.14s

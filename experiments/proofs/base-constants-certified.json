@@ -1,0 +1,156 @@
+{
+  "schema": "catalan-base-realization-interval-certificate-v1",
+  "theorem": "paper/hex-dggs/sections/03_global_theory.md, equations (1) and (6)",
+  "status": "certified facewise distortion/area constants, conditional on the stated global realization/refinement hypotheses",
+  "global_homeomorphism_certified": false,
+  "assumptions": [
+    "the normalized radial affine face maps glue to a global homeomorphism onto the unit sphere",
+    "the exact embedded intrinsic equilateral refinement hypotheses of section 3.1 hold"
+  ],
+  "normalization_model": "parse exported JSON coordinates as binary64, treat each stored dyadic value exactly, then normalize every vertex in exact real Euclidean arithmetic; all normalizations are interval-enclosed",
+  "formulas": {
+    "A": "[v1-v0,(2*v2-v1-v0)/sqrt(3)]",
+    "d": "abs(v0 dot ((v1-v0) cross (v2-v0)))/norm((v1-v0) cross (v2-v0))",
+    "lambda_max": "(g00+g11+sqrt((g00-g11)^2+4*g01^2))/2",
+    "lambda_min": "det(Gram)/lambda_max",
+    "c": "min_faces d*sigma_min(A)",
+    "C": "max_faces sigma_max(A)/d",
+    "L": "F0*(1-cos(c/2))/4",
+    "U": "(F0+4)*C^2/24"
+  },
+  "arithmetic": {
+    "library": "Python standard-library decimal and fractions only",
+    "precision_digits": 80,
+    "elementary_rounding": "ROUND_FLOOR lower endpoints; ROUND_CEILING upper endpoints",
+    "sqrt_rounding": "correctly rounded Decimal.sqrt at ROUND_HALF_EVEN, widened by next_minus/next_plus in the same precision context",
+    "cosine_bound": "exact Fraction alternating series for 1-cos(x): S32 lower, S33 upper; checked 0<=x<=1; directed Decimal conversion",
+    "endpoint_encoding": "exact decimal strings; do not parse into binary64 when retaining the certificate"
+  },
+  "self_tests": {
+    "passed": 7,
+    "method": "exact Fraction corner containment, squared-root containment, exact normalized rational vector, exact face and small singular-value cases, rational cosine partials, ambient precision independence"
+  },
+  "generator": {
+    "path": "paper/hex-dggs/proofs/certify_base_constants.py",
+    "sha256": "058b400d069bb7c15a1f2adbea4c32be5a257dd9306a02088d3205addb7af0ff",
+    "python": "3.13.5"
+  },
+  "certificates": [
+    {
+      "source": {
+        "path": "experiments/paper-study-v1/defect-results.json",
+        "sha256": "09d00be362018bff8b27ce5269d34c2efbce71826e4f30d090751cd6516cfacf",
+        "schema": "paper-defects-v1",
+        "binary64_vertices_big_endian_sha256": "636d16060ff3c9e0b33bb1df5fc38f97f2c842c868bb26f16ac4955b5fc29002"
+      },
+      "base_refinement": 4,
+      "vertex_count": 7682,
+      "face_count": 15360,
+      "all_exported_faces_evaluated": true,
+      "all_face_gram_determinants_proved_positive": true,
+      "all_face_plane_distances_proved_positive": true,
+      "c_lower": "0.037409124525578789495970340916491093443799537524103290674212560121508330485682756",
+      "C_upper": "0.047759386173379209877598467347984048753584191245379148744440667263868041009686205",
+      "L_lower": "0.67171286276227271796184561656979048781008607178547545788768806140011717069789617",
+      "U_upper": "1.4601938991290407528632319876041210592534668651207635675264414822165900872602297",
+      "enclosures": {
+        "c": {
+          "lower": "0.037409124525578789495970340916491093443799537524103290674212560121508330485682756",
+          "upper": "0.037409124525578789495970340916491093443799537524103290674212560121508330485684721"
+        },
+        "C": {
+          "lower": "0.047759386173379209877598467347984048753584191245379148744440667263868041009683690",
+          "upper": "0.047759386173379209877598467347984048753584191245379148744440667263868041009686205"
+        },
+        "L": {
+          "lower": "0.67171286276227271796184561656979048781008607178547545788768806140011717069789617",
+          "upper": "0.67171286276227271796184561656979048781008607178547545788768806140011717069796680"
+        },
+        "U": {
+          "lower": "1.4601938991290407528632319876041210592534668651207635675264414822165900872600757",
+          "upper": "1.4601938991290407528632319876041210592534668651207635675264414822165900872602297"
+        }
+      },
+      "facewise_ranges": {
+        "d": {
+          "lower": "0.99967047484678516803451599375212571073758510229091936528976200339316415125540762",
+          "upper": "0.99969363115368166046001229052507704458086423525313760630373632952129009043272550"
+        },
+        "sigma_min": {
+          "lower": "0.037420589028267932658341954356616880089313125833695839322988623017738241552664754",
+          "upper": "0.041926454734130677245526643909348846421758080515008765030402307080264108860342231"
+        },
+        "sigma_max": {
+          "lower": "0.045056560841720561599446903372149437968376153916368253282901921046382079653474531",
+          "upper": "0.047743752719327062559597484957425899383233332145444096941128115854900856788910911"
+        },
+        "signed_plane_numerator": {
+          "lower": "0.0015251318441735924852203904192403045757022761559851067954708959533123356172535671",
+          "upper": "0.0016900434316015552411252490287493229411314878622699994353863120089636485216003922"
+        }
+      },
+      "extremal_lower_c_face": 12032,
+      "extremal_upper_C_face": 2594,
+      "conditional_on_global_radial_atlas_homeomorphism": true,
+      "global_homeomorphism_certified": false
+    },
+    {
+      "source": {
+        "path": "experiments/paper-study-v1/base-catalan-k1-reference.json",
+        "sha256": "9a3ae0340974744d7d3a71cb5d0fffa58e48291f42893c23e886cd68ab74ec12",
+        "schema": "paper-native-grid-v1",
+        "binary64_vertices_big_endian_sha256": "09060bef935fb787a0da2ea4dff2c5fba2456b19c9f9712dbd4aa29d8aab324c"
+      },
+      "base_refinement": 1,
+      "vertex_count": 122,
+      "face_count": 240,
+      "all_exported_faces_evaluated": true,
+      "all_face_gram_determinants_proved_positive": true,
+      "all_face_plane_distances_proved_positive": true,
+      "c_lower": "0.29546638590308491823262758399082099634098463724833388754446344250360679918960655",
+      "C_upper": "0.37978346914256638596869634288292664863361469521519687803212357489841569948691429",
+      "L_lower": "0.65356291791873948723115904108444987557353435870091038980666068975752609755155457",
+      "U_upper": "1.4663940815786205217683225308061728419559932805726764807813753479078778321822346",
+      "enclosures": {
+        "c": {
+          "lower": "0.29546638590308491823262758399082099634098463724833388754446344250360679918960655",
+          "upper": "0.29546638590308491823262758399082099634098463724833388754446344250360679918960963"
+        },
+        "C": {
+          "lower": "0.37978346914256638596869634288292664863361469521519687803212357489841569948691072",
+          "upper": "0.37978346914256638596869634288292664863361469521519687803212357489841569948691429"
+        },
+        "L": {
+          "lower": "0.65356291791873948723115904108444987557353435870091038980666068975752609755155457",
+          "upper": "0.65356291791873948723115904108444987557353435870091038980666068975752609755156833"
+        },
+        "U": {
+          "lower": "1.4663940815786205217683225308061728419559932805726764807813753479078778321822068",
+          "upper": "1.4663940815786205217683225308061728419559932805726764807813753479078778321822346"
+        }
+      },
+      "facewise_ranges": {
+        "d": {
+          "lower": "0.97902479459030354156695717080912719081881158283139977688976309216537786627380360",
+          "upper": "0.98046252392273069953307310109638840959412776619962849401930785433213579651900668"
+        },
+        "sigma_min": {
+          "lower": "0.30135408411221471739058134794972607004378489383228967600347670746628394628284875",
+          "upper": "0.33151245341018054790799956174990204940415014579553164177107134699535905600714603"
+        },
+        "sigma_max": {
+          "lower": "0.36416686067902049015175927309728197055344796741621501076984131081351666167787928",
+          "upper": "0.37181743286609394074366687178200984648956598699823921657736185875576370979885708"
+        },
+        "signed_plane_numerator": {
+          "lower": "0.095141163837082409342174108586958575272736112880594009584427463233562356678012153",
+          "upper": "0.10450905435257410731959961733479783718690204372918117363707002084067917079587618"
+        }
+      },
+      "extremal_lower_c_face": 36,
+      "extremal_upper_C_face": 57,
+      "conditional_on_global_radial_atlas_homeomorphism": true,
+      "global_homeomorphism_certified": false
+    }
+  ]
+}

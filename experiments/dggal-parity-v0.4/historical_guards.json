@@ -1,0 +1,29 @@
+{
+  "all_passed": true,
+  "checks": [
+    {
+      "command": [
+        "cargo",
+        "run",
+        "--locked",
+        "--quiet",
+        "--example",
+        "capability_snapshot"
+      ],
+      "exit_status": 1,
+      "rejected": true
+    },
+    {
+      "command": [
+        "C:\\ProgramData\\anaconda3\\python.exe",
+        "experiments/native-capabilities-v0.3/package_capabilities.py"
+      ],
+      "exit_status": 1,
+      "rejected": true
+    }
+  ],
+  "unchanged_sha256": {
+    "experiments\\native-capabilities-v0.3\\snapshot.json": "6f379fa015cba3eb4f7c9aa29a8584cac85a2bc0b313a14072af9767a4a463c2",
+    "experiments\\native-capabilities-v0.3\\source_manifest.json": "0da7dad8fdfe8fcf9d8a9f649c27bd99b68aaeab117ab8758adcde34f077983b"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "kind": "exploratory deterministic geometry; no inferential significance tests",
+  "complete_configurations": 174,
+  "complete_cell_observations": 5065128,
+  "intrinsic_complete_configurations": 78,
+  "intrinsic_complete_cell_observations": 2294976,
+  "sample_configurations": 36,
+  "requested_sample_observations": 216000,
+  "lineage_queries_per_policy": {
+    "legacy": 140712,
+    "balanced": 140712,
+    "intrinsic": 140712
+  },
+  "lineage_errors": {
+    "legacy": 0,
+    "balanced": 1440,
+    "intrinsic": 0
+  },
+  "maximum_complete_area_closure_error": 1.9113599591946695e-12,
+  "independent_meshes": 36,
+  "independent_cell_observations": 682902,
+  "maximum_independent_relative_area_difference": 3.328293196602772e-11,
+  "asymptotic_regular_pentagon_bound": {
+    "conditional": true,
+    "base_neighbor_angle": 0.04005591657260188,
+    "lower": 0.7767432699746748,
+    "upper": 0.8900685857927703,
+    "q5": 0.872677996249965
+  },
+  "python": "3.13.5",
+  "numpy": "2.3.5"
+}

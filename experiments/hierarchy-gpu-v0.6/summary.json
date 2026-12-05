@@ -1,0 +1,326 @@
+[
+  {
+    "file": "case-01-restriction-a3.json",
+    "kind": "restriction",
+    "level": 5,
+    "aperture": 3,
+    "channels": 32,
+    "out_channels": 32,
+    "dtype": "float32",
+    "input_cells": 21872,
+    "output_cells": 7292,
+    "topology": {
+      "edges": 51032,
+      "min_degree": 6,
+      "max_degree": 7,
+      "mean_degree": 6.9983543609435,
+      "reverse_max_degree": 3,
+      "forward_padding_ratio": 1.0002351465746981,
+      "reverse_padding_ratio": 1.2857814704499138
+    },
+    "selected": "fused",
+    "median_ms": {
+      "fused": 0.2017
+    },
+    "oracle": {
+      "all_passed": true,
+      "rows": 7292,
+      "execution": "actual retained timed runner; original and changed input replay",
+      "maximum_absolute_error": {
+        "fused": {
+          "original": 4.399863240411861e-07,
+          "changed_input": 3.856494930065679e-07
+        }
+      }
+    }
+  },
+  {
+    "file": "case-02-prolongation-a3.json",
+    "kind": "prolongation",
+    "level": 6,
+    "aperture": 3,
+    "channels": 32,
+    "out_channels": 32,
+    "dtype": "float16",
+    "input_cells": 7292,
+    "output_cells": 21872,
+    "topology": {
+      "edges": 51032,
+      "min_degree": 1,
+      "max_degree": 3,
+      "mean_degree": 2.333211411850768,
+      "reverse_max_degree": 7,
+      "forward_padding_ratio": 1.2857814704499138,
+      "reverse_padding_ratio": 1.0002351465746981
+    },
+    "selected": "fused",
+    "median_ms": {
+      "fused": 0.19340000000000002
+    },
+    "oracle": {
+      "all_passed": true,
+      "rows": 21872,
+      "execution": "actual retained timed runner; original and changed input replay",
+      "maximum_absolute_error": {
+        "fused": {
+          "original": 1.0402873158454895e-06,
+          "changed_input": 7.729977369308472e-07
+        }
+      }
+    }
+  },
+  {
+    "file": "case-03-pool-max-a4.json",
+    "kind": "pool-max",
+    "level": 4,
+    "aperture": 4,
+    "channels": 16,
+    "dtype": "float32",
+    "input_cells": 30722,
+    "output_cells": 7682,
+    "topology": {
+      "edges": 53762,
+      "min_degree": 6,
+      "max_degree": 7,
+      "mean_degree": 6.998437906795106,
+      "reverse_max_degree": 2,
+      "forward_padding_ratio": 1.0002232059819203,
+      "reverse_padding_ratio": 1.1428890294259886
+    },
+    "selected": "fused",
+    "median_ms": {
+      "fused": 0.19935
+    },
+    "oracle": {
+      "all_passed": true,
+      "rows": 7682,
+      "execution": "actual retained timed runner; original and changed input replay",
+      "maximum_absolute_error": {
+        "fused": {
+          "original": 0.0,
+          "changed_input": 0.0
+        }
+      }
+    }
+  },
+  {
+    "file": "case-04-laplacian-a3.json",
+    "kind": "laplacian",
+    "level": 6,
+    "aperture": 3,
+    "channels": 32,
+    "dtype": "float32",
+    "input_cells": 21872,
+    "output_cells": 21872,
+    "topology": {
+      "edges": 153092,
+      "min_degree": 6,
+      "max_degree": 7,
+      "mean_degree": 6.999451353328457,
+      "reverse_max_degree": 7,
+      "forward_padding_ratio": 1.0000783842395422,
+      "reverse_padding_ratio": 1.0000783842395422
+    },
+    "selected": "fused",
+    "median_ms": {
+      "fused": 0.47225
+    },
+    "oracle": {
+      "all_passed": true,
+      "rows": 21872,
+      "execution": "actual retained timed runner; original and changed input replay",
+      "maximum_absolute_error": {
+        "fused": {
+          "original": 3.1789143850602386e-07,
+          "changed_input": 2.682209014892578e-07
+        }
+      }
+    }
+  },
+  {
+    "file": "case-05-diffusion-a7.json",
+    "kind": "diffusion",
+    "level": 4,
+    "aperture": 7,
+    "channels": 16,
+    "dtype": "float16",
+    "input_cells": 72032,
+    "output_cells": 72032,
+    "topology": {
+      "edges": 504212,
+      "min_degree": 6,
+      "max_degree": 7,
+      "mean_degree": 6.9998334073745,
+      "reverse_max_degree": 7,
+      "forward_padding_ratio": 1.0000237995129033,
+      "reverse_padding_ratio": 1.0000237995129033
+    },
+    "selected": "fused",
+    "median_ms": {
+      "fused": 10.54315
+    },
+    "oracle": {
+      "all_passed": true,
+      "rows": 72032,
+      "execution": "actual retained timed runner; original and changed input replay",
+      "maximum_absolute_error": {
+        "fused": {
+          "original": 1.5894571925301193e-07,
+          "changed_input": 7.947285984855057e-08
+        }
+      }
+    }
+  },
+  {
+    "file": "case-06-polynomial-a3.json",
+    "kind": "polynomial",
+    "level": 5,
+    "aperture": 3,
+    "channels": 16,
+    "out_channels": 16,
+    "order": 3,
+    "dtype": "float16",
+    "input_cells": 7292,
+    "output_cells": 7292,
+    "topology": {
+      "edges": 51032,
+      "min_degree": 6,
+      "max_degree": 7,
+      "mean_degree": 6.9983543609435,
+      "reverse_max_degree": 7,
+      "forward_padding_ratio": 1.0002351465746981,
+      "reverse_padding_ratio": 1.0002351465746981
+    },
+    "selected": "packed",
+    "median_ms": {
+      "packed": 0.937,
+      "split": 1.0775000000000001
+    },
+    "oracle": {
+      "all_passed": true,
+      "rows": 7292,
+      "execution": "actual retained timed runner; original and changed input replay",
+      "maximum_absolute_error": {
+        "packed": {
+          "original": 0.0008823999669402838,
+          "changed_input": 0.000661888625472784
+        },
+        "split": {
+          "original": 0.0008823999669402838,
+          "changed_input": 0.000661888625472784
+        }
+      }
+    }
+  },
+  {
+    "file": "case-07-restriction-a9.json",
+    "kind": "restriction",
+    "level": 2,
+    "aperture": 9,
+    "channels": 16,
+    "out_channels": 16,
+    "dtype": "float32",
+    "input_cells": 21872,
+    "output_cells": 2432,
+    "topology": {
+      "edges": 75332,
+      "min_degree": 26,
+      "max_degree": 31,
+      "mean_degree": 30.97532894736842,
+      "reverse_max_degree": 4,
+      "forward_padding_ratio": 1.0007964742738809,
+      "reverse_padding_ratio": 1.1613656878882812
+    },
+    "selected": "fused",
+    "median_ms": {
+      "fused": 0.34005
+    },
+    "oracle": {
+      "all_passed": true,
+      "rows": 2432,
+      "execution": "actual retained timed runner; original and changed input replay",
+      "maximum_absolute_error": {
+        "fused": {
+          "original": 1.7397540102992437e-07,
+          "changed_input": 1.4879760690256205e-07
+        }
+      }
+    }
+  },
+  {
+    "file": "case-08-prolongation-a49.json",
+    "kind": "prolongation",
+    "level": 2,
+    "aperture": 49,
+    "channels": 16,
+    "out_channels": 16,
+    "dtype": "float32",
+    "input_cells": 1472,
+    "output_cells": 72032,
+    "topology": {
+      "edges": 72032,
+      "min_degree": 1,
+      "max_degree": 1,
+      "mean_degree": 1.0,
+      "reverse_max_degree": 49,
+      "forward_padding_ratio": 1.0,
+      "reverse_padding_ratio": 1.0013327410039983
+    },
+    "selected": "fused",
+    "median_ms": {
+      "fused": 2.0972
+    },
+    "oracle": {
+      "all_passed": true,
+      "rows": 72032,
+      "execution": "actual retained timed runner; original and changed input replay",
+      "maximum_absolute_error": {
+        "fused": {
+          "original": 6.895978295062832e-07,
+          "changed_input": 4.86843120928171e-07
+        }
+      }
+    }
+  },
+  {
+    "file": "case-09-polynomial-a4.json",
+    "kind": "polynomial",
+    "level": 4,
+    "aperture": 4,
+    "channels": 16,
+    "out_channels": 16,
+    "order": 2,
+    "dtype": "float32",
+    "input_cells": 7682,
+    "output_cells": 7682,
+    "topology": {
+      "edges": 53762,
+      "min_degree": 6,
+      "max_degree": 7,
+      "mean_degree": 6.998437906795106,
+      "reverse_max_degree": 7,
+      "forward_padding_ratio": 1.0002232059819203,
+      "reverse_padding_ratio": 1.0002232059819203
+    },
+    "selected": "split",
+    "median_ms": {
+      "packed": 1.0056500000000002,
+      "split": 0.80445
+    },
+    "oracle": {
+      "all_passed": true,
+      "rows": 7682,
+      "execution": "actual retained timed runner; original and changed input replay",
+      "maximum_absolute_error": {
+        "packed": {
+          "original": 7.473573466754146e-07,
+          "changed_input": 4.1449413634708776e-07
+        },
+        "split": {
+          "original": 7.680426756806469e-07,
+          "changed_input": 4.5905559831194154e-07
+        }
+      }
+    }
+  }
+]

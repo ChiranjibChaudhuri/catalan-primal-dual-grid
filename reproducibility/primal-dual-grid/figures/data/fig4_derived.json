@@ -1,0 +1,204 @@
+{
+  "script": "figures/scripts/fig4_area.py",
+  "a4_pentagon_floor_closed_form": [
+    {
+      "L": 0,
+      "N": 32,
+      "b_L": "0.962519307136781",
+      "floor_percent": "2.90324198527123",
+      "inside_certified_b_L_enclosure": true,
+      "inside_certified_floor_enclosure": true,
+      "measured_b_L": 0.9625193071367817,
+      "abs_diff_measured_b_L": 4.02053334223902e-16
+    },
+    {
+      "L": 1,
+      "N": 122,
+      "b_L": "0.908078787195846",
+      "floor_percent": "3.03605773631529",
+      "inside_certified_b_L_enclosure": true,
+      "inside_certified_floor_enclosure": true,
+      "measured_b_L": 0.9080787871958459,
+      "abs_diff_measured_b_L": 2.3640446459224404e-17
+    },
+    {
+      "L": 2,
+      "N": 482,
+      "b_L": "0.894817335205591",
+      "floor_percent": "1.68068321770564",
+      "inside_certified_b_L_enclosure": true,
+      "inside_certified_floor_enclosure": true,
+      "measured_b_L": 0.8948173352055909,
+      "abs_diff_measured_b_L": 8.877851727836746e-17
+    },
+    {
+      "L": 3,
+      "N": 1922,
+      "b_L": "0.891522281893427",
+      "floor_percent": "0.859833735015518",
+      "measured_b_L": 0.8915222818934269,
+      "abs_diff_measured_b_L": 2.929339899792601e-16
+    },
+    {
+      "L": 4,
+      "N": 7682,
+      "b_L": "0.890699766261103",
+      "floor_percent": "0.432328664911258",
+      "inside_certified_b_L_enclosure": true,
+      "inside_certified_floor_enclosure": true,
+      "measured_b_L": 0.8906997662611044,
+      "abs_diff_measured_b_L": 1.4990285825518438e-15
+    },
+    {
+      "L": 5,
+      "N": 30722,
+      "b_L": "0.890494215001005",
+      "floor_percent": "0.216465045784647",
+      "measured_b_L": 0.8904942150010043,
+      "abs_diff_measured_b_L": 8.246456328276799e-16
+    },
+    {
+      "L": 6,
+      "N": 122882,
+      "b_L": "0.890442832033797",
+      "floor_percent": "0.108270088351694",
+      "measured_b_L": 0.8904428320337924,
+      "abs_diff_measured_b_L": 5.01659585810954e-15
+    },
+    {
+      "L": 7,
+      "N": 491522,
+      "b_L": "0.890429986594903",
+      "floor_percent": "0.054139739118096"
+    },
+    {
+      "L": 8,
+      "N": 1966082,
+      "b_L": "0.89042677525411",
+      "floor_percent": "0.0270704564037039",
+      "inside_certified_b_L_enclosure": true,
+      "inside_certified_floor_enclosure": true,
+      "measured_b_L": 0.8904267752540979,
+      "abs_diff_measured_b_L": 1.2129468409639668e-14
+    }
+  ],
+  "cv_over_floor": {
+    "A3L0": 1.0000000000000075,
+    "A3L1": 1.0809641786471351,
+    "A3L2": 1.0615265717401623,
+    "A3L3": 1.0512047126041526,
+    "A3L4": 1.070338552534279,
+    "A3L5": 1.0520494968027407,
+    "A4L0": 0.9999999999999954,
+    "A4L1": 1.0517009436670468,
+    "A4L2": 1.065828781601048,
+    "A4L3": 1.0700462716109942,
+    "A4L4": 1.0710702816185511,
+    "A4L5": 1.0712919239278673,
+    "A4L6": 1.0713248070399086,
+    "A4L8": 1.0713124421888482,
+    "A7L0": 1.0000000000000075,
+    "A7L1": 1.0763138961011118,
+    "A7L2": 1.0771815265754794,
+    "A7L3": 1.081947769982141,
+    "A13L0": 1.0000000000000075,
+    "A13L1": 1.0877598052500577,
+    "A13L2": 1.0584360709768459,
+    "A13L3": 1.1180668672851817
+  },
+  "cv_over_floor_range_L_ge_1": [
+    1.0512047126041526,
+    1.1180668672851817
+  ],
+  "observed_normalized_area_range_all_22_configs": [
+    0.863762203684683,
+    1.050653144743802
+  ],
+  "a4_L8_map": {
+    "zones": 1966082,
+    "dev_min": -0.10957322474590558,
+    "dev_max": 0.00448076374324291,
+    "area_source": "compare/cache/cpdg-a4-L8/lib_area.f64 (Rust SphericalPolygon::area)",
+    "share_zones_larger_than_average": 0.9383840551920012,
+    "zones_on_seed_edges": 22982,
+    "zones_on_seed_edges_max_dev": -1.170559116192571e-06,
+    "zones_off_seed_edges_share_positive": 0.9494827852400802,
+    "hexagons_on_pentagon_face_edges_by_distance_to_pentagon": [
+      {
+        "dist_to_pentagon_rad": [
+          0.0,
+          0.02
+        ],
+        "zones": 420,
+        "mean_dev": -0.0037859011242823205,
+        "min_dev": -0.01741600428574186,
+        "max_dev": -0.0003682734471452953
+      },
+      {
+        "dist_to_pentagon_rad": [
+          0.02,
+          0.05
+        ],
+        "zones": 720,
+        "mean_dev": -0.00012314465087929694,
+        "min_dev": -0.00028229871839824394,
+        "max_dev": -4.9610638228170245e-05
+      },
+      {
+        "dist_to_pentagon_rad": [
+          0.05,
+          0.1
+        ],
+        "zones": 1200,
+        "mean_dev": -2.277929941137837e-05,
+        "min_dev": -4.468745469243807e-05,
+        "max_dev": -1.113769024296829e-05
+      },
+      {
+        "dist_to_pentagon_rad": [
+          0.1,
+          0.2
+        ],
+        "zones": 2400,
+        "mean_dev": -5.1250098602217505e-06,
+        "min_dev": -1.0551870321839907e-05,
+        "max_dev": -2.429661031810859e-06
+      },
+      {
+        "dist_to_pentagon_rad": [
+          0.2,
+          0.4
+        ],
+        "zones": 4740,
+        "mean_dev": -1.428213950441085e-06,
+        "min_dev": -2.367716707585288e-06,
+        "max_dev": -1.170559116192571e-06
+      },
+      {
+        "dist_to_pentagon_rad": [
+          0.4,
+          0.6523581407843682
+        ],
+        "zones": 5840,
+        "mean_dev": -7.039960765654657e-06,
+        "min_dev": -0.0015387996655857883,
+        "max_dev": -1.2269980516066425e-06
+      }
+    ],
+    "note": "on a seed edge = site within 1e-9 rad of one of the 90 seed edges",
+    "raster_samples": "9000x4500 supersampled to 3000x1500",
+    "zones_hit_by_sample_grid": 1966060,
+    "zones_added_at_site_sample": 22,
+    "zones_rendered": 1966082
+  },
+  "face_centres_max_dist_to_L8_site": 1.9229626863835638e-16,
+  "zoom": {
+    "centre_xyz": [
+      0.85065080835204,
+      0.0,
+      0.5257311121191336
+    ],
+    "half_width_deg": 1.25,
+    "zones_drawn": 596
+  }
+}

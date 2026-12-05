@@ -1,0 +1,165 @@
+{
+ "grid": "cpdg-a4",
+ "level": 4,
+ "scale": "S",
+ "N": 7682,
+ "edge_geometry": "great-circle arcs between consecutive circumcentre vertices (exact polygon, no densification)",
+ "centre_used": "GridQuery::center (generating site)",
+ "edge_class_counts": {
+  "5": 12,
+  "6": 7670
+ },
+ "setup_seconds": 0.07420730590820312,
+ "versions": {
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "scipy": "1.15.3",
+  "h3": {
+   "c": "4.4.1",
+   "python": "4.4.2"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "dggal": null,
+  "ecrt": null,
+  "note": "DGGAL not used for this grid; the installed-but-unused dggal 0.0.4 label was cleared (2026-12-04)"
+ },
+ "rust_export_meta": {
+  "configuration_id": "df59720a4e81e20167a861a8fb82f6b6bcbd02e69967df8b7e4cdda2c5ee2c89",
+  "count": 7682,
+  "degree5_count": 12,
+  "export_seconds": 0.0224036,
+  "grid": "cpdg-a4",
+  "level": 4,
+  "library_area_sum_sr": 12.566370614359263,
+  "library_closure_rel": 7.105427357601002e-15,
+  "surface": "unit sphere (Surface::Sphere { radius: 1.0 })",
+  "vertex_count_histogram": {
+   "5": 12,
+   "6": 7670
+  }
+ },
+ "delaunay": {
+  "seconds": 0.10306239128112793,
+  "degree_counts": {
+   "5": 12,
+   "6": 7670
+  }
+ },
+ "densification": {
+  "applies": false,
+  "sequence": [
+   {
+    "r": null,
+    "seconds": 1.2767047882080078,
+    "total_vertices": 46080,
+    "signed_area_sign_counts": {
+     "neg": 0,
+     "pos": 7682
+    },
+    "closure_rel": 0.0,
+    "cv_percent": 0.4630543848782693,
+    "min": 0.8906997662611053,
+    "max": 1.0047931868057256,
+    "max_over_min": 1.1280941399856328,
+    "ipq_mean": 0.8996388744622461,
+    "ipq_min": 0.8648689922760708
+   }
+  ],
+  "final_r": null,
+  "converged": true,
+  "criterion": "all of CV, min, max, max/min, IPQ mean, IPQ min change by <= 1e-06 relative between successive doublings (CV alternatively <= 1e-06 percentage points)"
+ },
+ "metrics": {
+  "N": 7682,
+  "area_sum_sr_fsum": 12.566370614359172,
+  "closure_rel": 0.0,
+  "mean_area_sr": 0.0016358201789064273,
+  "nominal_area_sr": 0.001635820178906427,
+  "norm_area": {
+   "cv_percent": 0.4630543848782693,
+   "min": 0.8906997662611053,
+   "max": 1.0047931868057256,
+   "max_over_min": 1.1280941399856328,
+   "mean": 1.0
+  },
+  "ipq": {
+   "mean": 0.8996388744622461,
+   "min": 0.8648689922760708,
+   "max": 0.9047705516703975
+  },
+  "ipq_by_edge_count": {
+   "5": {
+    "n": 12,
+    "mean": 0.8648689922760711,
+    "min": 0.8648689922760708,
+    "max": 0.8648689922760718
+   },
+   "6": {
+    "n": 7670,
+    "mean": 0.8996932732348971,
+    "min": 0.8940653635255623,
+    "max": 0.9047705516703975
+   }
+  },
+  "norm_area_by_edge_count": {
+   "5": {
+    "n": 12,
+    "mean": 0.8906997662611055,
+    "min": 0.8906997662611053,
+    "max": 0.8906997662611055
+   },
+   "6": {
+    "n": 7670,
+    "mean": 1.000171004277036,
+    "min": 0.9829031979835853,
+    "max": 1.0047931868057256
+   }
+  },
+  "perimeter_mean_rad": 0.15115067191552595,
+  "ipq_non_hexagon": {
+   "n": 12,
+   "mean": 0.8648689922760711,
+   "min": 0.8648689922760708
+  }
+ },
+ "native_area_check": {
+  "native_norm_area_cv_percent": 0.46305438487826933,
+  "native_norm_area_min": 0.8906997662611051,
+  "native_norm_area_max": 1.0047931868057258,
+  "max_rel_diff_measured_vs_native": 4.440892098500626e-16,
+  "native_closure_rel": 0.0,
+  "native_source": "SphericalPolygon::area (Rust)"
+ },
+ "residual": [
+  {
+   "r": null,
+   "seconds": 2.086240291595459,
+   "mean": 1.0279536486104669e-13,
+   "max": 5.629940957874169e-13,
+   "min": -8.881784197001252e-16,
+   "median": 7.077671781985373e-14,
+   "area_weighted_global": 1.0278948553315968e-13,
+   "zones_clipped": 6515,
+   "zones_residual_gt_1e-9": 0,
+   "edge5": {
+    "n": 12,
+    "mean": 5.2023200562227125e-14,
+    "max": 7.860379014346108e-14
+   },
+   "edge6": {
+    "n": 7670,
+    "mean": 1.0287479979867196e-13,
+    "max": 5.629940957874169e-13
+   }
+  }
+ ],
+ "lattice_check": {
+  "points": 2000000,
+  "r": null,
+  "misassigned_fraction": 0.0,
+  "binomial_se": 7.071067811865475e-154,
+  "seconds": 3.122739315032959,
+  "compare_to": "residual area_weighted_global"
+ },
+ "total_seconds": 6.824832201004028
+}

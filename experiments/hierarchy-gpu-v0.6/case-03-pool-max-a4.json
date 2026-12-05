@@ -1,0 +1,115 @@
+{
+  "stage": "hierarchy-gpu-v0.6",
+  "kind": "pool-max",
+  "level": 4,
+  "aperture": 4,
+  "order": null,
+  "device": "CUDA",
+  "renderer": "PTXRenderer",
+  "nvidia_smi": "NVIDIA RTX A2000 8GB Laptop GPU, 8192 MiB, 573.57, 8.6",
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "tinygrad": "0.14.0",
+  "numpy": "2.2.6",
+  "configuration": "638db11bd51f35c3205608a9c86e628b4a38c852b4423e541e11466f6e6d61d4",
+  "input_level": 5,
+  "output_level": 4,
+  "input_cells": 30722,
+  "output_cells": 7682,
+  "input_channels": 16,
+  "output_channels": 16,
+  "dtype": "float32",
+  "accumulation_output": "float32",
+  "seed": 23,
+  "beam": 0,
+  "topology": {
+    "edges": 53762,
+    "min_degree": 6,
+    "max_degree": 7,
+    "mean_degree": 6.998437906795106,
+    "reverse_max_degree": 2,
+    "forward_padding_ratio": 1.0002232059819203,
+    "reverse_padding_ratio": 1.1428890294259886
+  },
+  "setup": {
+    "topology_seconds": 0.40586649999022484,
+    "upload_seconds": 0.041161700151860714,
+    "compile_warmup_tune_seconds": 0.3280877999495715
+  },
+  "timing_scope": "synchronized host wall time for uploaded fixed-shape warmed TinyJit; excludes topology, transfers, compilation, oracles",
+  "tuning": {
+    "selected": "fused",
+    "median_ms": {
+      "fused": 0.19935
+    },
+    "records": {
+      "fused": {
+        "median_ms": 0.19935,
+        "minimum_ms": 0.1919,
+        "maximum_ms": 0.2213,
+        "samples_ms": [
+          0.2104,
+          0.2147,
+          0.2064,
+          0.1983,
+          0.213,
+          0.2213,
+          0.1982,
+          0.1965,
+          0.2005,
+          0.1971,
+          0.1966,
+          0.2071,
+          0.1969,
+          0.1982,
+          0.2081,
+          0.2037,
+          0.2018,
+          0.1946,
+          0.197,
+          0.1949,
+          0.1955,
+          0.1919,
+          0.194,
+          0.2045,
+          0.1948,
+          0.215,
+          0.2034,
+          0.1999,
+          0.1988,
+          0.2052
+        ]
+      }
+    },
+    "iterations": 30,
+    "warmup": 5,
+    "device": "CUDA",
+    "input_shape": [
+      1,
+      30722,
+      16
+    ],
+    "dtype": "dtypes.float"
+  },
+  "oracle": {
+    "all_passed": true,
+    "rows": 7682,
+    "execution": "actual retained timed runner; original and changed input replay",
+    "maximum_absolute_error": {
+      "fused": {
+        "original": 0.0,
+        "changed_input": 0.0
+      }
+    }
+  },
+  "source_sha256": {
+    "src/native/hierarchy.rs": "d7932007aae44f162121934251af7cd56c51c4aa71bca0f2c278815e7daaf587",
+    "src/bin/mbd.rs": "ab0975ab575c77f4494813bf15ccb4d1047567cddccdc23a7aeb1e80df573429",
+    "gpu/catalan_dggs_gpu/topology.py": "6dbd4678d11760f3a1d8303317b661e5fb7800dc9316faa5b6d65bdfceea44a7",
+    "gpu/catalan_dggs_gpu/operators.py": "823472bc17c8cadf3061afb46303a04c777250ce1a98253595d00c4efa390ecb",
+    "gpu/catalan_dggs_gpu/multiscale.py": "b61dd66ccf7dc5919ff951c3fb2977a7362f825bdf65d869bd50c19d22752544",
+    "gpu/catalan_dggs_gpu/execution.py": "0e9d21642f513440a207923094202ea3ea8242544d285529c1778e1d132a3266",
+    "gpu/catalan_dggs_gpu/reference_operators.py": "6b905e68305e34f4230fb95a1e36dd1e945f94d1743baaa032390234f5f8bb7f",
+    "gpu/catalan_dggs_gpu/operator_benchmark.py": "87bb50966192634514410edb7437e8e317e365019ac3f050d0e5533c6536fbdf"
+  }
+}

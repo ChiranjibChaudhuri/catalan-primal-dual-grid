@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\ivea3h-performance-v0.8\dggal_benchmark.py", line 156, in <module>
+    main()
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\ivea3h-performance-v0.8\dggal_benchmark.py", line 140, in main
+    suite(g, name, 16, bounded_disk())
+                       ^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\ivea3h-performance-v0.8\dggal_benchmark.py", line 130, in bounded_disk
+    if neighbor not in seen:
+       ^^^^^^^^^^^^^^^^^^^^
+TypeError: unhashable type: 'DGGRSZone'

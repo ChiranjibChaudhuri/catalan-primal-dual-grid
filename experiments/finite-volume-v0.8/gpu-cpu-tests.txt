@@ -1,0 +1,16 @@
+test_corrupt_weights_padding_identity_units_and_support_are_rejected (test_finite_volume.FiniteVolumeHostTests.test_corrupt_weights_padding_identity_units_and_support_are_rejected) ... ok
+test_full_metric_reciprocity_areas_cfl_and_patch_rows (test_finite_volume.FiniteVolumeHostTests.test_full_metric_reciprocity_areas_cfl_and_patch_rows) ... ok
+test_independent_matrix_has_constants_mass_adjoint_energy_and_cfl (test_finite_volume.FiniteVolumeHostTests.test_independent_matrix_has_constants_mass_adjoint_energy_and_cfl) ... ok
+test_native_metric_loader_api_is_available (test_finite_volume.FiniteVolumeHostTests.test_native_metric_loader_api_is_available) ... ok
+test_sample_and_cache_preserve_float64_geometry_without_gpu_import (test_finite_volume.FiniteVolumeHostTests.test_sample_and_cache_preserve_float64_geometry_without_gpu_import) ... ok
+test_diffusion_rejects_steps_unrepresentable_in_execution_precision (test_finite_volume.FiniteVolumeTensorTests.test_diffusion_rejects_steps_unrepresentable_in_execution_precision) ... ok
+test_edge_gradient_divergence_and_both_adjoints_handle_pentagon_padding (test_finite_volume.FiniteVolumeTensorTests.test_edge_gradient_divergence_and_both_adjoints_handle_pentagon_padding) ... ok
+test_fixed_signature_replay_tracks_changed_features_and_visibility (test_finite_volume.FiniteVolumeTensorTests.test_fixed_signature_replay_tracks_changed_features_and_visibility) ... ok
+test_full_grid_masked_mass_energy_cfl_and_physical_units (test_finite_volume.FiniteVolumeTensorTests.test_full_grid_masked_mass_energy_cfl_and_physical_units) ... ok
+test_laplacian_forward_and_transpose_gradient_match_independent_matrices (test_finite_volume.FiniteVolumeTensorTests.test_laplacian_forward_and_transpose_gradient_match_independent_matrices) ... ok
+test_patch_rows_and_shared_input_gradients_match_full_grid (test_finite_volume.FiniteVolumeTensorTests.test_patch_rows_and_shared_input_gradients_match_full_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 13.886s
+
+OK

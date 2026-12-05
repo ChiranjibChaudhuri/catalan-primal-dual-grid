@@ -1,0 +1,9 @@
+   Compiling catalan-dggs v0.5.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.93s
+     Running unittests src\lib.rs (target\debug\deps\catalan_dggs-b4cda700d5b1c9ef.exe)
+
+running 1 test
+test hex_a3::slice_dice::tests::slice_dice_shared_edges_and_inherited_corners_agree_at_deep_levels ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 14 filtered out; finished in 0.11s
+

@@ -1,0 +1,6 @@
+test_feature_adjoint_lowering_avoids_quadratic_reduction (test_convolution.ConvolutionTests.test_feature_adjoint_lowering_avoids_quadratic_reduction) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 3.945s
+
+OK

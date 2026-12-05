@@ -1,0 +1,84 @@
+{
+  "implementation": "catalan-dggs-gpu",
+  "version": "0.5.0",
+  "tinygrad": "0.14.0",
+  "numpy": "2.2.6",
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "device": "CUDA",
+  "renderer": "PTXRenderer",
+  "architecture": "unknown",
+  "nvidia_smi": "NVIDIA RTX A2000 8GB Laptop GPU, 8192 MiB, 573.57, 8.6",
+  "grid": {
+    "configuration": "8ffdaab2d9e0dc1a56e63f39ced906570ea42b60744af448f615f7b2d07cc811",
+    "level": 2,
+    "aperture": 3,
+    "paper_refinements": 0
+  },
+  "shape": {
+    "batch": 1,
+    "input_cells": 272,
+    "output_cells": 272,
+    "in_channels": 8,
+    "out_channels": 8
+  },
+  "mode": "isotropic",
+  "depthwise": false,
+  "dtype": "float32",
+  "accumulation_output": "float32",
+  "beam": 0,
+  "seed": 5,
+  "setup": {
+    "topology_seconds": 0.04288069996982813,
+    "layer_upload_seconds": 2.0829650999512523,
+    "compile_warmup_tuning_seconds": 2.0619512000121176
+  },
+  "timing_scope": "synchronized host wall time; uploaded inputs and warmed TinyJit; excludes topology/transfers/compilation",
+  "tuning": {
+    "selected": "packed",
+    "median_ms": {
+      "packed": 0.3788,
+      "split": 0.4646
+    },
+    "records": {
+      "packed": {
+        "median_ms": 0.3788,
+        "minimum_ms": 0.3556,
+        "maximum_ms": 0.404,
+        "samples_ms": [
+          0.404,
+          0.3788,
+          0.3556
+        ]
+      },
+      "split": {
+        "median_ms": 0.4646,
+        "minimum_ms": 0.3037,
+        "maximum_ms": 0.5531,
+        "samples_ms": [
+          0.3037,
+          0.4646,
+          0.5531
+        ]
+      }
+    },
+    "iterations": 3,
+    "warmup": 3,
+    "device": "CUDA",
+    "input_shape": [
+      1,
+      272,
+      8
+    ],
+    "dtype": "dtypes.float"
+  },
+  "output_cells_per_second": 718057.0221752903,
+  "oracle": {
+    "sampled_output_rows": 128,
+    "maximum_absolute_error": {
+      "packed": 4.0265230438762956e-07,
+      "split": 2.973344281897994e-07
+    },
+    "all_passed": true
+  }
+}

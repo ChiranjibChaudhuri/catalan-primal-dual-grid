@@ -1,0 +1,107 @@
+{
+  "device": "CPU",
+  "dtype": "float64",
+  "rows": [
+    {
+      "x": -6.0,
+      "tinygrad_gelu": -5.940731573339519e-09,
+      "fp64_erf_form_gelu": -5.919525869479969e-09,
+      "tinygrad_gelu_vjp": -3.558118789743694e-08,
+      "fp64_erf_form_vjp": -3.546870945402639e-08,
+      "tinygrad_erf_vjp": 2.648225935724608e-16,
+      "ideal_erf_derivative": 2.617301239249265e-16
+    },
+    {
+      "x": -3.0,
+      "tinygrad_gelu": -0.00404990184394427,
+      "fp64_erf_form_gelu": -0.00404969409489031,
+      "tinygrad_gelu_vjp": -0.01194556458081874,
+      "fp64_erf_form_vjp": -0.01194564720418392,
+      "tinygrad_erf_vjp": 0.0001393172935900319,
+      "ideal_erf_derivative": 0.00013925305194674786
+    },
+    {
+      "x": -1.0,
+      "tinygrad_gelu": -0.15865526383236372,
+      "fp64_erf_form_gelu": -0.15865525393145702,
+      "tinygrad_gelu_vjp": -0.08331507399831403,
+      "fp64_erf_form_vjp": -0.08331547058768635,
+      "tinygrad_erf_vjp": 0.41510810978507773,
+      "ideal_erf_derivative": 0.4151074974205947
+    },
+    {
+      "x": -0.1,
+      "tinygrad_gelu": -0.04601721056028303,
+      "fp64_erf_form_gelu": -0.0460172162722971,
+      "tinygrad_gelu_vjp": 0.4204769128401772,
+      "fp64_erf_form_vjp": 0.4204769079752698,
+      "tinygrad_erf_vjp": 1.1171491299373497,
+      "ideal_erf_derivative": 1.1171516067889369
+    },
+    {
+      "x": -1e-07,
+      "tinygrad_gelu": -4.9999995960551786e-08,
+      "fp64_erf_form_gelu": -4.9999996010577195e-08,
+      "tinygrad_gelu_vjp": 0.4999999197110356,
+      "fp64_erf_form_vjp": 0.49999992021154394,
+      "tinygrad_erf_vjp": 1.1283863580465576,
+      "ideal_erf_derivative": 1.1283791670955012
+    },
+    {
+      "x": 0.0,
+      "tinygrad_gelu": 0.0,
+      "fp64_erf_form_gelu": 0.0,
+      "tinygrad_gelu_vjp": 0.5,
+      "fp64_erf_form_vjp": 0.5,
+      "tinygrad_erf_vjp": 0.0,
+      "ideal_erf_derivative": 1.1283791670955126
+    },
+    {
+      "x": 1e-07,
+      "tinygrad_gelu": 5.000000403944821e-08,
+      "fp64_erf_form_gelu": 5.00000039894228e-08,
+      "tinygrad_gelu_vjp": 0.5000000802889644,
+      "fp64_erf_form_vjp": 0.5000000797884561,
+      "tinygrad_erf_vjp": 1.1283863580465576,
+      "ideal_erf_derivative": 1.1283791670955012
+    },
+    {
+      "x": 0.1,
+      "tinygrad_gelu": 0.053982789439716974,
+      "fp64_erf_form_gelu": 0.053982783727702904,
+      "tinygrad_gelu_vjp": 0.5795230871598228,
+      "fp64_erf_form_vjp": 0.5795230920247302,
+      "tinygrad_erf_vjp": 1.1171491299373497,
+      "ideal_erf_derivative": 1.1171516067889369
+    },
+    {
+      "x": 1.0,
+      "tinygrad_gelu": 0.8413447361676363,
+      "fp64_erf_form_gelu": 0.841344746068543,
+      "tinygrad_gelu_vjp": 1.083315073998314,
+      "fp64_erf_form_vjp": 1.0833154705876864,
+      "tinygrad_erf_vjp": 0.41510810978507773,
+      "ideal_erf_derivative": 0.4151074974205947
+    },
+    {
+      "x": 3.0,
+      "tinygrad_gelu": 2.995950098156056,
+      "fp64_erf_form_gelu": 2.99595030590511,
+      "tinygrad_gelu_vjp": 1.0119455645808186,
+      "fp64_erf_form_vjp": 1.011945647204184,
+      "tinygrad_erf_vjp": 0.0001393172935900319,
+      "ideal_erf_derivative": 0.00013925305194674786
+    },
+    {
+      "x": 6.0,
+      "tinygrad_gelu": 5.999999994059268,
+      "fp64_erf_form_gelu": 5.999999994080474,
+      "tinygrad_gelu_vjp": 1.0000000355811878,
+      "fp64_erf_form_vjp": 1.0000000354687093,
+      "tinygrad_erf_vjp": 2.648225935724608e-16,
+      "ideal_erf_derivative": 2.617301239249265e-16
+    }
+  ],
+  "interpretation": "Pinned polynomial-erf autodiff has zero erf derivative at0; the GELU derivative remains1/2 there because its erf-derivative term is multiplied by x. Mathematical ideal and numerical implementation are distinct.",
+  "dependency_source_sha256": "7a276360bad9a23c4ffb34af61c543bd7453ae787d47f6352b658697a85753f8"
+}

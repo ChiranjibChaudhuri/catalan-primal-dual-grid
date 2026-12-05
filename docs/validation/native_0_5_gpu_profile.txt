@@ -1,0 +1,57 @@
+
+compiling:   0%|                                          | 0/1 [00:00<?, ?it/s]
+compiling E_2_4                                   : 100%|\u2588| 1/1 [00:00<00:00, 10.95it/s]
+compiling E_2_4                                   : 100%|\u2588| 1/1 [00:00<00:00, 10.93it/s]
+
+compiling:   0%|                                          | 0/3 [00:00<?, ?it/s]
+compiling r_17_16_8_2_6                           :  33%|\u258e| 1/3 [00:00<00:01,  1.08it/s]
+compiling E_119_16_2_4                            :  67%|\u258b| 2/3 [00:00<00:00,  2.03it/s]
+compiling r_17_16_2_4_16                          : 100%|\u2588| 3/3 [00:01<00:00,  2.82it/s]
+compiling r_17_16_2_4_16                          : 100%|\u2588| 3/3 [00:01<00:00,  2.82it/s]
+
+compiling:   0%|                                          | 0/2 [00:00<?, ?it/s]
+compiling r_17_16_2_4_6                           :  50%|\u258c| 1/2 [00:00<00:00,  3.39it/s]
+compiling r_17_16_2_4_8_8                         : 100%|\u2588| 2/2 [00:00<00:00,  5.89it/s]
+compiling r_17_16_2_4_8_8                         : 100%|\u2588| 2/2 [00:00<00:00,  5.88it/s]
+opened device NPY from pid:35288
+opened device CUDA from pid:35288
+*** CUDA       1 copy    7.44 KB,    CUDA <- NPY                arg  2 mem   0.00 GB tm   1880.64ms/  1880.64ms (      0 GFLOPS    0|0      GB/s)
+*** CUDA       2 copy    1.86 KB,    CUDA <- NPY                arg  2 mem   0.00 GB tm    218.60us/  1880.86ms (      0 GFLOPS    0|0      GB/s)
+*** CUDA       3 copy    1.06 KB,    CUDA <- NPY                arg  2 mem   0.00 GB tm    236.20us/  1881.09ms (      0 GFLOPS    0|0      GB/s)
+*** CUDA       4 copy      512 B,    CUDA <- NPY                arg  2 mem   0.00 GB tm    229.70us/  1881.32ms (      0 GFLOPS    0|0      GB/s)
+*** CUDA       5 E_2_4                                          arg  1 mem   0.00 GB tm     98.24us/  1881.42ms (      0 GFLOPS    0|0      GB/s)
+*** CUDA       6 copy    8.50 KB,    CUDA <- NPY                arg  2 mem   0.00 GB tm    240.10us/  1881.66ms (      0 GFLOPS    0|0      GB/s)
+scheduled     3 kernels in   203.27 ms | CACHE MISS 137405a9 |     615 uops in cache | C:\ProgramData\anaconda3\Lib\contextlib.py:85
+*** CUDA       7 E_119_16_2_4                                   arg  4 mem   0.00 GB tm     55.87us/  1881.72ms (      1 GFLOPS    1|2      GB/s)
+*** CUDA       8 r_17_16_8_2_6                                  arg  3 mem   0.00 GB tm     50.18us/  1881.77ms (      0 GFLOPS    2|2      GB/s)
+*** CUDA       9 r_17_16_2_4_16                                 arg  4 mem   0.00 GB tm     51.17us/  1881.82ms (      1 GFLOPS    1|3      GB/s)
+scheduled     3 kernels in    10.22 ms |  cache hit 137405a9 |     994 uops in cache | C:\ProgramData\anaconda3\Lib\contextlib.py:85
+JIT captured 1 linears with 1 inputs
+JIT GRAPHing batch with 3 kernels
+*** CUDA      10 batched 3                                      arg  1 mem   0.00 GB tm     43.01us/  1881.86ms (      3 GFLOPS    4|9      GB/s)
+*** CUDA      11 batched 3                                      arg  1 mem   0.00 GB tm     35.84us/  1881.90ms (      3 GFLOPS    5|11     GB/s)
+*** CUDA      12 batched 3                                      arg  1 mem   0.00 GB tm     44.03us/  1881.94ms (      3 GFLOPS    4|9      GB/s)
+*** CUDA      13 batched 3                                      arg  1 mem   0.00 GB tm     31.74us/  1881.97ms (      4 GFLOPS    6|12     GB/s)
+*** CUDA      14 batched 3                                      arg  1 mem   0.00 GB tm     28.67us/  1882.00ms (      4 GFLOPS    6|14     GB/s)
+scheduled     3 kernels in    44.99 ms | CACHE MISS df00b2e8 |    1225 uops in cache | C:\ProgramData\anaconda3\Lib\contextlib.py:85
+*** CUDA      15 E_119_16_2_4                                   arg  4 mem   0.00 GB tm    292.86us/  1882.29ms (      0 GFLOPS    0|0      GB/s)
+*** CUDA      16 r_17_16_2_4_6                                  arg  3 mem   0.00 GB tm     57.34us/  1882.35ms (      0 GFLOPS    1|1      GB/s)
+*** CUDA      17 r_17_16_2_4_8_8                                arg  5 mem   0.00 GB tm     48.13us/  1882.40ms (      1 GFLOPS    1|4      GB/s)
+scheduled     3 kernels in     2.12 ms |  cache hit df00b2e8 |    1412 uops in cache | C:\ProgramData\anaconda3\Lib\contextlib.py:85
+JIT captured 1 linears with 1 inputs
+JIT GRAPHing batch with 3 kernels
+*** CUDA      18 batched 3                                      arg  1 mem   0.00 GB tm     12.29us/  1882.41ms (      9 GFLOPS   14|31     GB/s)
+*** CUDA      19 batched 3                                      arg  1 mem   0.00 GB tm     26.62us/  1882.44ms (      4 GFLOPS    7|14     GB/s)
+*** CUDA      20 batched 3                                      arg  1 mem   0.00 GB tm     20.48us/  1882.46ms (      6 GFLOPS    9|19     GB/s)
+*** CUDA      21 batched 3                                      arg  1 mem   0.00 GB tm     18.43us/  1882.48ms (      6 GFLOPS   10|21     GB/s)
+*** CUDA      22 batched 3                                      arg  1 mem   0.00 GB tm     46.08us/  1882.52ms (      3 GFLOPS    4|8      GB/s)
+opened device PYTHON from pid:35288
+scheduled     3 kernels in     4.20 ms |  cache hit 137405a9 |    1412 uops in cache | C:\ProgramData\anaconda3\Lib\contextlib.py:85
+*** CUDA      23 E_119_16_2_4                                   arg  4 mem   0.00 GB tm    139.58us/  1882.66ms (      0 GFLOPS    1|1      GB/s)
+*** CUDA      24 r_17_16_8_2_6                                  arg  3 mem   0.00 GB tm     86.02us/  1882.75ms (      0 GFLOPS    1|1      GB/s)
+*** CUDA      25 r_17_16_2_4_16                                 arg  4 mem   0.00 GB tm     45.06us/  1882.79ms (      2 GFLOPS    1|4      GB/s)
+scheduled     3 kernels in     7.66 ms |  cache hit df00b2e8 |    1427 uops in cache | C:\ProgramData\anaconda3\Lib\contextlib.py:85
+*** CUDA      26 E_119_16_2_4                                   arg  4 mem   0.00 GB tm    116.74us/  1882.91ms (      0 GFLOPS    1|1      GB/s)
+*** CUDA      27 r_17_16_2_4_6                                  arg  3 mem   0.00 GB tm     26.62us/  1882.94ms (      1 GFLOPS    2|2      GB/s)
+*** CUDA      28 r_17_16_2_4_8_8                                arg  5 mem   0.00 GB tm     20.48us/  1882.96ms (      4 GFLOPS    2|9      GB/s)
+SMALL_TIMINGS {'packed': 0.3788, 'split': 0.4646}

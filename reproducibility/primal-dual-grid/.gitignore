@@ -1,0 +1,5 @@
+# Regenerable bulk data (scripts and hashes are committed; see each SUMMARY/README)
+data/analysis/validation/raw/
+data/analysis/compare/cache/
+data/analysis/compare/**/target/
+__pycache__/

@@ -1,0 +1,26 @@
+{
+  "schema": "current-default-exact-lattice-certificate-v2",
+  "generated_utc": "2026-11-27T18:06:53.552701+00:00",
+  "scope": "Same exact rational mask/coverage/adjacency/ownership reconstruction verified against updated v2 Rust sources (zero-alloc A4 + O(w) warm-start).",
+  "frozen_source_pins": {
+    "src/hex_geometry.rs": "f0d8bcd9cc5d4c945a52c11cb2afc4e8bf4973eaaad15f98e9fab97e94841e22",
+    "src/hex_a3.rs": "728a56a7209bc8da7204574ffb78976375a216201b20044264ada215b41a1423"
+  },
+  "v2_source_pins": {
+    "src/hex_a3.rs": "ba579b8663d3cf622ca208d9dcaf8f662071e7155de8676b0a56d9a2d6c22b1e",
+    "src/hex_geometry.rs": "759e13a104e2d5ac039839e5b57119134eb81de6a9bfdacc5bd1a0489b6daefd"
+  },
+  "checks": {
+    "oriented_similarities": 27,
+    "oriented_adjacency_cases": 243,
+    "birth_corner_identities": 243
+  },
+  "stdout": "source src/hex_a3.rs: ba579b8663d3cf622ca208d9dcaf8f662071e7155de8676b0a56d9a2d6c22b1e\nsource src/hex_geometry.rs: 759e13a104e2d5ac039839e5b57119134eb81de6a9bfdacc5bd1a0489b6daefd\nA3: 3 exact oriented similarities; one-crossing OK; own=1/2, per-edge incoming=1/6; 6 distinct clipped lattice triangles; area=1; all adjacency/birth identities OK\nA4: 4 exact oriented similarities; one-crossing OK; own=1, per-edge incoming=0; 4 distinct clipped lattice triangles; area=1; all adjacency/birth identities OK\nA7: 7 exact oriented similarities; one-crossing OK; own=11/14, per-edge incoming=1/14; 13 distinct clipped lattice triangles; area=1; all adjacency/birth identities OK\nA13: 13 exact oriented similarities; one-crossing OK; own=11/13, per-edge incoming=2/39; 22 distinct clipped lattice triangles; area=1; all adjacency/birth identities OK\nPASS: 27 masks, 243 oriented adjacency cases, 243 birth-corner identities; no floating-point arithmetic\n",
+  "inputs": {
+    "experiments/default-theory-v2/check_masks_v2.py": "5a7fc09483301a25dc6cdf0a497eb0b4bf8c3382e8319a1a927465def295e5e8",
+    "paper/hex-dggs/proofs/check_intrinsic_masks.py": "5afd435e2fa97e98a30c9ab00b91294eb02752ec1c364f8802da326baca6327e",
+    "experiments/default-theory-v2/MASK_SOURCE_REVIEW_V2.md": "521ae5a66377c643f97447cc9ce64258bf019aaabc8a24a0678a5132dd804454",
+    "src/hex_a3.rs": "ba579b8663d3cf622ca208d9dcaf8f662071e7155de8676b0a56d9a2d6c22b1e",
+    "src/hex_geometry.rs": "759e13a104e2d5ac039839e5b57119134eb81de6a9bfdacc5bd1a0489b6daefd"
+  }
+}

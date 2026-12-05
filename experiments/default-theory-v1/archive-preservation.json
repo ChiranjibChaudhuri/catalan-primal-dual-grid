@@ -1,0 +1,30 @@
+{
+  "schema": "pre-default-report-preservation-v1",
+  "note": "Byte copies made before replacing current report sources or PDFs; original historical figure/study directories remain unchanged.",
+  "files": {
+    "output/pdf/archive/pre-default-v1-2026-10-30/analytical-appendix.md": {
+      "sha256": "20af93db2a51eee8ff3c547c1e9c9ae024ed3104c5ee8843ed85d79a80129eff",
+      "bytes": 56319
+    },
+    "output/pdf/archive/pre-default-v1-2026-10-30/analytical-appendix.pdf": {
+      "sha256": "127e61f347ab5cf725126fa73fc489b5b0db2fe5e24d5560f18258b41145320b",
+      "bytes": 170664
+    },
+    "output/pdf/archive/pre-default-v1-2026-10-30/build_report.py": {
+      "sha256": "3ef0f0cb3d6173e09765ccb3fec1ed63fcd30f3b70da19893ea7c98c23e1446e",
+      "bytes": 19517
+    },
+    "output/pdf/archive/pre-default-v1-2026-10-30/manuscript.md": {
+      "sha256": "9f5c965bda2e640262b887e640da281b965c5b125dd8adaf836fc7d690445d95",
+      "bytes": 36561
+    },
+    "output/pdf/archive/pre-default-v1-2026-10-30/manuscript.pdf": {
+      "sha256": "4a25b4124826989008bf8b1038caaf00401c6e1c365d1e7f68f45a3cfbb039b6",
+      "bytes": 268423
+    },
+    "output/pdf/archive/pre-default-v1-2026-10-30/report-provenance.json": {
+      "sha256": "7f258cf62045cff511c270c3dd274fec6a724ec7edc2516bbf5f649fd94d8b12",
+      "bytes": 2371
+    }
+  }
+}

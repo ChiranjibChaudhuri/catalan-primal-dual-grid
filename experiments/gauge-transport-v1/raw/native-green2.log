@@ -1,0 +1,12 @@
+   Compiling catalan-dggs v0.5.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+    Finished `release` profile [optimized] target(s) in 18.86s
+     Running tests\tangent_transport.rs (target/default-perf-check\release\deps\tangent_transport-4cff061a0adae99d.exe)
+
+running 4 tests
+test transport_triangle_holonomy_records_spherical_curvature ... ok
+test transport_preserves_bounded_halos_and_resource_rejection ... ok
+test transport_has_resolved_frames_at_poles_and_seals_public_geometry ... ok
+test native_transport_covers_pentagons_hexagons_and_exact_reciprocals ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

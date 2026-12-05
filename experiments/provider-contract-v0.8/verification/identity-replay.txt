@@ -1,0 +1,165 @@
+{
+  "comparison": "host Rust versus Rust wasm32-unknown-unknown in Node",
+  "procedural": [
+    {
+      "k": 0,
+      "native_id": "fefe4db9d55c75bf3bd60c6e4a49c43e11b5fed934cd9a47b02a3d2ef038a7fc",
+      "wasm_id": "a445635fd8adbc530d88efeaf2e72f69a84b5b40897dfebac416fe275b66cd31",
+      "equal_seed": true,
+      "equal_radius": true,
+      "equal_faces": true,
+      "changed_components": 7,
+      "first_changes": [
+        {
+          "vertex": 9,
+          "axis": 1,
+          "native": "3fede4bd6e524e20",
+          "wasm": "3fede4bd6e524e1f"
+        },
+        {
+          "vertex": 13,
+          "axis": 2,
+          "native": "bfede4bd6e524e20",
+          "wasm": "bfede4bd6e524e1f"
+        },
+        {
+          "vertex": 15,
+          "axis": 0,
+          "native": "bfede4bd6e524e20",
+          "wasm": "bfede4bd6e524e1f"
+        },
+        {
+          "vertex": 16,
+          "axis": 2,
+          "native": "3fede4bd6e524e20",
+          "wasm": "3fede4bd6e524e1f"
+        },
+        {
+          "vertex": 18,
+          "axis": 0,
+          "native": "3fede4bd6e524e20",
+          "wasm": "3fede4bd6e524e1f"
+        },
+        {
+          "vertex": 23,
+          "axis": 2,
+          "native": "bfede4bd6e524e20",
+          "wasm": "bfede4bd6e524e1f"
+        },
+        {
+          "vertex": 30,
+          "axis": 1,
+          "native": "bfede4bd6e524e20",
+          "wasm": "bfede4bd6e524e1f"
+        }
+      ]
+    },
+    {
+      "k": 2,
+      "native_id": "9f7396e63e2b12650a6adc01a220bfd6def14a58a664da950081f20df0a1b75b",
+      "wasm_id": "d2f4a5b715564a4f65223361f9177383db5ece7189737b56e697670fdde1a1af",
+      "equal_seed": true,
+      "equal_radius": true,
+      "equal_faces": true,
+      "changed_components": 438,
+      "first_changes": [
+        {
+          "vertex": 1,
+          "axis": 0,
+          "native": "bfe4f4606a14af60",
+          "wasm": "bfe4f4606a14af61"
+        },
+        {
+          "vertex": 3,
+          "axis": 0,
+          "native": "bfe6281f07b89fb1",
+          "wasm": "bfe6281f07b89fb2"
+        },
+        {
+          "vertex": 3,
+          "axis": 1,
+          "native": "3fe68524383cbee6",
+          "wasm": "3fe68524383cbee7"
+        },
+        {
+          "vertex": 3,
+          "axis": 2,
+          "native": "3fc45de703ce93ee",
+          "wasm": "3fc45de703ce93ef"
+        },
+        {
+          "vertex": 4,
+          "axis": 0,
+          "native": "bfe29ec8dadc72b2",
+          "wasm": "bfe29ec8dadc72b1"
+        },
+        {
+          "vertex": 4,
+          "axis": 2,
+          "native": "3fd3406a6af87a6a",
+          "wasm": "3fd3406a6af87a6b"
+        },
+        {
+          "vertex": 5,
+          "axis": 0,
+          "native": "bfe6a1159c42242f",
+          "wasm": "bfe6a1159c42242e"
+        },
+        {
+          "vertex": 5,
+          "axis": 2,
+          "native": "3fd3d4f8e309bc69",
+          "wasm": "3fd3d4f8e309bc67"
+        },
+        {
+          "vertex": 9,
+          "axis": 1,
+          "native": "3fe4809c94263a6b",
+          "wasm": "3fe4809c94263a6c"
+        },
+        {
+          "vertex": 10,
+          "axis": 0,
+          "native": "bfe99f0afb0759b9",
+          "wasm": "bfe99f0afb0759b7"
+        },
+        {
+          "vertex": 10,
+          "axis": 2,
+          "native": "3fc44c8e995a6121",
+          "wasm": "3fc44c8e995a611e"
+        },
+        {
+          "vertex": 12,
+          "axis": 0,
+          "native": "bfeb948423b8b07a",
+          "wasm": "bfeb948423b8b079"
+        }
+      ]
+    }
+  ],
+  "replay": [
+    {
+      "fixture": "triangle-k0",
+      "configuration_id": "41bbf5f2884e871dcd7e483282d22c9aba500292706a0aae848d927260c4bb56",
+      "exact_vertex_bits": true,
+      "exact_face_order": true,
+      "equal_native_wasm_replay": true
+    },
+    {
+      "fixture": "hexagon-k2",
+      "configuration_id": "9f7396e63e2b12650a6adc01a220bfd6def14a58a664da950081f20df0a1b75b",
+      "exact_vertex_bits": true,
+      "exact_face_order": true,
+      "equal_native_wasm_replay": true
+    },
+    {
+      "fixture": "intrinsic-k0",
+      "configuration_id": "8ffdaab2d9e0dc1a56e63f39ced906570ea42b60744af448f615f7b2d07cc811",
+      "exact_vertex_bits": true,
+      "exact_face_order": true,
+      "equal_native_wasm_replay": true
+    }
+  ]
+}
+

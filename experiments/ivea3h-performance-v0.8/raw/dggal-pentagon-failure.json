@@ -1,0 +1,13 @@
+{
+  "engine": "DGGAL 0.0.6 IVEA3H Python CFFI",
+  "operation": "first fine pentagon bbox enumeration, first warmup",
+  "level": 16,
+  "bbox_south_west_north_east": [58.372145907431275, -168.82499999999993, 58.42214590743127, -168.77499999999992],
+  "status": "failed_without_completed_timing",
+  "parent_command_exit_code": 1,
+  "stderr": "empty",
+  "observed_process_working_set_bytes": 14356815872,
+  "observed_process_cpu_seconds": 99.984375,
+  "cause": "Not established. Process exited during enumeration; no exception or completed sample was emitted.",
+  "followup": "Do not repeat this unbounded operation. Use bounded supplemental neighbor BFS instead."
+}

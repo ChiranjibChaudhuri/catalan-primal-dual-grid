@@ -1,0 +1,252 @@
+{
+ "lattice_vs_exact": {
+  "cpdg-a4-L4": {
+   "points": 2000000,
+   "lattice": 0.0,
+   "exact_area_weighted": 1.0278948553315968e-13,
+   "diff": -1.0278948553315968e-13,
+   "binomial_se": 7.071067811865475e-154,
+   "within_one_se": false
+  },
+  "h3-L2": {
+   "points": 2000000,
+   "lattice": 0.0111655,
+   "exact_area_weighted": 0.011203527800713715,
+   "diff": -3.8027800713715323e-05,
+   "binomial_se": 7.429950070407606e-05,
+   "within_one_se": true
+  },
+  "h3-L3": {
+   "points": 2000000,
+   "lattice": 0.011382,
+   "exact_area_weighted": 0.011380698693378315,
+   "diff": 1.3013066216850666e-06,
+   "binomial_se": 7.50081664753912e-05,
+   "within_one_se": true
+  },
+  "isea3h-L6": {
+   "points": 2000000,
+   "lattice": 0.025703,
+   "exact_area_weighted": 0.02561414245775855,
+   "diff": 8.885754224145087e-05,
+   "binomial_se": 0.00011189806922150176,
+   "within_one_se": true
+  },
+  "ivea3h-L6": {
+   "points": 2000000,
+   "lattice": 0.024405,
+   "exact_area_weighted": 0.024429133379327117,
+   "diff": -2.4133379327117427e-05,
+   "binomial_se": 0.00010910865221191214,
+   "within_one_se": true
+  },
+  "mbd-analytic16-L0": {
+   "points": 2000000,
+   "lattice": 0.06714,
+   "exact_area_weighted": 0.06714040703579287,
+   "diff": -4.0703579286260894e-07,
+   "binomial_se": 0.0001769635843895574,
+   "within_one_se": true
+  },
+  "mbd-paper4-L0": {
+   "points": 2000000,
+   "lattice": 0.065928,
+   "exact_area_weighted": 0.06593808692522699,
+   "diff": -1.0086925226984733e-05,
+   "binomial_se": 0.0001754729306987263,
+   "within_one_se": true
+  },
+  "rhealpix-L3": {
+   "points": 2000000,
+   "lattice": 0.0470105,
+   "exact_area_weighted": 0.0469997666538673,
+   "diff": 1.0733346132697774e-05,
+   "binomial_se": 0.0001496671521907028,
+   "within_one_se": true
+  },
+  "rhealpix-L4": {
+   "points": 2000000,
+   "lattice": 0.0458435,
+   "exact_area_weighted": 0.045881030314616975,
+   "diff": -3.753031461697226e-05,
+   "binomial_se": 0.000147888257660556,
+   "within_one_se": true
+  }
+ },
+ "densification": {
+  "isea3h-L11": {
+   "final_r": 128,
+   "converged": true,
+   "cv_ratio_last_doubling": 0.999999711294732,
+   "ipq_mean_abs_change_last": 9.192713257277774e-11,
+   "ipq_min_abs_change_last": 3.299814865798112e-10,
+   "max_dev_from_1_last": 0.1666657095762385,
+   "last_rel_change": {
+    "cv_percent": 2.887052679747456e-07,
+    "min": -5.8509037163320975e-08,
+    "max": -3.0662165910445495e-07,
+    "max_over_min": -2.481126074385348e-07,
+    "ipq_mean": -1.0251975410123913e-10,
+    "ipq_min": -3.757708135995188e-10
+   }
+  },
+  "isea3h-L6": {
+   "final_r": 256,
+   "converged": true,
+   "cv_ratio_last_doubling": 0.9999995035533277,
+   "ipq_mean_abs_change_last": 3.010795612823358e-09,
+   "ipq_min_abs_change_last": 8.293233089151641e-08,
+   "max_dev_from_1_last": 0.16643801542706338,
+   "last_rel_change": {
+    "cv_percent": 4.96446672274266e-07,
+    "min": -9.91678648613106e-08,
+    "max": -7.063147364896345e-08,
+    "max_over_min": 2.8536388338784273e-08,
+    "ipq_mean": -3.3589067725126027e-09,
+    "ipq_min": -9.944245090032397e-08
+   }
+  },
+  "ivea3h-L11": {
+   "final_r": 512,
+   "converged": true,
+   "cv_ratio_last_doubling": 1.0000040108869637,
+   "ipq_mean_abs_change_last": 2.230993167984252e-12,
+   "ipq_min_abs_change_last": 4.18206338448357e-08,
+   "max_dev_from_1_last": 0.1666659486551526,
+   "last_rel_change": {
+    "cv_percent": -4.010886963593684e-06,
+    "min": 8.021732025467747e-07,
+    "max": -2.369905370500946e-08,
+    "max_over_min": -8.258729187254096e-07,
+    "ipq_mean": -2.4791717918159793e-12,
+    "ipq_min": -4.6777318371584445e-08
+   }
+  },
+  "ivea3h-L6": {
+   "final_r": 1024,
+   "converged": true,
+   "cv_ratio_last_doubling": 1.000000978621341,
+   "ipq_mean_abs_change_last": 5.556599624867431e-11,
+   "ipq_min_abs_change_last": 1.0355167501252538e-08,
+   "max_dev_from_1_last": 0.1664380972745484,
+   "last_rel_change": {
+    "cv_percent": -9.786213411241255e-07,
+    "min": 1.9540225819822802e-07,
+    "max": -6.695043593978093e-09,
+    "max_over_min": -2.0209734116264317e-07,
+    "ipq_mean": -6.175247771806498e-11,
+    "ipq_min": -1.1581652170688697e-08
+   }
+  },
+  "rhealpix-L3": {
+   "final_r": 2048,
+   "converged": true,
+   "cv_ratio_last_doubling": 4.000015032942632,
+   "ipq_mean_abs_change_last": 1.8881785024404962e-10,
+   "ipq_min_abs_change_last": 1.8687651426319007e-09,
+   "max_dev_from_1_last": 9.797789701782023e-08,
+   "last_rel_change": {
+    "cv_percent": -3.000015032942632,
+    "min": 2.939354089459436e-07,
+    "max": -2.571723545388955e-08,
+    "max_over_min": -3.1965273819242663e-07,
+    "ipq_mean": -2.506199083414065e-10,
+    "ipq_min": 3.0723402622791242e-09
+   }
+  },
+  "rhealpix-L4": {
+   "final_r": 2048,
+   "converged": true,
+   "cv_ratio_last_doubling": 4.000210412144118,
+   "ipq_mean_abs_change_last": 2.6920132789598483e-11,
+   "ipq_min_abs_change_last": 4.554970844949935e-10,
+   "max_dev_from_1_last": 9.80328089816851e-08,
+   "last_rel_change": {
+    "cv_percent": -3.000210412144118,
+    "min": 2.941147027816881e-07,
+    "max": -2.5452394198363534e-08,
+    "max_over_min": -3.1956719086510023e-07,
+    "ipq_mean": -3.5734353133627856e-11,
+    "ipq_min": 7.652015590550111e-10
+   }
+  },
+  "rhealpix-L6": {
+   "final_r": 128,
+   "converged": false,
+   "cv_ratio_last_doubling": 4.000006333785633,
+   "ipq_mean_abs_change_last": 1.222596468508641e-10,
+   "ipq_min_abs_change_last": 6.430195154116802e-09,
+   "max_dev_from_1_last": 2.5098905647613634e-05,
+   "last_rel_change": {
+    "cv_percent": -3.000006333785633,
+    "min": 7.529809002124532e-05,
+    "max": -6.508361614389474e-06,
+    "max_over_min": -8.181261196903579e-05,
+    "ipq_mean": -1.622902419383798e-10,
+    "ipq_min": 1.0973677595599753e-08
+   }
+  }
+ },
+ "native_area_max_rel_diff": {
+  "cpdg-a4-L4": {
+   "value": 4.440892098500626e-16,
+   "source": "SphericalPolygon::area (Rust)"
+  },
+  "cpdg-a4-L8": {
+   "value": 6.661338147750939e-16,
+   "source": "SphericalPolygon::area (Rust)"
+  },
+  "h3-L2": {
+   "value": 1.7430501486614958e-14,
+   "source": "h3.cell_area(unit='rads^2')"
+  },
+  "h3-L3": {
+   "value": 3.5416114485542494e-14,
+   "source": "h3.cell_area(unit='rads^2')"
+  },
+  "h3-L5": {
+   "value": 4.5363712786183896e-13,
+   "source": "h3.cell_area(unit='rads^2')"
+  },
+  "isea3h-L11": {
+   "value": 2.9155104402933674e-06,
+   "source": "DGGAL getZoneArea rescaled to sum 4 pi"
+  },
+  "isea3h-L6": {
+   "value": 6.780079337964651e-07,
+   "source": "DGGAL getZoneArea rescaled to sum 4 pi"
+  },
+  "ivea3h-L11": {
+   "value": 2.673917348650079e-07,
+   "source": "DGGAL getZoneArea rescaled to sum 4 pi"
+  },
+  "ivea3h-L6": {
+   "value": 6.513408523645126e-08,
+   "source": "DGGAL getZoneArea rescaled to sum 4 pi"
+  },
+  "mbd-analytic16-L0": {
+   "value": 5.551115123125783e-16,
+   "source": "SphericalPolygon::area (Rust)"
+  },
+  "mbd-paper4-L0": {
+   "value": 4.440892098500626e-16,
+   "source": "SphericalPolygon::area (Rust)"
+  },
+  "rhealpix-L3": {
+   "value": 9.797789701782023e-08,
+   "source": "DGGAL getZoneArea rescaled to sum 4 pi"
+  },
+  "rhealpix-L4": {
+   "value": 9.80328089816851e-08,
+   "source": "DGGAL getZoneArea rescaled to sum 4 pi"
+  },
+  "rhealpix-L6": {
+   "value": 2.5098905647502612e-05,
+   "source": "DGGAL getZoneArea rescaled to sum 4 pi"
+  }
+ },
+ "summary": {
+  "all_lattice_within_one_se": false,
+  "dggal_native_area_max_rel_diff": 2.5098905647502612e-05
+ }
+}

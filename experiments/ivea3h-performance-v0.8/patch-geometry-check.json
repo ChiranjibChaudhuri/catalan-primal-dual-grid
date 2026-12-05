@@ -1,0 +1,44 @@
+[
+  {
+    "case": "ordinary",
+    "geometry": "interpolating",
+    "level": 15,
+    "bbox_south_west_north_east": [
+      43.625,
+      -79.405,
+      43.675,
+      -79.355
+    ],
+    "returned_cells": 29,
+    "independent_positive_clips": 29,
+    "centers_inside_bbox": 20,
+    "degree5_cells": 0,
+    "summed_planar_clips_fraction_of_rectangle": 0.9999999999999998,
+    "min_cell_area_m2": 1210376.7318304516,
+    "max_cell_area_m2": 1211887.1962643925,
+    "mean_cell_area_m2": 1211122.1703888113,
+    "sum_full_cell_area_m2": 35122542.94127552,
+    "caveat": "Independent lat/lon straight-edge approximation of tiny polygons; positive clip count and summed fraction check gross selector errors, not exact spherical proof."
+  },
+  {
+    "case": "native_pentagon",
+    "geometry": "interpolating",
+    "level": 15,
+    "bbox_south_west_north_east": [
+      -0.025,
+      121.69247441146099,
+      0.025,
+      121.742474411461
+    ],
+    "returned_cells": 142,
+    "independent_positive_clips": 142,
+    "centers_inside_bbox": 113,
+    "degree5_cells": 1,
+    "summed_planar_clips_fraction_of_rectangle": 1.0,
+    "min_cell_area_m2": 154514.89419529832,
+    "max_cell_area_m2": 326252.2183893797,
+    "mean_cell_area_m2": 278400.4218644449,
+    "sum_full_cell_area_m2": 39532859.904751174,
+    "caveat": "Independent lat/lon straight-edge approximation of tiny polygons; positive clip count and summed fraction check gross selector errors, not exact spherical proof."
+  }
+]

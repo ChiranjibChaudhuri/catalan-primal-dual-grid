@@ -1,0 +1,2 @@
+{"key": "whole-l3-tinygrad-s1", "status": 1, "seconds": 90.92007493972778}
+{"key": "whole-l3-torch-s1", "status": 1, "seconds": 73.35937309265137}

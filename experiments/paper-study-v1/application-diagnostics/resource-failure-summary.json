@@ -1,0 +1,41 @@
+{
+  "schema": "paper-study-application-cuda-resource-diagnostic-v1",
+  "recorded_utc": "2026-10-30T08:56:29.006149+00:00",
+  "affected_attempt": {
+    "grid": "h3-r2",
+    "seed": 11,
+    "completed_epochs": 0,
+    "failure_utc": "2026-10-30T08:39:36.511980+00:00"
+  },
+  "cuda_status": 218,
+  "cuda_symbol": "CUDA_ERROR_INVALID_PTX",
+  "driver_stderr": "ptxas fatal   : Memory allocation failure",
+  "module_path": "memory-failure-module.ptx",
+  "module_sha256": "7611945279a06c5fade83ce2fd46af1f0148f2af2d884dc768df77d6357e1bfe",
+  "module_bytes": 1410,
+  "failure_metadata": "captured-module-load-failure.json",
+  "fresh_context_replay": "fresh-context-replay.json",
+  "replay_command": "target/tinygrad-venv/Scripts/python.exe experiments/paper-study-v1/application-diagnostics/replay_failed_module.py",
+  "device_memory_observation": {
+    "used_MiB": 8028,
+    "device_capacity_bytes": 8589410304,
+    "scope": "sampled earlier in the failing process; exact failure-time memory was not captured"
+  },
+  "diagnosis": "The exact PTX loads and computes correctly in a fresh context. The explicit ptxas allocation error and earlier near-capacity device use support resource pressure, not malformed PTX. Allocator retention versus other driver resource behavior was not isolated.",
+  "completed_fit_recovery": "Fresh unchanged process completed all three remaining H3 fits. All nine planned fits and all three failed attempts are retained.",
+  "post_run_housekeeping": "Current reproduction trainer synchronizes and frees unused allocator buffers before each independent fit. This was added after all reported fits; live parameters and predictions were verified bit-exact through cleanup. Numerical operators and scientific settings are unchanged.",
+  "executed_trainer_archive": "train_application.pre-cache-release.py",
+  "executed_trainer_sha256": "47555e9db70969564719dd56575b29289fad2fb9069f8feadb101b5c8b85ee15",
+  "current_reproduction_source_sha256": {
+    "application_data.py": "d6f420451b1bd10e117a4d97158d4b6ed11957a0d0395019aa6f850a160c773b",
+    "prepare_application.py": "63d68ebfa07683239ffa176867605906686dc18380c4e2a420d257cf35a0cc7c",
+    "train_application.py": "215a70fc071aa3507fb85ba90c2f8a726b81a3fd6bddc573fa04855fc15f7696",
+    "test_application.py": "93bcd08520883cee58d236a51b7bfd0013197ac58004893555ad0b6b10e6688b"
+  },
+  "verification": {
+    "host_suite": "21 tests: 19 passed, 2 CUDA tests intentionally skipped",
+    "cuda_application_suite": "16 tests: 14 passed including cache/live-parameter/prediction and three-layer gradient/update regressions; 2 host-only dependency tests skipped",
+    "artifact_audit": "81 raw objects, four processed NPZs, nine checkpoints and prediction artifacts; all hashes match; all saved test RMSE reproduce within 1e-12 K"
+  },
+  "timing_scope": "Uncontrolled diagnostic elapsed times with concurrent CPU work; not comparative operator measurements"
+}

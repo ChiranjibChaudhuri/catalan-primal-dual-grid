@@ -1,0 +1,41 @@
+   Compiling catalan-dggs v0.5.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+error[E0599]: no method named `tangent_transport_stencil` found for struct `NativeGrid` in the current scope
+  --> tests\tangent_transport.rs:10:17
+   |
+10 |         let s=g.tangent_transport_stencil(level,None).unwrap();
+   |                 ^^^^^^^^^^^^^^^^^^^^^^^^^ method not found in `NativeGrid`
+
+error[E0599]: no method named `tangent_transport_stencil` found for struct `NativeGrid` in the current scope
+  --> tests\tangent_transport.rs:40:55
+   |
+40 |     let g=NativeGrid::default_grid().unwrap();let s=g.tangent_transport_stencil(0,None).unwrap();
+   |                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^ method not found in `NativeGrid`
+
+error[E0599]: no method named `tangent_transport_stencil` found for struct `NativeGrid` in the current scope
+  --> tests\tangent_transport.rs:54:13
+   |
+54 |     let s=g.tangent_transport_stencil(0,None).unwrap();
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^ method not found in `NativeGrid`
+
+error[E0599]: no method named `tangent_transport_stencil` found for struct `NativeGrid` in the current scope
+  --> tests\tangent_transport.rs:67:13
+   |
+67 |     let s=g.tangent_transport_stencil(12,Some(&[z])).unwrap();
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^ method not found in `NativeGrid`
+
+error[E0599]: no method named `tangent_transport_stencil` found for struct `NativeGrid` in the current scope
+  --> tests\tangent_transport.rs:70:21
+   |
+70 |     assert!(limited.tangent_transport_stencil(0,None).is_err());
+   |                     ^^^^^^^^^^^^^^^^^^^^^^^^^ method not found in `NativeGrid`
+
+For more information about this error, try `rustc --explain E0599`.
+error: could not compile `catalan-dggs` (test "tangent_transport") due to 5 previous errors
+warning: build failed, waiting for other jobs to finish...
+error[E0599]: no method named `tangent_transport_stencil` found for reference `&NativeGrid` in the current scope
+   --> src\bin\mbd.rs:661:18
+    |
+661 |             Ok(g.tangent_transport_stencil(p[0].parse()?,outputs.as_deref())?.to_document(g)?)
+    |                  ^^^^^^^^^^^^^^^^^^^^^^^^^ method not found in `&NativeGrid`
+
+error: could not compile `catalan-dggs` (bin "mbd") due to 1 previous error

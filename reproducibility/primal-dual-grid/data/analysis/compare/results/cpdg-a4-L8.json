@@ -1,0 +1,157 @@
+{
+ "grid": "cpdg-a4",
+ "level": 8,
+ "scale": "L",
+ "N": 1966082,
+ "edge_geometry": "great-circle arcs between consecutive circumcentre vertices (exact polygon, no densification)",
+ "centre_used": "GridQuery::center (generating site)",
+ "edge_class_counts": {
+  "5": 12,
+  "6": 1966070
+ },
+ "setup_seconds": 0.18321490287780762,
+ "versions": {
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "scipy": "1.15.3",
+  "h3": {
+   "c": "4.4.1",
+   "python": "4.4.2"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "dggal": null,
+  "ecrt": null,
+  "note": "DGGAL not used for this grid; the installed-but-unused dggal 0.0.7 label was cleared (2026-12-04)"
+ },
+ "rust_export_meta": {
+  "configuration_id": "df59720a4e81e20167a861a8fb82f6b6bcbd02e69967df8b7e4cdda2c5ee2c89",
+  "count": 1966082,
+  "degree5_count": 12,
+  "export_seconds": 5.5418309,
+  "grid": "cpdg-a4",
+  "level": 8,
+  "library_area_sum_sr": 12.566370614355343,
+  "library_closure_rel": -3.0475622025960547e-13,
+  "surface": "unit sphere (Surface::Sphere { radius: 1.0 })",
+  "vertex_count_histogram": {
+   "5": 12,
+   "6": 1966070
+  }
+ },
+ "delaunay": {
+  "seconds": 49.255632400512695,
+  "degree_counts": {
+   "5": 12,
+   "6": 1966070
+  }
+ },
+ "densification": {
+  "applies": false,
+  "sequence": [
+   {
+    "r": null,
+    "seconds": 2.940295934677124,
+    "total_vertices": 11796480,
+    "signed_area_sign_counts": {
+     "neg": 0,
+     "pos": 1966082
+    },
+    "closure_rel": 0.0,
+    "cv_percent": 0.02900091676101877,
+    "min": 0.8904267752540944,
+    "max": 1.004480763743243,
+    "max_over_min": 1.1280891272127365,
+    "ipq_mean": 0.8995991828047062,
+    "ipq_min": 0.8648065110186668
+   }
+  ],
+  "final_r": null,
+  "converged": true,
+  "criterion": "all of CV, min, max, max/min, IPQ mean, IPQ min change by <= 1e-06 relative between successive doublings (CV alternatively <= 1e-06 percentage points)"
+ },
+ "metrics": {
+  "N": 1966082,
+  "area_sum_sr_fsum": 12.566370614359172,
+  "closure_rel": 0.0,
+  "mean_area_sr": 6.391580114338655e-06,
+  "nominal_area_sr": 6.391580114338655e-06,
+  "norm_area": {
+   "cv_percent": 0.02900091676101877,
+   "min": 0.8904267752540944,
+   "max": 1.004480763743243,
+   "max_over_min": 1.1280891272127365,
+   "mean": 1.0
+  },
+  "ipq": {
+   "mean": 0.8995991828047062,
+   "min": 0.8648065110186668,
+   "max": 0.9054726004311044
+  },
+  "ipq_by_edge_count": {
+   "5": {
+    "n": 12,
+    "mean": 0.8648065110186671,
+    "min": 0.8648065110186668,
+    "max": 0.8648065110186672
+   },
+   "6": {
+    "n": 1966070,
+    "mean": 0.8995993951634023,
+    "min": 0.893145104539489,
+    "max": 0.9054726004311044
+   }
+  },
+  "norm_area_by_edge_count": {
+   "5": {
+    "n": 12,
+    "mean": 0.8904267752540979,
+    "min": 0.8904267752540944,
+    "max": 0.8904267752540995
+   },
+   "6": {
+    "n": 1966070,
+    "mean": 1.000000668785291,
+    "min": 0.9825839957142581,
+    "max": 1.004480763743243
+   }
+  },
+  "perimeter_mean_rad": 0.009449002420279835,
+  "ipq_non_hexagon": {
+   "n": 12,
+   "mean": 0.8648065110186671,
+   "min": 0.8648065110186668
+  }
+ },
+ "native_area_check": {
+  "native_norm_area_cv_percent": 0.02900091676101875,
+  "native_norm_area_min": 0.8904267752540944,
+  "native_norm_area_max": 1.004480763743243,
+  "max_rel_diff_measured_vs_native": 6.661338147750939e-16,
+  "native_closure_rel": 0.0,
+  "native_source": "SphericalPolygon::area (Rust)"
+ },
+ "residual": [
+  {
+   "r": null,
+   "seconds": 275.4707865715027,
+   "mean": 2.612826300533892e-11,
+   "max": 1.9206891632705947e-10,
+   "min": -1.687538997430238e-14,
+   "median": 1.745359412552716e-11,
+   "area_weighted_global": 2.612828091438594e-11,
+   "zones_clipped": 1685246,
+   "zones_residual_gt_1e-9": 0,
+   "edge5": {
+    "n": 12,
+    "mean": 1.8479838030197964e-11,
+    "max": 2.2521429166033613e-11
+   },
+   "edge6": {
+    "n": 1966070,
+    "mean": 2.6128309687857704e-11,
+    "max": 1.9206891632705947e-10
+   }
+  }
+ ],
+ "total_seconds": 328.2748599052429
+}

@@ -1,0 +1,23 @@
+test_elementary_enclosures_contain_exact_values (__main__.TheoryV2Checks.test_elementary_enclosures_contain_exact_values) ... ok
+test_exact_area_antiderivative_at_u_max (__main__.TheoryV2Checks.test_exact_area_antiderivative_at_u_max) ... ok
+test_full_certificate_tightness_and_recomputation_nesting (__main__.TheoryV2Checks.test_full_certificate_tightness_and_recomputation_nesting) ... ok
+test_straddling_intervals_under_low_ambient_precision (__main__.TheoryV2Checks.test_straddling_intervals_under_low_ambient_precision) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 58.457s
+
+OK
+
+=== Theory v2 Certified Summary ===
+j >= 0.615627, K <= 0.785671
+kappa_max <= 1.276212 << sqrt(3) > 1.732050
+alpha_max <= 72.7672 deg << 90 deg
+L >= 0.705025, U <= 1.646074, U/L <= 2.3348
+M_cone <= 0.670762, k0 = 5, w0 = 3
+All-level Aperture-4 Global Degree-1 Strict Delaunay (w >= 0): True
+Deep max spherical angle <= 90.1385 deg < 120 deg
+Pentagon b_inf in [0.890425, 0.890426], c_pent >= 0.069300
+
+real	1m23.322s
+user	0m0.015s
+sys	0m0.031s

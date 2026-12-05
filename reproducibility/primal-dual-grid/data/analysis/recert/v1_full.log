@@ -1,0 +1,17 @@
+test_exact_fraction_interval_operations (__main__.CertificateChecks.test_exact_fraction_interval_operations) ... ok
+test_machin_interval_contains_independently_tabulated_pi (__main__.CertificateChecks.test_machin_interval_contains_independently_tabulated_pi) ... ok
+test_radicals_satisfy_independent_seed_relations (__main__.CertificateChecks.test_radicals_satisfy_independent_seed_relations) ... ok
+test_recomputation_at_140_digits_is_contained (__main__.CertificateChecks.test_recomputation_at_140_digits_is_contained) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.133s
+
+OK
+metric_lower_j {'lower': '0.14218821132350154069564639513854042145905355662663750081864695974311556353188694', 'upper': '0.14218821132350154069564639513854042145905355662663750081864695974311556353188709'}
+metric_upper_K {'lower': '3.4016872844824457070979915204537950091513681144640815057758357903778783493254294', 'upper': '3.4016872844824457070979915204537950091513681144640815057758357903778783493254318'}
+normalized_area_lower_L {'lower': '0.037891824966827490246796296284495659183812036765653991893970078189653996704589232', 'upper': '0.037891824966827490246796296284495659183812036765653991893970078189653996704589313'}
+normalized_area_upper_U {'lower': '30.857270350425481360917350545152751493562718982608261630694588360220695918591156', 'upper': '30.857270350425481360917350545152751493562718982608261630694588360220695918591206'}
+
+real	0m0.530s
+user	0m0.046s
+sys	0m0.015s

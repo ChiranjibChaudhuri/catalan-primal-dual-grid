@@ -1,0 +1,9 @@
+.version 7.5
+.target sm_86
+.address_size 64
+.visible .entry primitive() {
+ .reg .f64 x;
+ mov.f64 x, 0d4008000000000000;
+ rcp.approx.ftz.f64 x, x;
+ ret;
+}

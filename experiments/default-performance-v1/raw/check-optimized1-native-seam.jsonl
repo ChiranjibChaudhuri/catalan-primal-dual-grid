@@ -1,0 +1,3 @@
+{"aperture":4,"configuration_id":"5d5eddf278cd77f8b4a7a3465bc7861328b1790d28e8b1fc89db88f2f2219278","geometry":"Some(SliceDice)","kind":"configuration"}
+{"case":"seam","kind":"bounded_disk","radius":3,"seed_lat_lon":[0.0,180.0],"visited_cap":256}
+{"actual_mean_area_m2":1013409.0430680991,"case":"seam","configuration":"5d5eddf278cd77f8b4a7a3465bc7861328b1790d28e8b1fc89db88f2f2219278","count":37,"kind":"correctness","level":12,"pentagons":0,"sha256":"abba2403f459939066dcd30be107714fa0f780de79922b2e230133516da9bc5c"}

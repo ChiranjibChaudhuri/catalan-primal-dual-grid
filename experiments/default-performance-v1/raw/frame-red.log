@@ -1,0 +1,35 @@
+   Compiling zerocopy v0.8.63
+   Compiling getrandom v0.2.17
+   Compiling getrandom v0.4.3
+   Compiling autocfg v1.5.1
+   Compiling windows-link v0.2.1
+   Compiling once_cell v1.21.4
+   Compiling fastrand v2.5.0
+   Compiling bit-vec v0.8.0
+   Compiling wait-timeout v0.2.1
+   Compiling quick-error v1.2.3
+   Compiling fnv v1.0.7
+   Compiling regex-syntax v0.8.11
+   Compiling unarray v0.1.4
+   Compiling lazy_static v1.5.1
+   Compiling bitflags v2.13.2
+   Compiling windows-sys v0.61.2
+   Compiling rand_core v0.6.4
+   Compiling bit-set v0.8.0
+   Compiling num-traits v0.2.19
+   Compiling rand_xorshift v0.3.0
+   Compiling tempfile v3.27.0
+   Compiling rusty-fork v0.3.1
+   Compiling ppv-lite86 v0.2.21
+   Compiling rand_chacha v0.3.1
+   Compiling rand v0.8.8
+   Compiling proptest v1.6.0
+   Compiling catalan-dggs v0.5.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+error[E0433]: cannot find type `SliceDiceFrame` in this scope
+   --> src\analytic_base.rs:356:17
+    |
+356 |         let new=SliceDiceFrame::new(vertices).and_then(|frame|frame.inverse(bary));
+    |                 ^^^^^^^^^^^^^^ use of undeclared type `SliceDiceFrame`
+
+For more information about this error, try `rustc --explain E0433`.
+error: could not compile `catalan-dggs` (lib test) due to 1 previous error

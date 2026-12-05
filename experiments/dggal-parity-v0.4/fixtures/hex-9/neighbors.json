@@ -1,0 +1,27 @@
+[
+  {
+    "reverseSlot": 3,
+    "slot": 0,
+    "zoneId": "mbd1.3775799d4f47ef9daf1a697d7b741d5ea1985cc35e51b7a0bc9a6356221cb9c7.hp.0.12"
+  },
+  {
+    "reverseSlot": 3,
+    "slot": 1,
+    "zoneId": "mbd1.3775799d4f47ef9daf1a697d7b741d5ea1985cc35e51b7a0bc9a6356221cb9c7.hp.0.1"
+  },
+  {
+    "reverseSlot": 3,
+    "slot": 2,
+    "zoneId": "mbd1.3775799d4f47ef9daf1a697d7b741d5ea1985cc35e51b7a0bc9a6356221cb9c7.hp.0.2"
+  },
+  {
+    "reverseSlot": 3,
+    "slot": 3,
+    "zoneId": "mbd1.3775799d4f47ef9daf1a697d7b741d5ea1985cc35e51b7a0bc9a6356221cb9c7.hp.0.6"
+  },
+  {
+    "reverseSlot": 3,
+    "slot": 4,
+    "zoneId": "mbd1.3775799d4f47ef9daf1a697d7b741d5ea1985cc35e51b7a0bc9a6356221cb9c7.hp.0.9"
+  }
+]

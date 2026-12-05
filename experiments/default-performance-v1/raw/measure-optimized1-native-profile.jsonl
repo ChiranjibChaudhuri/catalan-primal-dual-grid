@@ -1,0 +1,10 @@
+{"aperture":4,"configuration_id":"5d5eddf278cd77f8b4a7a3465bc7861328b1790d28e8b1fc89db88f2f2219278","geometry":"Some(SliceDice)","kind":"configuration"}
+{"case":"root_map_profile","count":20000,"elapsed_ns":5109700,"engine":"native-rust-release","level":0,"operation":"unprepared_root_map","result":{"checksum":1403.797223275932},"sample":-2,"status":"ok","warmup":true}
+{"case":"root_map_profile","count":20000,"elapsed_ns":5046800,"engine":"native-rust-release","level":0,"operation":"unprepared_root_map","result":{"checksum":1403.797223275932},"sample":-1,"status":"ok","warmup":true}
+{"case":"root_map_profile","count":20000,"elapsed_ns":4924600,"engine":"native-rust-release","level":0,"operation":"unprepared_root_map","result":{"checksum":1403.797223275932},"sample":0,"status":"ok","warmup":false}
+{"case":"root_map_profile","count":20000,"elapsed_ns":4888800,"engine":"native-rust-release","level":0,"operation":"unprepared_root_map","result":{"checksum":1403.797223275932},"sample":1,"status":"ok","warmup":false}
+{"case":"root_map_profile","count":20000,"elapsed_ns":4709200,"engine":"native-rust-release","level":0,"operation":"unprepared_root_map","result":{"checksum":1403.797223275932},"sample":2,"status":"ok","warmup":false}
+{"case":"root_map_profile","count":20000,"elapsed_ns":4666000,"engine":"native-rust-release","level":0,"operation":"unprepared_root_map","result":{"checksum":1403.797223275932},"sample":3,"status":"ok","warmup":false}
+{"case":"root_map_profile","count":20000,"elapsed_ns":4888500,"engine":"native-rust-release","level":0,"operation":"unprepared_root_map","result":{"checksum":1403.797223275932},"sample":4,"status":"ok","warmup":false}
+{"case":"root_map_profile","count":20000,"elapsed_ns":4566800,"engine":"native-rust-release","level":0,"operation":"unprepared_root_map","result":{"checksum":1403.797223275932},"sample":5,"status":"ok","warmup":false}
+{"case":"root_map_profile","count":20000,"elapsed_ns":4749700,"engine":"native-rust-release","level":0,"operation":"unprepared_root_map","result":{"checksum":1403.797223275932},"sample":6,"status":"ok","warmup":false}

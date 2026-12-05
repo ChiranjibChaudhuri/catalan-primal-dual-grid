@@ -1,0 +1,83 @@
+{
+  "cases": [
+    {
+      "mutation": "floor_to_ceil",
+      "suite": "bim",
+      "test": "uses_paper_floor_rule",
+      "detected": true
+    },
+    {
+      "mutation": "remove_base_row_saturation",
+      "suite": "bim",
+      "test": "all_lattice_boundary",
+      "detected": true
+    },
+    {
+      "mutation": "accept_out_of_face_row",
+      "suite": "bim",
+      "test": "rejects_indices_whose_geometry",
+      "detected": true
+    },
+    {
+      "mutation": "reverse_triangle_winding",
+      "suite": "bim",
+      "test": "exhaustive_geometry",
+      "detected": true
+    },
+    {
+      "mutation": "wrong_child_offset",
+      "suite": "bim",
+      "test": "exhaustive_geometry",
+      "detected": true
+    },
+    {
+      "mutation": "wrong_cross_face_axis",
+      "suite": "neighbors",
+      "test": "every_neighbor",
+      "detected": true
+    },
+    {
+      "mutation": "remove_longitude_wrap",
+      "suite": "robustness",
+      "test": "rotated_and_deformed",
+      "detected": true
+    },
+    {
+      "mutation": "wrong_hex_edge_frame",
+      "suite": "hex_a3",
+      "test": "analytical_faces",
+      "detected": true
+    },
+    {
+      "mutation": "disable_delaunay_guard",
+      "suite": "robustness",
+      "test": "invalid_hex_realizations",
+      "detected": true
+    },
+    {
+      "mutation": "unstable_small_cap_angle",
+      "suite": "point_location",
+      "test": "tiny_face",
+      "detected": true
+    },
+    {
+      "mutation": "unstable_tiny_edge_normal",
+      "suite": "point_location",
+      "test": "tiny_face",
+      "detected": true
+    },
+    {
+      "mutation": "disable_scaled_plane_guard",
+      "suite": "mesh_projection",
+      "test": "finite_huge",
+      "detected": true
+    },
+    {
+      "mutation": "omit_next_level_domain_check",
+      "suite": "stress",
+      "test": "large_base",
+      "detected": true
+    }
+  ],
+  "restored_suite_passed": true
+}

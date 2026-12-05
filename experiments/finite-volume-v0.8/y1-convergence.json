@@ -1,0 +1,267 @@
+{
+  "errorNorm": "sqrt(sum_i A_i*(Lx_i+2*x_i)^2 / sum_i A_i*(-2*x_i)^2)",
+  "family": "Hexagon4",
+  "field": "native generator coordinates x,y,z sampled at cell centers",
+  "levels": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "numericPrecision": "f64",
+  "reference": "unit-sphere Laplace-Beltrami Y1 eigenvalue: Delta x = -2 x",
+  "results": [
+    {
+      "axes": [
+        {
+          "areaRms": 0.15033233115094946,
+          "axis": "x",
+          "maxAbsolute": 0.22149520982209947,
+          "relativeAreaL2": 0.13019161778685695
+        },
+        {
+          "areaRms": 0.15033233115094957,
+          "axis": "y",
+          "maxAbsolute": 0.22149520982209991,
+          "relativeAreaL2": 0.13019161778685703
+        },
+        {
+          "areaRms": 0.15033233115094943,
+          "axis": "z",
+          "maxAbsolute": 0.22149520982209947,
+          "relativeAreaL2": 0.13019161778685692
+        }
+      ],
+      "cells": 12,
+      "combinedRelativeAreaL2": 0.13019161778685698,
+      "configuration": "50e40e02e1cb8313d5dcbdbc1d5cf73fa2b88fd8d8f173f2b126d30def7fc050",
+      "errorReductionFromPrevious": null,
+      "geometry": "Interpolating",
+      "level": 0,
+      "observedOrderForHalvedNominalSpacing": null,
+      "status": "measured"
+    },
+    {
+      "axes": [
+        {
+          "areaRms": 0.044408010014296236,
+          "axis": "x",
+          "maxAbsolute": 0.0795006689673341,
+          "relativeAreaL2": 0.03845846480389428
+        },
+        {
+          "areaRms": 0.0444080100142962,
+          "axis": "y",
+          "maxAbsolute": 0.07950066896733388,
+          "relativeAreaL2": 0.038458464803894254
+        },
+        {
+          "areaRms": 0.04440801001429628,
+          "axis": "z",
+          "maxAbsolute": 0.07950066896733454,
+          "relativeAreaL2": 0.03845846480389433
+        }
+      ],
+      "cells": 42,
+      "combinedRelativeAreaL2": 0.03845846480389429,
+      "configuration": "50e40e02e1cb8313d5dcbdbc1d5cf73fa2b88fd8d8f173f2b126d30def7fc050",
+      "errorReductionFromPrevious": 3.3852525952537196,
+      "geometry": "Interpolating",
+      "level": 1,
+      "observedOrderForHalvedNominalSpacing": 1.7592634864808583,
+      "status": "measured"
+    },
+    {
+      "axes": [
+        {
+          "areaRms": 0.015185038146522755,
+          "axis": "x",
+          "maxAbsolute": 0.03313529102530999,
+          "relativeAreaL2": 0.013150628792324473
+        },
+        {
+          "areaRms": 0.015185038146523028,
+          "axis": "y",
+          "maxAbsolute": 0.033135291025310654,
+          "relativeAreaL2": 0.013150628792324709
+        },
+        {
+          "areaRms": 0.015185038146522948,
+          "axis": "z",
+          "maxAbsolute": 0.0331352910253111,
+          "relativeAreaL2": 0.013150628792324637
+        }
+      ],
+      "cells": 162,
+      "combinedRelativeAreaL2": 0.013150628792324608,
+      "configuration": "50e40e02e1cb8313d5dcbdbc1d5cf73fa2b88fd8d8f173f2b126d30def7fc050",
+      "errorReductionFromPrevious": 2.9244582453989314,
+      "geometry": "Interpolating",
+      "level": 2,
+      "observedOrderForHalvedNominalSpacing": 1.548169390827268,
+      "status": "measured"
+    },
+    {
+      "axes": [
+        {
+          "areaRms": 0.005291757838956705,
+          "axis": "x",
+          "maxAbsolute": 0.013890318707364457,
+          "relativeAreaL2": 0.004582796719211946
+        },
+        {
+          "areaRms": 0.005291757838956586,
+          "axis": "y",
+          "maxAbsolute": 0.013890318707370675,
+          "relativeAreaL2": 0.004582796719211848
+        },
+        {
+          "areaRms": 0.005291757838956188,
+          "axis": "z",
+          "maxAbsolute": 0.01389031870737134,
+          "relativeAreaL2": 0.0045827967192114995
+        }
+      ],
+      "cells": 642,
+      "combinedRelativeAreaL2": 0.004582796719211764,
+      "configuration": "50e40e02e1cb8313d5dcbdbc1d5cf73fa2b88fd8d8f173f2b126d30def7fc050",
+      "errorReductionFromPrevious": 2.8695640671110767,
+      "geometry": "Interpolating",
+      "level": 3,
+      "observedOrderForHalvedNominalSpacing": 1.520831584989471,
+      "status": "measured"
+    },
+    {
+      "axes": [
+        {
+          "areaRms": 0.15033233115094946,
+          "axis": "x",
+          "maxAbsolute": 0.22149520982209947,
+          "relativeAreaL2": 0.13019161778685695
+        },
+        {
+          "areaRms": 0.15033233115094957,
+          "axis": "y",
+          "maxAbsolute": 0.22149520982209991,
+          "relativeAreaL2": 0.13019161778685703
+        },
+        {
+          "areaRms": 0.15033233115094943,
+          "axis": "z",
+          "maxAbsolute": 0.22149520982209947,
+          "relativeAreaL2": 0.13019161778685692
+        }
+      ],
+      "cells": 12,
+      "combinedRelativeAreaL2": 0.13019161778685698,
+      "configuration": "b3c294437c2b396236994aecfc0f7f34709a738732aab5c229ba9afc605db0f5",
+      "errorReductionFromPrevious": null,
+      "geometry": "Intrinsic",
+      "level": 0,
+      "observedOrderForHalvedNominalSpacing": null,
+      "status": "measured"
+    },
+    {
+      "axes": [
+        {
+          "areaRms": 0.044408010014296236,
+          "axis": "x",
+          "maxAbsolute": 0.0795006689673341,
+          "relativeAreaL2": 0.03845846480389428
+        },
+        {
+          "areaRms": 0.0444080100142962,
+          "axis": "y",
+          "maxAbsolute": 0.07950066896733388,
+          "relativeAreaL2": 0.038458464803894254
+        },
+        {
+          "areaRms": 0.04440801001429628,
+          "axis": "z",
+          "maxAbsolute": 0.07950066896733454,
+          "relativeAreaL2": 0.03845846480389433
+        }
+      ],
+      "cells": 42,
+      "combinedRelativeAreaL2": 0.03845846480389429,
+      "configuration": "b3c294437c2b396236994aecfc0f7f34709a738732aab5c229ba9afc605db0f5",
+      "errorReductionFromPrevious": 3.3852525952537196,
+      "geometry": "Intrinsic",
+      "level": 1,
+      "observedOrderForHalvedNominalSpacing": 1.7592634864808583,
+      "status": "measured"
+    },
+    {
+      "axes": [
+        {
+          "areaRms": 0.015490318950320162,
+          "axis": "x",
+          "maxAbsolute": 0.028828167689838535,
+          "relativeAreaL2": 0.013415009723700761
+        },
+        {
+          "areaRms": 0.015490318950320126,
+          "axis": "y",
+          "maxAbsolute": 0.028828167689839868,
+          "relativeAreaL2": 0.01341500972370073
+        },
+        {
+          "areaRms": 0.015490318950320155,
+          "axis": "z",
+          "maxAbsolute": 0.028828167689838757,
+          "relativeAreaL2": 0.013415009723700756
+        }
+      ],
+      "cells": 162,
+      "combinedRelativeAreaL2": 0.01341500972370075,
+      "configuration": "b3c294437c2b396236994aecfc0f7f34709a738732aab5c229ba9afc605db0f5",
+      "errorReductionFromPrevious": 2.8668234757928217,
+      "geometry": "Intrinsic",
+      "level": 2,
+      "observedOrderForHalvedNominalSpacing": 1.5194530735917664,
+      "status": "measured"
+    },
+    {
+      "axes": [
+        {
+          "areaRms": 0.004727374435029125,
+          "axis": "x",
+          "maxAbsolute": 0.01045379474231134,
+          "relativeAreaL2": 0.004094026353936327
+        },
+        {
+          "areaRms": 0.004727374435029088,
+          "axis": "y",
+          "maxAbsolute": 0.010453794742311784,
+          "relativeAreaL2": 0.004094026353936295
+        },
+        {
+          "areaRms": 0.004727374435028855,
+          "axis": "z",
+          "maxAbsolute": 0.010453794742308453,
+          "relativeAreaL2": 0.0040940263539360955
+        }
+      ],
+      "cells": 642,
+      "combinedRelativeAreaL2": 0.004094026353936239,
+      "configuration": "b3c294437c2b396236994aecfc0f7f34709a738732aab5c229ba9afc605db0f5",
+      "errorReductionFromPrevious": 3.2767277403582824,
+      "geometry": "Intrinsic",
+      "level": 3,
+      "observedOrderForHalvedNominalSpacing": 1.712255805943648,
+      "status": "measured"
+    }
+  ],
+  "schema": "catalan-finite-volume-y1-measurement-v1",
+  "scope": "native two-point finite volumes on locally checked spherical duals; no all-level Delaunay or universal convergence claim",
+  "sourceSha256": {
+    "experiments/finite-volume-v0.8/src/main.rs": "8584e0296750e5fa7adc174f712c77a4a909f5c492f1f0542a847e08cc6279bf",
+    "src/geographic.rs": "f89a81d764bb7723897053c88cce42b63339d34af78b57ad8dcf0cb5db163097",
+    "src/hex_metric.rs": "dbbda719b0f7852f9b336935cca011a9593bce6c3e93ef5ae2c4f4bc44e8b93e",
+    "src/native/finite_volume.rs": "1c2ad25133e5f990059a01306f4048fe7a3ac899b95935ca964b51ba2af39831",
+    "src/native/mod.rs": "0be36da4b51aad428eb36e03ac62bcc0223842326a534c28cf35d3f1c5f29c91",
+    "src/native/stencil.rs": "30db40fb0ef6833263519f70f8facae8f63236b5fcb50639fea5284968a00607",
+    "src/native/support.rs": "93b84a1daa834c08383de712d7dbc0070ffa8897759a4bde4c11c145ca02204a",
+    "src/spherical.rs": "57c8b57158c88afb40a618c7a3b6ddbce59bafdf37d28fccc6d9e96db9a9c63a"
+  }
+}

@@ -1,0 +1,36 @@
+   Compiling catalan-dggs v0.5.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+error[E0599]: no variant, associated function, or constant named `SliceDice` found for enum `hex_a3::HexGeometry` in the current scope
+  --> src\native\identity.rs:8:22
+   |
+ 8 |         HexGeometry::SliceDice => b"catalan-dggs/slice-dice-primal/1".as_slice(),
+   |                      ^^^^^^^^^ variant, associated function, or constant not found in `hex_a3::HexGeometry`
+   |
+  ::: src\hex_a3.rs:17:1
+   |
+17 | pub enum HexGeometry {
+   | -------------------- variant, associated function, or constant `SliceDice` not found for this enum
+
+error[E0599]: no variant, associated function, or constant named `SliceDice` found for enum `hex_a3::HexGeometry` in the current scope
+   --> src\native\snapshot.rs:100:54
+    |
+100 |         Some("slice-dice-primal-v1") => HexGeometry::SliceDice,
+    |                                                      ^^^^^^^^^ variant, associated function, or constant not found in `hex_a3::HexGeometry`
+    |
+   ::: src\hex_a3.rs:17:1
+    |
+ 17 | pub enum HexGeometry {
+    | -------------------- variant, associated function, or constant `SliceDice` not found for this enum
+
+error[E0599]: no variant, associated function, or constant named `SliceDice` found for enum `hex_a3::HexGeometry` in the current scope
+   --> src\native\snapshot.rs:112:27
+    |
+112 |         Some(HexGeometry::SliceDice) => json!("slice-dice-primal-v1"),
+    |                           ^^^^^^^^^ variant, associated function, or constant not found in `hex_a3::HexGeometry`
+    |
+   ::: src\hex_a3.rs:17:1
+    |
+ 17 | pub enum HexGeometry {
+    | -------------------- variant, associated function, or constant `SliceDice` not found for this enum
+
+For more information about this error, try `rustc --explain E0599`.
+error: could not compile `catalan-dggs` (lib) due to 3 previous errors

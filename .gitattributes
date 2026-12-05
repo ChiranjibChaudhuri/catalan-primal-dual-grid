@@ -1,0 +1,11 @@
+# Preserve byte-exact scientific fixtures, source archives and hash manifests.
+* -text
+
+# Captured test output is byte-preserved evidence, including exception spacing.
+experiments/model-equivalence-v0.7/verification/*.txt -whitespace
+experiments/default-performance-v1/**/*.txt -whitespace
+experiments/default-integration-v1/**/*.txt -whitespace
+experiments/gpu-matched-v1/**/*.txt -whitespace
+experiments/gpu-matched-v1/**/*.log -whitespace
+experiments/gauge-transport-v1/**/*.txt -whitespace
+experiments/gauge-transport-v1/**/*.log -whitespace

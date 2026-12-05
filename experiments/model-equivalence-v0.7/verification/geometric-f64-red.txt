@@ -1,0 +1,19 @@
+E
+======================================================================
+ERROR: test_double_precision_physical_stream_keeps_double_precision (test_geometric.GeometricHostTests.test_double_precision_physical_stream_keeps_double_precision)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_geometric.py", line 24, in test_double_precision_physical_stream_keeps_double_precision
+    layer=GeometricReduce(s,1,dtype="float64",device="CPU")
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\weighted.py", line 18, in __init__
+    super().__init__(topology,channels,device=device,dtype=dtype)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\operators.py", line 19, in __init__
+    else: raise ValueError("only float32/float16 are supported")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: only float32/float16 are supported
+
+----------------------------------------------------------------------
+Ran 1 test in 0.356s
+
+FAILED (errors=1)

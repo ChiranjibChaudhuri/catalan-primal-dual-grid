@@ -1,0 +1,7 @@
+{
+  "excluded": true,
+  "reason": "Coordinator reported concurrent consumer CPU pytest with 20 tinygrad compiler workers from local 2026-10-30 17:06:18 until approximately 17:08. Another agent reported overlapping scientific-package imports. Final host-wall GPU timing requires quiet CPU.",
+  "scope": "Entire first rev2 whole-L3 tinygrad session-1 group; the process was stopped, all completed raw records retained here, and the group is rerun from the same fixtures/protocol.",
+  "correctness": "Completed checks remain valid; timings excluded from final results and summary.",
+  "preceding_whole_L2": "Both engine groups completed by UTC 21:06:13, before reported contention, and are retained."
+}

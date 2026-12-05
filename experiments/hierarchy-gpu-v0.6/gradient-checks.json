@@ -1,0 +1,90 @@
+{
+  "device": "CUDA",
+  "dtype": "float32",
+  "beam": 0,
+  "all_passed": true,
+  "cases": {
+    "aperture9_restriction": {
+      "input_shape": [
+        1,
+        21872,
+        8
+      ],
+      "all_passed": true,
+      "timing": {
+        "median_ms": 0.19140000000000001,
+        "minimum_ms": 0.1853,
+        "maximum_ms": 0.2104,
+        "samples_ms": [
+          0.2104,
+          0.2036,
+          0.2008,
+          0.1949,
+          0.2089,
+          0.196,
+          0.1918,
+          0.19,
+          0.1907,
+          0.1924,
+          0.1863,
+          0.1936,
+          0.1869,
+          0.1853,
+          0.1874,
+          0.1928,
+          0.1871,
+          0.1876,
+          0.191,
+          0.1876
+        ]
+      },
+      "maximum_absolute_errors_dx_dw_db": [
+        5.585740026070596e-08,
+        6.166011988995024e-06,
+        0.0
+      ],
+      "scope": "fixed-parameter forward plus DX/DW/DB of output sum, separate GPU outputs, warmed explicit TinyJit, no optimizer update"
+    },
+    "aperture3_polynomial_order3": {
+      "input_shape": [
+        1,
+        7292,
+        4
+      ],
+      "all_passed": true,
+      "timing": {
+        "median_ms": 2.8766499999999997,
+        "minimum_ms": 2.842,
+        "maximum_ms": 3.0103,
+        "samples_ms": [
+          2.9661,
+          2.9414,
+          2.8991,
+          3.0103,
+          2.9299,
+          2.8795,
+          2.8764,
+          2.8769,
+          2.9514,
+          2.8642,
+          2.8563,
+          2.8453,
+          2.8628,
+          2.8817,
+          2.8448,
+          2.8554,
+          2.842,
+          2.8462,
+          2.8695,
+          2.9711
+        ]
+      },
+      "maximum_absolute_errors_dx_dw_db": [
+        1.8461572892647382e-07,
+        0.00016597865926826216,
+        0.0
+      ],
+      "scope": "fixed-parameter forward plus DX/DW/DB of output sum, separate GPU outputs, warmed explicit TinyJit, no optimizer update"
+    }
+  }
+}

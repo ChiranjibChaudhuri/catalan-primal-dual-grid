@@ -1,0 +1,7 @@
+test_all_sixteen_actual_source_forward_and_gradient_cases (__main__.ReferenceTests.test_all_sixteen_actual_source_forward_and_gradient_cases) ... ok
+test_vjp_bundle_retains_forward_and_every_derivative (__main__.ReferenceTests.test_vjp_bundle_retains_forward_and_every_derivative) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 4.120s
+
+OK

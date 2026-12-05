@@ -1,0 +1,150 @@
+{
+ "grid": "h3",
+ "level": 2,
+ "scale": "S",
+ "N": 5882,
+ "edge_geometry": "great-circle arcs (gnomonic straight edges) between cell_to_boundary vertices, including the extra icosahedron-edge vertices of Class III resolutions; no densification needed",
+ "centre_used": "h3.cell_to_latlng (H3 cell centre)",
+ "edge_class_counts": {
+  "5": 12,
+  "6": 5870
+ },
+ "setup_seconds": 0.10657167434692383,
+ "versions": {
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "scipy": "1.15.3",
+  "h3": {
+   "c": "4.4.1",
+   "python": "4.4.2"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "dggal": null,
+  "ecrt": null,
+  "note": "DGGAL not used for this grid; the installed-but-unused dggal 0.0.4 label was cleared (2026-12-04)"
+ },
+ "delaunay": {
+  "seconds": 0.08069396018981934,
+  "degree_counts": {
+   "5": 12,
+   "6": 5870
+  }
+ },
+ "densification": {
+  "applies": false,
+  "sequence": [
+   {
+    "r": null,
+    "seconds": 1.3293449878692627,
+    "total_vertices": 35280,
+    "signed_area_sign_counts": {
+     "neg": 0,
+     "pos": 5882
+    },
+    "closure_rel": -3.3306690738754696e-16,
+    "cv_percent": 13.372885832865583,
+    "min": 0.518136360712199,
+    "max": 1.2062292376852917,
+    "max_over_min": 2.3280150345505217,
+    "ipq_mean": 0.9046548848678856,
+    "ipq_min": 0.8648539226624521
+   }
+  ],
+  "final_r": null,
+  "converged": true,
+  "criterion": "all of CV, min, max, max/min, IPQ mean, IPQ min change by <= 1e-06 relative between successive doublings (CV alternatively <= 1e-06 percentage points)"
+ },
+ "metrics": {
+  "N": 5882,
+  "area_sum_sr_fsum": 12.566370614359169,
+  "closure_rel": -3.3306690738754696e-16,
+  "mean_area_sr": 0.0021364111891124054,
+  "nominal_area_sr": 0.0021364111891124062,
+  "norm_area": {
+   "cv_percent": 13.372885832865583,
+   "min": 0.518136360712199,
+   "max": 1.2062292376852917,
+   "max_over_min": 2.3280150345505217,
+   "mean": 0.9999999999999997
+  },
+  "ipq": {
+   "mean": 0.9046548848678856,
+   "min": 0.8648539226624521,
+   "max": 0.9069760541325667
+  },
+  "ipq_by_edge_count": {
+   "5": {
+    "n": 12,
+    "mean": 0.8648539226624536,
+    "min": 0.8648539226624521,
+    "max": 0.8648539226624546
+   },
+   "6": {
+    "n": 5870,
+    "mean": 0.9047362496969258,
+    "min": 0.8927438818266923,
+    "max": 0.9069760541325667
+   }
+  },
+  "norm_area_by_edge_count": {
+   "5": {
+    "n": 12,
+    "mean": 0.5181363607122043,
+    "min": 0.518136360712199,
+    "max": 0.5181363607122126
+   },
+   "6": {
+    "n": 5870,
+    "mean": 1.0009850704721384,
+    "min": 0.654854790461779,
+    "max": 1.2062292376852917
+   }
+  },
+  "perimeter_mean_rad": 0.17182611148855906,
+  "ipq_non_hexagon": {
+   "n": 12,
+   "mean": 0.8648539226624536,
+   "min": 0.8648539226624521
+  }
+ },
+ "native_area_check": {
+  "native_norm_area_cv_percent": 13.372885832865583,
+  "native_norm_area_min": 0.518136360712199,
+  "native_norm_area_max": 1.2062292376852903,
+  "max_rel_diff_measured_vs_native": 1.7430501486614958e-14,
+  "native_closure_rel": -3.3306690738754696e-16,
+  "native_source": "h3.cell_area(unit='rads^2')"
+ },
+ "residual": [
+  {
+   "r": null,
+   "seconds": 2.9262566566467285,
+   "mean": 0.011997015446978794,
+   "max": 0.02967054448732398,
+   "min": 0.0,
+   "median": 0.010958735611979742,
+   "area_weighted_global": 0.011203527800713715,
+   "zones_clipped": 5870,
+   "zones_residual_gt_1e-9": 5870,
+   "edge5": {
+    "n": 12,
+    "mean": 0.0,
+    "max": 0.0
+   },
+   "edge6": {
+    "n": 5870,
+    "mean": 0.012021540861861885,
+    "max": 0.02967054448732398
+   }
+  }
+ ],
+ "lattice_check": {
+  "points": 2000000,
+  "r": null,
+  "misassigned_fraction": 0.0111655,
+  "binomial_se": 7.429950070407606e-05,
+  "seconds": 3.371264934539795,
+  "compare_to": "residual area_weighted_global"
+ },
+ "total_seconds": 7.989699363708496
+}

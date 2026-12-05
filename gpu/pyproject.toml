@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "catalan-dggs-gpu"
+version = "0.5.0"
+description = "Tinygrad GPU convolutions on native Catalan DGGS hex/pentagon stencils"
+requires-python = ">=3.11"
+dependencies = ["tinygrad==0.14.0", "numpy==2.2.6"]
+
+[project.optional-dependencies]
+torch = ["torch>=2.10,<2.11"]
+privacy = ["scipy>=1.11"]
+all = ["torch>=2.10,<2.11", "scipy>=1.11"]
+
+[tool.setuptools.packages.find]
+include = ["catalan_dggs_gpu*"]

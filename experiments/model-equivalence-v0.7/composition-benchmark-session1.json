@@ -1,0 +1,112 @@
+{
+  "scope": "ordered kernel bundle only; no encoder, attention, readout, JEPA training or whole-model claim",
+  "composition": "coarse=OrderedChildConv(fine,visibility); fine_concat=concat(DihedralNeighborConv(fine,visibility),OrderedParentConv(coarse),ParentPrefixMixture(coarse))",
+  "outputs": {
+    "coarse": [
+      1,
+      812,
+      16
+    ],
+    "fine_concat": [
+      1,
+      2432,
+      48
+    ]
+  },
+  "prefix": "entire coarse code, fixed parent-area mixture, parameter-free; every finite coarse output is available",
+  "grid": {
+    "configuration": "8ffdaab2d9e0dc1a56e63f39ced906570ea42b60744af448f615f7b2d07cc811",
+    "aperture": 3,
+    "geometry": "intrinsic",
+    "base": "paper",
+    "refinements": 0,
+    "coarse_level": 3,
+    "fine_level": 4
+  },
+  "dtype": "float32",
+  "channels": 16,
+  "device": "CUDA",
+  "renderer": "PTXRenderer",
+  "architecture": "unknown",
+  "tinygrad": "0.14.0",
+  "numpy": "2.2.6",
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "seed": 20261030,
+  "setup": {
+    "topology_seconds": 1.6828021998517215,
+    "layer_upload_seconds": 3.11790299997665,
+    "independent_cpu_oracle_seconds": 11.827722099842504
+  },
+  "timing_scope": "synchronized host wall time for exact retained warmed TinyJit; excludes topology, uploads, CPU oracle and compilation",
+  "measurement": {
+    "median_ms": 4.208600000000001,
+    "minimum_ms": 3.8706,
+    "maximum_ms": 4.4167,
+    "samples_ms": [
+      4.1111,
+      4.0203,
+      4.0217,
+      4.1897,
+      3.9368,
+      4.3728,
+      4.3428,
+      4.0717,
+      3.9627,
+      3.903,
+      3.8706,
+      4.2303,
+      4.1003,
+      4.0781,
+      4.2737,
+      4.3226,
+      4.2661,
+      4.2275,
+      4.0972,
+      3.9636,
+      4.2519,
+      4.2949,
+      4.4167,
+      4.2398,
+      4.2529,
+      4.0533,
+      4.0829,
+      4.3002,
+      4.381,
+      4.3788
+    ],
+    "warmup": 5,
+    "iterations": 30,
+    "oracle_max_absolute_errors": [
+      [
+        4.172325134277344e-07,
+        4.76837158203125e-07
+      ],
+      [
+        5.960464477539062e-07,
+        7.152557373046875e-07
+      ],
+      [
+        1.862645149230957e-08,
+        2.2351741790771484e-08
+      ]
+    ]
+  },
+  "oracle": {
+    "commit": "7b39b8c2131088859f466b3ca9a9cfcbdd6653f2",
+    "verified_git_blobs": 10,
+    "torch": "2.10.0+cu128",
+    "device": "cpu",
+    "source": "actual ordered filters, ordered_land_messages, pilot ordered-parent AST branch, row_normalize, mix_parent_prefixes",
+    "outputs": "all coarse coordinates and all neighbor/down/prefix coordinates",
+    "cases": [
+      "initial",
+      "changed features and Boolean visibility",
+      "all-hidden fine inputs"
+    ],
+    "execution": "exact retained timed runner replays, validated outside timing",
+    "atol": 3e-05,
+    "rtol": 3e-05,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,14 @@
+..E
+======================================================================
+ERROR: test_public_compiled_api_accepts_masks_and_rejects_replaced_parameters (test_edge_messages.EdgeMessageTests.test_public_compiled_api_accepts_masks_and_rejects_replaced_parameters)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_edge_messages.py", line 88, in test_public_compiled_api_accepts_masks_and_rejects_replaced_parameters
+    np.testing.assert_allclose(runner(x,v).numpy(),layer(x,v).numpy(),atol=3e-6,rtol=3e-6)
+                               ~~~~~~^^^^^
+TypeError: InferenceRunner.__call__() takes 2 positional arguments but 3 were given
+
+----------------------------------------------------------------------
+Ran 3 tests in 42.635s
+
+FAILED (errors=1)

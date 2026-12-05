@@ -1,0 +1,2 @@
+    Checking samavati-mbd v0.1.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\samavati-mbd)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.03s

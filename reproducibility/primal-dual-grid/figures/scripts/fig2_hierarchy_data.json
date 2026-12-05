@@ -1,0 +1,134 @@
+[
+  {
+    "aperture": 4,
+    "level": 0,
+    "sites": 32,
+    "formula_30a^L+2": 32,
+    "pentagons": 12,
+    "hexagons": 20,
+    "other_degrees": 0,
+    "retained_sites": 0,
+    "pentagon_sites_retained": true,
+    "voronoi_area_closure_sr": -3.552713678800501e-14,
+    "native_export_check": {
+      "raw_file": "data/analysis/validation/raw/a4-l0.json",
+      "native_count": 32,
+      "bidirectional_max_chord": 1.9229626863835638e-16,
+      "match": true
+    }
+  },
+  {
+    "aperture": 4,
+    "level": 1,
+    "sites": 122,
+    "formula_30a^L+2": 122,
+    "pentagons": 12,
+    "hexagons": 110,
+    "other_degrees": 0,
+    "retained_sites": 32,
+    "pentagon_sites_retained": true,
+    "voronoi_area_closure_sr": 7.105427357601002e-15,
+    "native_export_check": {
+      "raw_file": "data/analysis/validation/raw/a4-l1.json",
+      "native_count": 122,
+      "bidirectional_max_chord": 2.9893669801409083e-16,
+      "retained_equal_native_first_k": true,
+      "match": true
+    }
+  },
+  {
+    "aperture": 4,
+    "level": 2,
+    "sites": 482,
+    "formula_30a^L+2": 482,
+    "pentagons": 12,
+    "hexagons": 470,
+    "other_degrees": 0,
+    "retained_sites": 122,
+    "pentagon_sites_retained": true,
+    "voronoi_area_closure_sr": -6.750155989720952e-14,
+    "native_export_check": {
+      "raw_file": "data/analysis/validation/raw/a4-l2.json",
+      "native_count": 482,
+      "bidirectional_max_chord": 3.9350319887992495e-16,
+      "retained_equal_native_first_k": true,
+      "match": true
+    }
+  },
+  {
+    "aperture": 4,
+    "level": 3,
+    "sites": 1922,
+    "formula_30a^L+2": 1922,
+    "pentagons": 12,
+    "hexagons": 1910,
+    "other_degrees": 0,
+    "retained_sites": 482,
+    "pentagon_sites_retained": true,
+    "voronoi_area_closure_sr": 2.3092638912203256e-14,
+    "native_export_check": {
+      "raw_file": "data/analysis/validation/raw/a4-l3.json",
+      "native_count": 1922,
+      "bidirectional_max_chord": 4.1540741810552243e-16,
+      "retained_equal_native_first_k": true,
+      "match": true
+    }
+  },
+  {
+    "aperture": 3,
+    "level": 2,
+    "sites": 272,
+    "formula_30a^L+2": 272,
+    "pentagons": 12,
+    "hexagons": 260,
+    "other_degrees": 0,
+    "retained_sites": 92,
+    "pentagon_sites_retained": true,
+    "voronoi_area_closure_sr": 1.1368683772161603e-13,
+    "native_export_check": {
+      "raw_file": "data/analysis/validation/raw/a3-l2.json",
+      "native_count": 272,
+      "bidirectional_max_chord": 3.6821932062951477e-16,
+      "retained_equal_native_first_k": true,
+      "match": true
+    }
+  },
+  {
+    "aperture": 7,
+    "level": 2,
+    "sites": 1472,
+    "formula_30a^L+2": 1472,
+    "pentagons": 12,
+    "hexagons": 1460,
+    "other_degrees": 0,
+    "retained_sites": 212,
+    "pentagon_sites_retained": true,
+    "voronoi_area_closure_sr": -4.440892098500626e-14,
+    "native_export_check": {
+      "raw_file": "data/analysis/validation/raw/a7-l2.json",
+      "native_count": 1472,
+      "bidirectional_max_chord": 4.08865160135725e-16,
+      "retained_equal_native_first_k": true,
+      "match": true
+    }
+  },
+  {
+    "aperture": 13,
+    "level": 2,
+    "sites": 5072,
+    "formula_30a^L+2": 5072,
+    "pentagons": 12,
+    "hexagons": 5060,
+    "other_degrees": 0,
+    "retained_sites": 392,
+    "pentagon_sites_retained": true,
+    "voronoi_area_closure_sr": 8.171241461241152e-14,
+    "native_export_check": {
+      "raw_file": "data/analysis/validation/raw/a13-l2.json",
+      "native_count": 5072,
+      "bidirectional_max_chord": 4.75098925995612e-16,
+      "retained_equal_native_first_k": true,
+      "match": true
+    }
+  }
+]

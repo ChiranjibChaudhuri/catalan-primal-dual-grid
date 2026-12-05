@@ -1,0 +1,46 @@
+C:\Users\Chiranjib Chaudhuri\AppData\Roaming\Python\Python313\site-packages\pytest_asyncio\plugin.py:247: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session"
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+F
+================================== FAILURES ===================================
+________ test_bridge_numerically_casts_promoted_output_to_input_dtype _________
+
+    def test_bridge_numerically_casts_promoted_output_to_input_dtype():
+        device=os.environ.get('BRIDGE_TEST_DEVICE','cpu')
+        x=torch.tensor([[[.3,-.6,1.2]]],dtype=torch.float16,device=device,requires_grad=True)
+        y=torch_apply(Promoted(),x)
+        expected=x.float().square().half()
+        assert y.dtype==x.dtype
+        torch.testing.assert_close(y,expected,atol=1e-3,rtol=1e-3)
+>       actual=torch.autograd.grad(y,x,torch.ones_like(y))[0]
+
+gpu\tests\test_torch_bridge.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+..\..\..\..\AppData\Roaming\Python\Python313\site-packages\torch\autograd\__init__.py:515: in grad
+    result = _engine_run_backward(
+..\..\..\..\AppData\Roaming\Python\Python313\site-packages\torch\autograd\graph.py:865: in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+..\..\..\..\AppData\Roaming\Python\Python313\site-packages\torch\autograd\function.py:317: in apply
+    return user_fn(self, *args)
+..\..\..\..\AppData\Roaming\Python\Python313\site-packages\torch\autograd\function.py:610: in wrapper
+    outputs = fn(ctx, *args, **kwargs)
+gpu\catalan_dggs_gpu\torch_bridge.py:130: in backward
+    tx=_from_torch(x,ctx.keep)
+gpu\catalan_dggs_gpu\torch_bridge.py:73: in _from_torch
+    check(cuda.cuMemcpyPeer(buffer._buf,Device[device].context,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+status = 201
+
+    def check(status):
+      if status != 0:
+        error = ctypes.string_at(init_c_var(ctypes.POINTER(ctypes.c_char), lambda x: cuda.cuGetErrorString(status, ctypes.byref(x)))).decode()
+>       raise RuntimeError(f"CUDA Error {status}, {error}")
+E       RuntimeError: CUDA Error 201, invalid device context
+
+target\integration-venv\Lib\site-packages\tinygrad\runtime\ops_cuda.py:16: RuntimeError
+=========================== short test summary info ===========================
+FAILED gpu\tests\test_torch_bridge.py::test_bridge_numerically_casts_promoted_output_to_input_dtype
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed in 9.75s

@@ -1,0 +1,113 @@
+{
+  "schema": "catalan-default-integration-evidence-v1",
+  "scope": "native provider and bounded existing consumer; synthetic feature proof and stored-graph regressions; no production extraction",
+  "consumer_source_commit": "816f8e157f4ce392ff6b5a50079b850df9d64c96",
+  "working_tree_sources": {
+    "dggs-embedding/dggs_jepa/aggregation.py": "3d4ddc9dd758ce08f41f3ebd70cbccab0e44ff99e73f5806cfae0dcab6a2b278",
+    "dggs-embedding/dggs_jepa/attention_benchmark.py": "b0497643b58f3de59f271f76e58da53746812cabb3d1f3f4b5627f1385df679d",
+    "dggs-embedding/dggs_jepa/audit_neighbor_rings.py": "879c186c9779889dc7be14b6adfa852c40d8815afed284ddcc7e7994760ab5b4",
+    "dggs-embedding/dggs_jepa/catalan_model.py": "70d437b5ee4e176f9179efd24a25330ccd702872df759b36f5827264a756501a",
+    "dggs-embedding/dggs_jepa/catalan_ops.py": "7435d4bce84ec15c6fddc7380082c1ce0606c7c9a6225f0a4937c57ccf329b45",
+    "dggs-embedding/dggs_jepa/catalan_provider.py": "7ee6a0d85448d23efb4aa9d62621fafc8c7f23d83d1a0d6a1c80beec75dadeb8",
+    "dggs-embedding/dggs_jepa/checkpoint.py": "c68950e254bf12d21517a09dfc9e697cdbef501d77b8a983da22b98619094637",
+    "dggs-embedding/dggs_jepa/coverage.py": "b460c8d074640b11ff940907070b22c6c19d8d66f20f132a7e1cacde8b174e4d",
+    "dggs-embedding/dggs_jepa/diagnostics.py": "70914fd0be1480944e1eb2a3e0c0f2d7fcc0d6f83ac798924dddaeb7f49a1aae",
+    "dggs-embedding/dggs_jepa/diverse_pilot.py": "a3d5ec624e8c42de9163c4d93a2035184002ee1bf29f03568ec0aebcc24a94db",
+    "dggs-embedding/dggs_jepa/ema.py": "49a2212d1b838853835a23e19f4dd9833239e1614c1a3c1eef8d3e2e2d1db8e9",
+    "dggs-embedding/dggs_jepa/expand_variables.py": "028d508c96c62dce62d31563324ef74a58fa9432625226634b133961549a6116",
+    "dggs-embedding/dggs_jepa/graph_ops.py": "2a7574399a7261ee7e0ca08aa673263c6f09a27a48339ea946e5d4cbcad1aedf",
+    "dggs-embedding/dggs_jepa/hierarchy.py": "341da41ae11f848c2eae32a639a499c5a29b2d3c2448cac3cc84fea724bcc544",
+    "dggs-embedding/dggs_jepa/inventory.py": "ed628760b3412386754fc51635a59ceb65450e2edcaf97418863834c65291767",
+    "dggs-embedding/dggs_jepa/losses.py": "5ea378e05ba1e5afdd3e967fe9a3da1f81e40f2485534ed319c601c6d9bf1d25",
+    "dggs-embedding/dggs_jepa/merge_pilots.py": "28fed79357780b6523c293de7146fc7f74526a013b77cb82f232aef40a9317d9",
+    "dggs-embedding/dggs_jepa/native_dggal.py": "749acef624bef8fb77fcc97ac7b7c0a1aabffadbd6ddab4c498dc5bb643c50ad",
+    "dggs-embedding/dggs_jepa/native_pilot.py": "14148ce0b434c22f451fdaa17025371622a72a0aa79b9488d42c603d929c09b9",
+    "dggs-embedding/dggs_jepa/ordered_filter.py": "37d823a83175643dfd04be88c7dc51b840957cf892d76a6ee0545f5fa05a6ff7",
+    "dggs-embedding/dggs_jepa/pilot_model.py": "1ad96213facc3d7fba1b42e00607b54bf90bcf726e61d02b43edcf15175d7f67",
+    "dggs-embedding/dggs_jepa/preprocessing.py": "c3e049bfbec73474783e0103dd23269c34c20c52b32b0a95631d1ac84bd448a8",
+    "dggs-embedding/dggs_jepa/pretraining_domain.py": "5a9f1304f400cb21b9603dd1bf69b96284bc84294eade1396706ed635ba1ac71",
+    "dggs-embedding/dggs_jepa/raster_overlap.py": "ffff34b52746825b6a2371a8c475b16cd3372fb51ebb990740fd1cf8a8779091",
+    "dggs-embedding/dggs_jepa/raster_plan.py": "77a0b9480838dafa0b9c0f961e69dd28fb6b94b4855928005b921ac3c9c26e23",
+    "dggs-embedding/dggs_jepa/real_pilot.py": "718368e0af328d280b525087f8d135abc77401260e9bf912281871eb3f223371",
+    "dggs-embedding/dggs_jepa/retention.py": "375d48171900904e974edb60f04a2c6faa71fa886b204495d905143af992d43b",
+    "dggs-embedding/dggs_jepa/train_real_pilot.py": "dd5164953dc6b09ec8edd13eb509809be0e4dce61a14c80de5ebc9496b1f7aab",
+    "dggs-embedding/dggs_jepa/training_masks.py": "433b92e5ec12ad7dd57de9c9d662ff8f4f4bbd2e2ae713bd59d74646987cc1c5",
+    "dggs-embedding/dggs_jepa/variable_encoder.py": "3569cc026b1432cf0b2587b9882a561d97ecffd2cbba814594f217d535733f40",
+    "dggs-embedding/dggs_jepa/variable_schema.py": "0eb07f740bf5f47cf27e4da2bf0a6607d14504f8631d19a39c1257ead6fe9e86",
+    "dggs-embedding/dggs_jepa/zonal_pipeline/__init__.py": "48ebc35b7cffea4dafd7239aa43ec834179da6020dd392034a5074fef89fbb98",
+    "dggs-embedding/dggs_jepa/zonal_pipeline/__main__.py": "ce3d4710b4bebac56fac5fa311591ce9244a2d8bbe0cce4e2be0ed7d48773bc6",
+    "dggs-embedding/dggs_jepa/zonal_pipeline/config.py": "72e0127f560d77b268487bd4deadf41785f4cd957ba35e682bacf12f3b1ebd47",
+    "dggs-embedding/dggs_jepa/zonal_pipeline/discovery.py": "e0c3cbd8e50ca2bb5edc0ef97e779a27ff8c8c09ef9495945b158f458982f47e",
+    "dggs-embedding/dggs_jepa/zonal_pipeline/geometry.py": "4145112a2bdff65d0f24463941b3db29313f4c905ab62f91b7f76ab4f44f539b",
+    "dggs-embedding/dggs_jepa/zonal_pipeline/inventory.py": "13b229dfc9e5313f54bb03cb9a2624118d9172e06297e753c345b3ac356624b2",
+    "dggs-embedding/dggs_jepa/zonal_pipeline/locking.py": "c379bd2673b510c72c138a7ed0aeee2834274195355ff5e2a6041f769a9b3503",
+    "dggs-embedding/dggs_jepa/zonal_pipeline/pipeline.py": "600c055e1cc213e6cdcceac068b71feb383266e3556a1d29bf21d30b26708df3",
+    "dggs-embedding/dggs_jepa/zonal_pipeline/storage.py": "71f32182941409d5d7f4028e23f3ae6e564d266568899334d3803cabbebeb9a9",
+    "dggs-embedding/dggs_jepa/zonal_pipeline/transforms.py": "6e7e9eace4e80565899f66994474b20635aea3815491a4d1be1c83318314a16b",
+    "dggs-embedding/dggs_jepa/zonal_pipeline/workers.py": "35e0d339a14a1c35969c5a9ebc7cb988e40389d153ec3122e71ff452fc8ef78c",
+    "dggs-embedding/tests/test_catalan_provider.py": "65f95e330da2dbc9de23cc731e9c3689fc54e7406be512c558b4b2b3a4417eb2",
+    "dggs-embedding/tests/test_catalan_zonal_pipeline.py": "c379b8479b4d8c801d85a03bbd2c86ba8aade1d1c8a70a6c858667dc0b0c6878",
+    "dggs-embedding/tests/test_zonal_lock.py": "5799f9dc8b17314937345535d387f271eb90f11266fc9aff90ae5223beab1ec4",
+    "catalan-dggs/gpu/catalan_dggs_gpu/torch_bridge.py": "1908dd41bb9679bbb9fb1ebaa6d4ca5061d5c316b759dd43e600e3a63374c6ec",
+    "catalan-dggs/gpu/tests/torch_bridge_checks.py": "4e11ea4d5ed904b6e7f5e97a5535e77cb12998d846c68f498021b096d3172ad3",
+    "catalan-dggs/gpu/tests/test_torch_bridge.py": "35436d8719898fabac5dba7985d4fd448e377dd4a7f62e015d7a7f30e466f424"
+  },
+  "checks": {
+    "consumer_full_cuda": {
+      "summary": "134 passed, 1 skipped in 61.40s (0:01:01)",
+      "sha256": "f9ee1c8f587d549985696c7c35273e221adc65befa19da7f9ce25000c66a1ef5"
+    },
+    "cpu_tiny_then_lazy_torch_cuda": {
+      "summary": "5 passed in 28.72s",
+      "sha256": "2f47f5a10c7ac77903901e0980c0cffd9915f8dd7abf7b671a439d9a48bd0914"
+    },
+    "bridge_cpu": {
+      "summary": "7 passed in 50.35s",
+      "sha256": "688a2b24d2436acc353ef69cce3e53e4fa99925412d1abc40280562143a30ac0"
+    },
+    "provider_current_release_binary": {
+      "summary": "7 passed in 16.13s",
+      "sha256": "b60a310d2f4f844dece7debed7c84f7a41809df36f99a89a6879f97734fcd183"
+    },
+    "native_all_features": {
+      "passed": 226,
+      "failed": 0,
+      "ignored": 1
+    },
+    "native_explicit_stress": {
+      "passed": 1,
+      "failed": 0,
+      "cells": 65612,
+      "random_queries": 30000
+    },
+    "model_report": {
+      "sha256": "cbd3e600bdf0a610310459b8aa5d2359fa312866c4e150b49c7801e2b40a3861",
+      "device": "cuda",
+      "cases": 2
+    }
+  },
+  "consumer_full_log_location": "private dggs-embedding/reports/catalan_offline_integration/full-consumer-cuda-final.log",
+  "current_release_binary_sha256": "c1e94770dfe4bbe795fe6bab64a5570198cc69d50cbaf32cdcc8e64d868ea996",
+  "configuration": "5d5eddf278cd77f8b4a7a3465bc7861328b1790d28e8b1fc89db88f2f2219278",
+  "executed_timing_binary_sha256": "0629bb40b0ce376773d0b2653962cf3a3ac6d5154f8dd724c791b3cb0bf6ae25",
+  "binary_scope": "timing SHA identifies the historical executed build; after the all-features stress/default-feature build switch, the current release binary is separately checked by the seven provider/model tests; binary rebuild bit identity is not assumed",
+  "artifact_hashes": {
+    "bridge-cpu.txt": "688a2b24d2436acc353ef69cce3e53e4fa99925412d1abc40280562143a30ac0",
+    "bridge-cuda-initial-worker.txt": "3b144e2a69b74c1e06f1054d6ada456731720e75af7348e819179d5a51964828",
+    "bridge-original-backward-context-red.txt": "370811b2c72cdc799218e9a2e9601f58467fd792e588b8e8896f132fe3c9d8f8",
+    "bridge-original-thread-cache-red.txt": "f05794d1c7b2ea4f4bf0f0ab8c7c369bae80c0c4f8823ae8ab562d611aa6d60f",
+    "bridge-original-vjp-red.txt": "89f6a177fcc4b5be8e83e2486915115df29c31f1c7f7bf3e034d071999f7f64d",
+    "clippy.txt": "38030857dfc83233e5c9ff751c2a6496d4f031fe0e1422aefb8c12235de2f08f",
+    "collect.py": "38d0ccb7cc1302f72fed5ed35b3edf762d018ed3e3c12d8b3b997efcbc56b337",
+    "consumer-current-release-binary.txt": "b60a310d2f4f844dece7debed7c84f7a41809df36f99a89a6879f97734fcd183",
+    "consumer-model-cuda-initial.json": "f1588d5198a32e41c8bb72c51629f12562f409333770b4b4eda19aa51d288a99",
+    "consumer-model-cuda.json": "cbd3e600bdf0a610310459b8aa5d2359fa312866c4e150b49c7801e2b40a3861",
+    "consumer-targeted-initial-worker.txt": "a59c5823f8a996c1de705ad0299c1f62ce347ee463c31f5bedd0d74ce8ad7054",
+    "fmt.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native-all-features.txt": "2c1e1c7d1027a72c9744e9b4f596aa5275ea4dd160e4e000a5fbebc0df182463",
+    "native-explicit-stress.txt": "af1bdb4a1b66c0f1b822e31ce71e0af672794d9ba9ebe230d094aa8bd45ec90d",
+    "README.md": "39fb4971d8fd25e90cac92b252a04b31c6e034f6fbd2b2128933de1e9affccbf",
+    "verify-consumer-initial.py": "34e476621197c30139e4e1f7882b1be19bacd99f2c07379f1da29276fc08a226",
+    "verify-consumer-timed.py": "e9affa5e8739c632cf9b825f85e35bdb6417d5b0dbea4a8a84dd52019c1db4fe"
+  }
+}

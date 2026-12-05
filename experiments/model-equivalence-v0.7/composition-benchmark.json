@@ -1,0 +1,119 @@
+{
+  "scope": "ordered kernel bundle only; no encoder, attention, readout, JEPA training or whole-model claim",
+  "composition": "coarse=OrderedChildConv(fine,visibility); fine_concat=concat(DihedralNeighborConv(fine,visibility),OrderedParentConv(coarse),ParentPrefixMixture(coarse))",
+  "outputs": {
+    "coarse": [
+      1,
+      812,
+      16
+    ],
+    "fine_concat": [
+      1,
+      2432,
+      48
+    ]
+  },
+  "prefix": "entire coarse code, fixed parent-area mixture, parameter-free; every finite coarse output is available",
+  "grid": {
+    "configuration": "8ffdaab2d9e0dc1a56e63f39ced906570ea42b60744af448f615f7b2d07cc811",
+    "aperture": 3,
+    "geometry": "intrinsic",
+    "base": "paper",
+    "refinements": 0,
+    "coarse_level": 3,
+    "fine_level": 4
+  },
+  "dtype": "float32",
+  "channels": 16,
+  "device": "CUDA",
+  "renderer": "PTXRenderer",
+  "architecture": "sm_86",
+  "hardware": {
+    "query": "nvidia-smi --query-gpu=name,driver_version,memory.total --format=csv,noheader",
+    "devices": [
+      "NVIDIA RTX A2000 8GB Laptop GPU, 573.57, 8192 MiB"
+    ]
+  },
+  "benchmark_source_sha256": "38b42f96eccbec29f3e581604e171cbacdd2262886c62eb978d2ed2348b47f04",
+  "tinygrad": "0.14.0",
+  "numpy": "2.2.6",
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "seed": 20261030,
+  "setup": {
+    "topology_seconds": 1.2925134999677539,
+    "layer_upload_seconds": 2.4714104998856783,
+    "independent_cpu_oracle_seconds": 4.937137500150129
+  },
+  "timing_scope": "synchronized host wall time for exact retained warmed TinyJit; excludes topology, uploads, CPU oracle and compilation",
+  "measurement": {
+    "median_ms": 2.0919,
+    "minimum_ms": 2.0454,
+    "maximum_ms": 2.4462,
+    "samples_ms": [
+      2.2076,
+      2.1379,
+      2.1148,
+      2.0965,
+      2.1062,
+      2.0869,
+      2.0909,
+      2.1202,
+      2.0944,
+      2.0929,
+      2.0803,
+      2.064,
+      2.0605,
+      2.0661,
+      2.4462,
+      2.1203,
+      2.0631,
+      2.0498,
+      2.0454,
+      2.0462,
+      2.0626,
+      2.2233,
+      2.1688,
+      2.1278,
+      2.078,
+      2.1923,
+      2.1227,
+      2.0556,
+      2.0536,
+      2.0857
+    ],
+    "warmup": 5,
+    "iterations": 30,
+    "oracle_max_absolute_errors": [
+      [
+        4.172325134277344e-07,
+        4.76837158203125e-07
+      ],
+      [
+        5.960464477539062e-07,
+        7.152557373046875e-07
+      ],
+      [
+        1.862645149230957e-08,
+        2.2351741790771484e-08
+      ]
+    ]
+  },
+  "oracle": {
+    "commit": "7b39b8c2131088859f466b3ca9a9cfcbdd6653f2",
+    "verified_git_blobs": 10,
+    "torch": "2.10.0+cu128",
+    "device": "cpu",
+    "source": "actual ordered filters, ordered_land_messages, pilot ordered-parent AST branch, row_normalize, mix_parent_prefixes",
+    "outputs": "all coarse coordinates and all neighbor/down/prefix coordinates",
+    "cases": [
+      "initial",
+      "changed features and Boolean visibility",
+      "all-hidden fine inputs"
+    ],
+    "execution": "exact retained timed runner replays, validated outside timing",
+    "atol": 3e-05,
+    "rtol": 3e-05,
+    "all_passed": true
+  }
+}

@@ -1,0 +1,85 @@
+Running hex_research_experiment []
+Running hex_research_experiment ['intrinsic']
+Running hex_research_experiment ['holdout']
+Running hex_defect_experiment ['4', 'experiments/hex-finalization/legacy-lineage-defects.json', 'legacy']
+Running hex_defect_experiment ['4', 'experiments/hex-finalization/balanced-lineage-defects.json', 'balanced']
+Running hex_defect_experiment ['4', 'experiments/hex-finalization/intrinsic-lineage-defects.json', 'intrinsic']
+Running hex_research_benchmark []
+Running validate_independent.py
+balanced-k0-a13-w2-mesh.json match area relative 1.8e-12
+balanced-k0-a3-w2-mesh.json match area relative 6.51e-14
+balanced-k0-a4-w2-mesh.json match area relative 1.3e-13
+balanced-k0-a7-w2-mesh.json match area relative 3.85e-13
+balanced-k2-a13-w1-mesh.json match area relative 1.8e-12
+balanced-k2-a3-w1-mesh.json match area relative 4.85e-13
+balanced-k2-a4-w1-mesh.json match area relative 5.96e-13
+balanced-k2-a7-w1-mesh.json match area relative 7.53e-13
+balanced-k4-a13-w1-mesh.json match area relative 3.27e-11
+balanced-k4-a3-w1-mesh.json match area relative 7.26e-12
+balanced-k4-a4-w1-mesh.json match area relative 9.61e-12
+balanced-k4-a7-w1-mesh.json match area relative 2.12e-11
+intrinsic-k0-a13-w2-mesh.json match area relative 1.67e-12
+intrinsic-k0-a3-w2-mesh.json match area relative 6.51e-14
+intrinsic-k0-a4-w2-mesh.json match area relative 1.25e-13
+intrinsic-k0-a7-w2-mesh.json match area relative 4.63e-13
+intrinsic-k2-a13-w1-mesh.json match area relative 1.78e-12
+intrinsic-k2-a3-w1-mesh.json match area relative 3.04e-13
+intrinsic-k2-a4-w1-mesh.json match area relative 5.96e-13
+intrinsic-k2-a7-w1-mesh.json match area relative 7.88e-13
+intrinsic-k4-a13-w1-mesh.json match area relative 3.33e-11
+intrinsic-k4-a3-w1-mesh.json match area relative 7.02e-12
+intrinsic-k4-a4-w1-mesh.json match area relative 9.61e-12
+intrinsic-k4-a7-w1-mesh.json match area relative 2.12e-11
+legacy-k0-a13-w2-mesh.json match area relative 1.71e-12
+legacy-k0-a3-w2-mesh.json match area relative 3.67e-14
+legacy-k0-a4-w2-mesh.json match area relative 1.32e-13
+legacy-k0-a7-w2-mesh.json match area relative 3.85e-13
+legacy-k2-a13-w1-mesh.json match area relative 1.8e-12
+legacy-k2-a3-w1-mesh.json match area relative 2.63e-13
+legacy-k2-a4-w1-mesh.json match area relative 5.96e-13
+legacy-k2-a7-w1-mesh.json match area relative 6.37e-13
+legacy-k4-a13-w1-mesh.json match area relative 3.27e-11
+legacy-k4-a3-w1-mesh.json match area relative 7.26e-12
+legacy-k4-a4-w1-mesh.json match area relative 9.61e-12
+legacy-k4-a7-w1-mesh.json match area relative 2.12e-11
+validated 36 meshes 682902 cell measurements
+Running analyze.py
+{
+  "kind": "exploratory deterministic geometry; no inferential significance tests",
+  "complete_configurations": 174,
+  "complete_cell_observations": 5065128,
+  "intrinsic_complete_configurations": 78,
+  "intrinsic_complete_cell_observations": 2294976,
+  "sample_configurations": 36,
+  "requested_sample_observations": 216000,
+  "lineage_queries_per_policy": {
+    "legacy": 140712,
+    "balanced": 140712,
+    "intrinsic": 140712
+  },
+  "lineage_errors": {
+    "legacy": 0,
+    "balanced": 1440,
+    "intrinsic": 0
+  },
+  "maximum_complete_area_closure_error": 1.9113599591946695e-12,
+  "independent_meshes": 36,
+  "independent_cell_observations": 682902,
+  "maximum_independent_relative_area_difference": 3.328293196602772e-11,
+  "asymptotic_regular_pentagon_bound": {
+    "conditional": true,
+    "base_neighbor_angle": 0.04005591657260188,
+    "lower": 0.7767432699746748,
+    "upper": 0.8900685857927703,
+    "q5": 0.872677996249965
+  },
+  "python": "3.13.5",
+  "numpy": "2.3.5"
+}
+Running make_figures.py
+{
+  "figures": 4,
+  "vector_width_mm": 183,
+  "dpi": 300
+}
+Frozen experiment matrix and source digests verified.

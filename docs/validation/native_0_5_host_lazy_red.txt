@@ -1,0 +1,30 @@
+test_bridge_patches_have_full_halos_and_preserve_large_rank_strings (test_stencil.StencilTests.test_bridge_patches_have_full_halos_and_preserve_large_rank_strings) ... ok
+test_cache_object_arrays_are_rejected_without_pickle (test_stencil.StencilTests.test_cache_object_arrays_are_rejected_without_pickle) ... ok
+test_caps_are_enforced_before_gpu_allocation (test_stencil.StencilTests.test_caps_are_enforced_before_gpu_allocation) ... ok
+test_corrupt_metadata_indices_degrees_and_reciprocity_are_rejected (test_stencil.StencilTests.test_corrupt_metadata_indices_degrees_and_reciprocity_are_rejected) ... ok
+test_load_and_pickle_free_cache_preserve_exact_arrays_and_ranks (test_stencil.StencilTests.test_load_and_pickle_free_cache_preserve_exact_arrays_and_ranks) ... ok
+test_stencil_import_does_not_import_gpu_runtime (test_stencil.StencilTests.test_stencil_import_does_not_import_gpu_runtime) ... FAIL
+
+======================================================================
+FAIL: test_stencil_import_does_not_import_gpu_runtime (test_stencil.StencilTests.test_stencil_import_does_not_import_gpu_runtime)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_stencil.py", line 97, in test_stencil_import_does_not_import_gpu_runtime
+    self.assertEqual(result.returncode,0,result.stderr.decode(errors="replace"))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+
+    import sys; from catalan_dggs_gpu import Stencil; assert 'tinygrad' not in sys.modules
+
+                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+AssertionError
+
+
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.626s
+
+FAILED (failures=1)

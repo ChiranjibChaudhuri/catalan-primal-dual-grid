@@ -1,0 +1,278 @@
+{
+ "grid": "isea3h",
+ "level": 11,
+ "scale": "L",
+ "N": 1771472,
+ "edge_geometry": "NOT great-circle arcs: images of straight planar edges under the Snyder ISEA inverse; densified",
+ "centre_used": "DGGAL getZoneWGS84Centroid, geodetic -> authalic latitude",
+ "edge_class_counts": {
+  "5": 12,
+  "6": 1771460
+ },
+ "setup_seconds": 5.380391359329224,
+ "versions": {
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "scipy": "1.15.3",
+  "h3": {
+   "c": "4.4.1",
+   "python": "4.4.2"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "dggal": "0.0.6",
+  "ecrt": "0.0.6"
+ },
+ "dggal_used": "0.0.6",
+ "delaunay": {
+  "seconds": 35.256752729415894,
+  "degree_counts": {
+   "5": 12,
+   "6": 1771460
+  }
+ },
+ "densification": {
+  "applies": true,
+  "sequence": [
+   {
+    "r": 4,
+    "seconds": 13.32582402229309,
+    "total_vertices": 42516804,
+    "signed_area_sign_counts": {
+     "neg": 0,
+     "pos": 1771472
+    },
+    "closure_rel": -4.861463009930844e-09,
+    "cv_percent": 0.0433846766154012,
+    "min": 0.8333509167473566,
+    "max": 1.0000743600553976,
+    "max_over_min": 1.2000639106017637,
+    "ipq_mean": 0.8966772929337814,
+    "ipq_min": 0.8781457141573343
+   },
+   {
+    "r": 8,
+    "seconds": 14.90147066116333,
+    "total_vertices": 85033604,
+    "signed_area_sign_counts": {
+     "neg": 0,
+     "pos": 1771472
+    },
+    "closure_rel": -4.860358004954435e-09,
+    "cv_percent": 0.04337780247263441,
+    "min": 0.8333384348166841,
+    "max": 1.0000251497594252,
+    "max_over_min": 1.2000228334355039,
+    "ipq_mean": 0.896677271264733,
+    "ipq_min": 0.8781456284466009,
+    "rel_change": {
+     "cv_percent": -0.0001584714387300994,
+     "min": -1.4978225113591328e-05,
+     "max": -4.920905837639976e-05,
+     "max_over_min": -3.42303205533063e-05,
+     "ipq_mean": -2.4165939227955598e-08,
+     "ipq_min": -9.760423627137817e-08
+    },
+    "converged_vs_previous": false
+   },
+   {
+    "r": 16,
+    "seconds": 26.01067090034485,
+    "total_vertices": 170067204,
+    "signed_area_sign_counts": {
+     "neg": 0,
+     "pos": 1771472
+    },
+    "closure_rel": -4.860081781465908e-09,
+    "cv_percent": 0.043377945483007524,
+    "min": 0.8333353143326313,
+    "max": 1.000007533754291,
+    "max_over_min": 1.2000061878514505,
+    "ipq_mean": 0.8966772655241847,
+    "ipq_min": 0.878145607028981,
+    "rel_change": {
+     "cv_percent": 3.2968452406113152e-06,
+     "min": -3.7445719617918254e-06,
+     "max": -1.7615872420514506e-05,
+     "max_over_min": -1.3871248516764823e-05,
+     "ipq_mean": -6.402022756330548e-09,
+     "ipq_min": -2.4389599775239642e-08
+    },
+    "converged_vs_previous": false
+   },
+   {
+    "r": 32,
+    "seconds": 50.50076508522034,
+    "total_vertices": 340134404,
+    "signed_area_sign_counts": {
+     "neg": 0,
+     "pos": 1771472
+    },
+    "closure_rel": -4.860012836616079e-09,
+    "cv_percent": 0.043378106051252086,
+    "min": 0.8333345342115861,
+    "max": 1.0000027509615705,
+    "max_over_min": 1.2000015718869355,
+    "ipq_mean": 0.8966772640624299,
+    "ipq_min": 0.8781456016846573,
+    "rel_change": {
+     "cv_percent": 3.701596477537556e-06,
+     "min": -9.361439052150704e-07,
+     "max": -4.782779563294053e-06,
+     "max_over_min": -3.846632057161535e-06,
+     "ipq_mean": -1.630190579014825e-09,
+     "ipq_min": -6.085919864611386e-09
+    },
+    "converged_vs_previous": false
+   },
+   {
+    "r": 64,
+    "seconds": 98.08492112159729,
+    "total_vertices": 680268804,
+    "signed_area_sign_counts": {
+     "neg": 0,
+     "pos": 1771472
+    },
+    "closure_rel": -4.859995406114592e-09,
+    "cv_percent": 0.04337815414693307,
+    "min": 0.8333343391813485,
+    "max": 1.000001530687497,
+    "max_over_min": 1.2000003884033859,
+    "ipq_mean": 0.8966772636951827,
+    "ipq_min": 0.878145600353862,
+    "rel_change": {
+     "cv_percent": 1.1087535173476286e-06,
+     "min": -2.3403600266603905e-07,
+     "max": -1.2202722057102111e-06,
+     "max_over_min": -9.862359721229725e-07,
+     "ipq_mean": -4.0956444026322387e-10,
+     "ipq_min": -1.5154608202087057e-09
+    },
+    "converged_vs_previous": false
+   },
+   {
+    "r": 128,
+    "seconds": 199.77583050727844,
+    "total_vertices": 1360537604,
+    "signed_area_sign_counts": {
+     "neg": 0,
+     "pos": 1771472
+    },
+    "closure_rel": -4.859991187267099e-09,
+    "cv_percent": 0.043378166670438305,
+    "min": 0.8333342904237615,
+    "max": 1.0000012240654625,
+    "max_over_min": 1.2000000906682344,
+    "ipq_mean": 0.8966772636032556,
+    "ipq_min": 0.8781456000238805,
+    "rel_change": {
+     "cv_percent": 2.887052679747456e-07,
+     "min": -5.8509037163320975e-08,
+     "max": -3.0662165910445495e-07,
+     "max_over_min": -2.481126074385348e-07,
+     "ipq_mean": -1.0251975410123913e-10,
+     "ipq_min": -3.757708135995188e-10
+    },
+    "converged_vs_previous": true
+   }
+  ],
+  "final_r": 128,
+  "converged": true,
+  "criterion": "all of CV, min, max, max/min, IPQ mean, IPQ min change by <= 1e-06 relative between successive doublings (CV alternatively <= 1e-06 percentage points)",
+  "per_zone_contraction_check": {
+   "r": [
+    32,
+    64,
+    128
+   ],
+   "zones_with_|dA2|>|dA1|": 0,
+   "median_|dA1|/|dA2|": 4.0,
+   "max_rel_|dA2|": 8.745196154062242e-06,
+   "note": "for O(r^-2) convergence each zone's area change should shrink ~4x per doubling"
+  }
+ },
+ "metrics": {
+  "N": 1771472,
+  "area_sum_sr_fsum": 12.566370553286722,
+  "closure_rel": -4.859991187267099e-09,
+  "mean_area_sr": 7.093744949559871e-06,
+  "nominal_area_sr": 7.093744984035408e-06,
+  "norm_area": {
+   "cv_percent": 0.043378166670438305,
+   "min": 0.8333342904237615,
+   "max": 1.0000012240654625,
+   "max_over_min": 1.2000000906682344,
+   "mean": 0.9999999951400089
+  },
+  "ipq": {
+   "mean": 0.8966772636032556,
+   "min": 0.8781456000238805,
+   "max": 0.9632305291143279
+  },
+  "ipq_by_edge_count": {
+   "5": {
+    "n": 12,
+    "mean": 0.9632305291140028,
+    "min": 0.9632305291136072,
+    "max": 0.9632305291143279
+   },
+   "6": {
+    "n": 1771460,
+    "mean": 0.8966768127665524,
+    "min": 0.8781456000238805,
+    "max": 0.9044440044153286
+   }
+  },
+  "norm_area_by_edge_count": {
+   "5": {
+    "n": 12,
+    "mean": 0.8333342904240157,
+    "min": 0.8333342904237615,
+    "max": 0.833334290424374
+   },
+   "6": {
+    "n": 1771460,
+    "mean": 1.0000011241457198,
+    "min": 0.9999982134921218,
+    "max": 1.0000012240654625
+   }
+  },
+  "perimeter_mean_rad": 0.009970874698370198,
+  "ipq_non_hexagon": {
+   "n": 12,
+   "mean": 0.9632305291140028,
+   "min": 0.9632305291136072
+  }
+ },
+ "native_area_check": {
+  "native_norm_area_cv_percent": 0.04337817194212354,
+  "native_norm_area_min": 0.8333342741715448,
+  "native_norm_area_max": 1.0000011290058537,
+  "max_rel_diff_measured_vs_native": 2.9155104402933674e-06,
+  "native_closure_rel": -1.1102230246251565e-16,
+  "native_source": "DGGAL getZoneArea rescaled to sum 4 pi"
+ },
+ "residual": [
+  {
+   "r": 32,
+   "seconds": 428.55118560791016,
+   "mean": 0.034307567776830764,
+   "max": 0.06729384370414593,
+   "min": 8.606695689472588e-08,
+   "median": 0.030974801324498258,
+   "area_weighted_global": 0.03430760633815338,
+   "zones_clipped": 1771472,
+   "zones_residual_gt_1e-9": 1771472,
+   "edge5": {
+    "n": 12,
+    "mean": 8.606699091380972e-08,
+    "max": 8.606701407121164e-08
+   },
+   "edge6": {
+    "n": 1771460,
+    "mean": 0.03430780017822877,
+    "max": 0.06729384370414593
+   }
+  }
+ ],
+ "total_seconds": 872.3423750400543
+}

@@ -1,0 +1,11 @@
+source src/hex_a3.rs: ba579b8663d3cf622ca208d9dcaf8f662071e7155de8676b0a56d9a2d6c22b1e
+source src/hex_geometry.rs: 759e13a104e2d5ac039839e5b57119134eb81de6a9bfdacc5bd1a0489b6daefd
+A3: 3 exact oriented similarities; one-crossing OK; own=1/2, per-edge incoming=1/6; 6 distinct clipped lattice triangles; area=1; all adjacency/birth identities OK
+A4: 4 exact oriented similarities; one-crossing OK; own=1, per-edge incoming=0; 4 distinct clipped lattice triangles; area=1; all adjacency/birth identities OK
+A7: 7 exact oriented similarities; one-crossing OK; own=11/14, per-edge incoming=1/14; 13 distinct clipped lattice triangles; area=1; all adjacency/birth identities OK
+A13: 13 exact oriented similarities; one-crossing OK; own=11/13, per-edge incoming=2/39; 22 distinct clipped lattice triangles; area=1; all adjacency/birth identities OK
+PASS: 27 masks, 243 oriented adjacency cases, 243 birth-corner identities; no floating-point arithmetic
+
+real	0m0.248s
+user	0m0.015s
+sys	0m0.000s

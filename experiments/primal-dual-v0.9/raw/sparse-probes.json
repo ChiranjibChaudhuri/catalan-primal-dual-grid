@@ -1,0 +1,1646 @@
+[
+  {
+    "aperture": 3,
+    "count": "2432",
+    "level": 4,
+    "probes": [
+      {
+        "area": 0.004605389139281319,
+        "area_error": null,
+        "center": [
+          -0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "0"
+      },
+      {
+        "area": 0.004605389139281319,
+        "area_error": null,
+        "center": [
+          0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "1"
+      },
+      {
+        "area": 0.004605389139281317,
+        "area_error": null,
+        "center": [
+          -0.85065080835204,
+          0.0,
+          0.5257311121191336
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "11"
+      },
+      {
+        "area": 0.005159201954242501,
+        "area_error": null,
+        "center": [
+          -0.5773502691896257,
+          0.5773502691896257,
+          0.5773502691896257
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "12"
+      },
+      {
+        "area": 0.005159201954242509,
+        "area_error": null,
+        "center": [
+          0.9341723589627157,
+          0.3568220897730899,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "31"
+      },
+      {
+        "area": 0.005171915623079662,
+        "area_error": null,
+        "center": [
+          0.763132505415819,
+          0.6422773177033289,
+          -0.07147465523940857
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "810"
+      },
+      {
+        "area": 0.005082333923233695,
+        "area_error": null,
+        "center": [
+          -0.5431039899261452,
+          0.8369335553648805,
+          -0.0676777661466606
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "812"
+      },
+      {
+        "area": 0.00517741036119758,
+        "area_error": null,
+        "center": [
+          -0.619581902499098,
+          0.7723041709573564,
+          -0.14023028780355815
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "813"
+      },
+      {
+        "area": 0.0051717873442265186,
+        "area_error": null,
+        "center": [
+          -0.9241556222296914,
+          0.28069135345774837,
+          0.25913075848943357
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "1216"
+      },
+      {
+        "area": 0.0051717873442265186,
+        "area_error": null,
+        "center": [
+          0.8079274724213433,
+          0.5849806001055181,
+          0.07106966165001176
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "2431"
+      }
+    ]
+  },
+  {
+    "aperture": 3,
+    "count": "196832",
+    "level": 8,
+    "probes": [
+      {
+        "area": 0.000056848245082376114,
+        "area_error": null,
+        "center": [
+          -0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "0"
+      },
+      {
+        "area": 0.000056848245082376114,
+        "area_error": null,
+        "center": [
+          0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "1"
+      },
+      {
+        "area": 0.00005684824508237601,
+        "area_error": null,
+        "center": [
+          -0.85065080835204,
+          0.0,
+          0.5257311121191336
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "11"
+      },
+      {
+        "area": 0.00006374338905713821,
+        "area_error": null,
+        "center": [
+          -0.5773502691896257,
+          0.5773502691896257,
+          0.5773502691896257
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "12"
+      },
+      {
+        "area": 0.00006374338905713769,
+        "area_error": null,
+        "center": [
+          0.9341723589627157,
+          0.3568220897730899,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "31"
+      },
+      {
+        "area": 0.00006384396913162465,
+        "area_error": null,
+        "center": [
+          0.8103719578015348,
+          0.575472754470975,
+          0.11012901012220451
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "65610"
+      },
+      {
+        "area": 0.00006273195412850395,
+        "area_error": null,
+        "center": [
+          -0.5202699050158982,
+          0.8539892270723056,
+          0.0046503740918644055
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "65612"
+      },
+      {
+        "area": 0.00006390697404745887,
+        "area_error": null,
+        "center": [
+          -0.5085007679723339,
+          0.8610485903878198,
+          0.004721648302806377
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "65613"
+      },
+      {
+        "area": 0.00006384392146825126,
+        "area_error": null,
+        "center": [
+          -0.9162169830117256,
+          0.30920581386885726,
+          0.25482975632878696
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "98416"
+      },
+      {
+        "area": 0.00006384392146825148,
+        "area_error": null,
+        "center": [
+          0.8170912913478351,
+          0.5687202438032646,
+          0.09444101805827015
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "196831"
+      }
+    ]
+  },
+  {
+    "aperture": 3,
+    "count": "15943232",
+    "level": 12,
+    "probes": [
+      {
+        "area": 7.018289058329721e-7,
+        "area_error": null,
+        "center": [
+          -0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "0"
+      },
+      {
+        "area": 7.018289058329721e-7,
+        "area_error": null,
+        "center": [
+          0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "1"
+      },
+      {
+        "area": 7.018289058329721e-7,
+        "area_error": null,
+        "center": [
+          -0.85065080835204,
+          0.0,
+          0.5257311121191336
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "11"
+      },
+      {
+        "area": 7.869880040249438e-7,
+        "area_error": null,
+        "center": [
+          -0.5773502691896257,
+          0.5773502691896257,
+          0.5773502691896257
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "12"
+      },
+      {
+        "area": 7.869880040248051e-7,
+        "area_error": null,
+        "center": [
+          0.9341723589627157,
+          0.3568220897730899,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "31"
+      },
+      {
+        "area": 7.881947973565222e-7,
+        "area_error": null,
+        "center": [
+          0.8190538592477065,
+          0.5664629637723935,
+          0.09094221421119351
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "5314410"
+      },
+      {
+        "area": 7.744666115684923e-7,
+        "area_error": null,
+        "center": [
+          -0.5264787019376252,
+          0.8501883182013695,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "5314412"
+      },
+      {
+        "area": 7.889732718399486e-7,
+        "area_error": null,
+        "center": [
+          -0.5275308867070978,
+          0.8495353857897157,
+          0.0008898658000794874
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "5314413"
+      },
+      {
+        "area": 7.881947974218414e-7,
+        "area_error": null,
+        "center": [
+          -0.9176612080226472,
+          0.30709233602675273,
+          0.25217494808971036
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "7971616"
+      },
+      {
+        "area": 7.881947974218667e-7,
+        "area_error": null,
+        "center": [
+          0.8180233358670008,
+          0.5679476718969508,
+          0.09095748437515833
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "15943231"
+      }
+    ]
+  },
+  {
+    "aperture": 4,
+    "count": "7682",
+    "level": 4,
+    "probes": [
+      {
+        "area": 0.0014570246509971526,
+        "area_error": null,
+        "center": [
+          -0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "0"
+      },
+      {
+        "area": 0.0014570246509971526,
+        "area_error": null,
+        "center": [
+          0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "1"
+      },
+      {
+        "area": 0.0014570246509971526,
+        "area_error": null,
+        "center": [
+          -0.85065080835204,
+          0.0,
+          0.5257311121191336
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "11"
+      },
+      {
+        "area": 0.0016331778102032935,
+        "area_error": null,
+        "center": [
+          -0.5773502691896257,
+          0.5773502691896257,
+          0.5773502691896257
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "12"
+      },
+      {
+        "area": 0.0016331778102032942,
+        "area_error": null,
+        "center": [
+          0.9341723589627157,
+          0.3568220897730899,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "31"
+      },
+      {
+        "area": 0.0016436609706044964,
+        "area_error": null,
+        "center": [
+          -0.5714917283855215,
+          0.8196259030191311,
+          0.04013207553819242
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "1922"
+      },
+      {
+        "area": 0.0016379557328907754,
+        "area_error": null,
+        "center": [
+          -0.604805509699909,
+          0.7953432821299532,
+          0.04048899859698846
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "1923"
+      },
+      {
+        "area": 0.001636312002745791,
+        "area_error": null,
+        "center": [
+          -0.9707160556846883,
+          -0.163055460451656,
+          -0.1764178450521924
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "2560"
+      },
+      {
+        "area": 0.0016365634725687664,
+        "area_error": null,
+        "center": [
+          0.4065890346146788,
+          -0.8557024333865724,
+          -0.3200917094012304
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "3841"
+      },
+      {
+        "area": 0.001635773050349658,
+        "area_error": null,
+        "center": [
+          0.9904884198224264,
+          0.13759611258197857,
+          -1.0836904964662187e-16
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "7681"
+      }
+    ]
+  },
+  {
+    "aperture": 4,
+    "count": "1966082",
+    "level": 8,
+    "probes": [
+      {
+        "area": 5.691234069988937e-6,
+        "area_error": null,
+        "center": [
+          -0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "0"
+      },
+      {
+        "area": 5.691234069988938e-6,
+        "area_error": null,
+        "center": [
+          0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "1"
+      },
+      {
+        "area": 5.691234069988938e-6,
+        "area_error": null,
+        "center": [
+          -0.85065080835204,
+          0.0,
+          0.5257311121191336
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "11"
+      },
+      {
+        "area": 6.381744752996704e-6,
+        "area_error": null,
+        "center": [
+          -0.5773502691896257,
+          0.5773502691896257,
+          0.5773502691896257
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "12"
+      },
+      {
+        "area": 6.38174475299698e-6,
+        "area_error": null,
+        "center": [
+          0.9341723589627157,
+          0.3568220897730899,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "31"
+      },
+      {
+        "area": 6.4202192747767514e-6,
+        "area_error": null,
+        "center": [
+          -0.5286647436397,
+          0.8488270083886816,
+          0.002509713587500105
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "491522"
+      },
+      {
+        "area": 6.3979007810311475e-6,
+        "area_error": null,
+        "center": [
+          -0.5308489314635534,
+          0.8474626780611051,
+          0.0025340200282141963
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "491523"
+      },
+      {
+        "area": 6.391587563033714e-6,
+        "area_error": null,
+        "center": [
+          -0.9383928535807393,
+          -0.3453816044612227,
+          -0.011419266543370837
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "655360"
+      },
+      {
+        "area": 6.391590998866182e-6,
+        "area_error": null,
+        "center": [
+          0.39753709511453006,
+          -0.8515415883378494,
+          -0.34182039339242737
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "983041"
+      },
+      {
+        "area": 6.391431279743107e-6,
+        "area_error": null,
+        "center": [
+          0.992360002410158,
+          0.12337595234287399,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "1966081"
+      }
+    ]
+  },
+  {
+    "aperture": 4,
+    "count": "503316482",
+    "level": 12,
+    "probes": [
+      {
+        "area": 2.2231378990934445e-8,
+        "area_error": null,
+        "center": [
+          -0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "0"
+      },
+      {
+        "area": 2.223137899093445e-8,
+        "area_error": null,
+        "center": [
+          0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "1"
+      },
+      {
+        "area": 2.223137899093674e-8,
+        "area_error": null,
+        "center": [
+          -0.85065080835204,
+          0.0,
+          0.5257311121191336
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "11"
+      },
+      {
+        "area": 2.4929002502659273e-8,
+        "area_error": null,
+        "center": [
+          -0.5773502691896257,
+          0.5773502691896257,
+          0.5773502691896257
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "12"
+      },
+      {
+        "area": 2.492900250265659e-8,
+        "area_error": null,
+        "center": [
+          0.9341723589627157,
+          0.3568220897730899,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "31"
+      },
+      {
+        "area": 2.5078976515091093e-8,
+        "area_error": null,
+        "center": [
+          -0.525914745306578,
+          0.8505372749414668,
+          0.0001568574552833799
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "125829122"
+      },
+      {
+        "area": 2.499179443858751e-8,
+        "area_error": null,
+        "center": [
+          -0.5260516364066926,
+          0.8504526152294064,
+          0.0001583770953297396
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "125829123"
+      },
+      {
+        "area": 2.4967135235010017e-8,
+        "area_error": null,
+        "center": [
+          -0.9344437541144732,
+          -0.3561100378088289,
+          -0.0007151001638307918
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "167772160"
+      },
+      {
+        "area": 2.4967135286530644e-8,
+        "area_error": null,
+        "center": [
+          0.3965666743586847,
+          -0.852428429823179,
+          -0.34073544696330393
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "251658241"
+      },
+      {
+        "area": 2.49670967048387e-8,
+        "area_error": null,
+        "center": [
+          0.9924702512276179,
+          0.12248591930580896,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "503316481"
+      }
+    ]
+  },
+  {
+    "aperture": 7,
+    "count": "72032",
+    "level": 4,
+    "probes": [
+      {
+        "area": 0.00015192605309625546,
+        "area_error": null,
+        "center": [
+          -0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "0"
+      },
+      {
+        "area": 0.00015192605309625546,
+        "area_error": null,
+        "center": [
+          0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "1"
+      },
+      {
+        "area": 0.00015192605309625594,
+        "area_error": null,
+        "center": [
+          -0.85065080835204,
+          0.0,
+          0.5257311121191336
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "11"
+      },
+      {
+        "area": 0.00017456109963683922,
+        "area_error": null,
+        "center": [
+          -0.5773502691896257,
+          0.5773502691896257,
+          0.5773502691896257
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "12"
+      },
+      {
+        "area": 0.00017456109963683773,
+        "area_error": null,
+        "center": [
+          0.9341723589627157,
+          0.3568220897730899,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "31"
+      },
+      {
+        "area": 0.00017365561848569012,
+        "area_error": null,
+        "center": [
+          -0.5462877199789162,
+          0.8375528135146014,
+          -0.008660922237975809
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "10292"
+      },
+      {
+        "area": 0.0001704936390306312,
+        "area_error": null,
+        "center": [
+          -0.5360540401077171,
+          0.8441725598700052,
+          -0.0043307328151493876
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "10293"
+      },
+      {
+        "area": 0.00017446076256068108,
+        "area_error": null,
+        "center": [
+          -0.9937428817390879,
+          -0.10183895483902655,
+          0.045868423454355794
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "24010"
+      },
+      {
+        "area": 0.00017446116200382425,
+        "area_error": null,
+        "center": [
+          -0.6475299121253614,
+          0.21251634958470556,
+          -0.7318072246583203
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "36016"
+      },
+      {
+        "area": 0.00017446116200382604,
+        "area_error": null,
+        "center": [
+          0.7318072246583203,
+          0.6475299121253613,
+          0.2125163495847056
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "72031"
+      }
+    ]
+  },
+  {
+    "aperture": 7,
+    "count": "172944032",
+    "level": 8,
+    "probes": [
+      {
+        "area": 6.276697169477358e-8,
+        "area_error": null,
+        "center": [
+          -0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "0"
+      },
+      {
+        "area": 6.276697169477358e-8,
+        "area_error": null,
+        "center": [
+          0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "1"
+      },
+      {
+        "area": 6.276697169480168e-8,
+        "area_error": null,
+        "center": [
+          -0.85065080835204,
+          0.0,
+          0.5257311121191336
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "11"
+      },
+      {
+        "area": 7.275728713545919e-8,
+        "area_error": null,
+        "center": [
+          -0.5773502691896257,
+          0.5773502691896257,
+          0.5773502691896257
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "12"
+      },
+      {
+        "area": 7.275728713544015e-8,
+        "area_error": null,
+        "center": [
+          0.9341723589627157,
+          0.3568220897730899,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "31"
+      },
+      {
+        "area": 7.236935711539776e-8,
+        "area_error": null,
+        "center": [
+          -0.5255673774598161,
+          0.8507518394420852,
+          -0.0004893218978930002
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "24706292"
+      },
+      {
+        "area": 7.123738702532613e-8,
+        "area_error": null,
+        "center": [
+          -0.525649262954797,
+          0.8507013532939136,
+          -0.00024466095528747543
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "24706293"
+      },
+      {
+        "area": 7.266148850860262e-8,
+        "area_error": null,
+        "center": [
+          -0.9926032548632383,
+          -0.1214026704179487,
+          0.0004123715509869606
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "57648010"
+      },
+      {
+        "area": 7.266148814817129e-8,
+        "area_error": null,
+        "center": [
+          -0.6416885825183284,
+          0.21058730458109923,
+          -0.7374881356434732
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "86472016"
+      },
+      {
+        "area": 7.266148814818384e-8,
+        "area_error": null,
+        "center": [
+          0.7374881356434732,
+          0.6416885825183284,
+          0.21058730458109923
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "172944031"
+      }
+    ]
+  },
+  {
+    "aperture": 7,
+    "count": "415238616032",
+    "level": 12,
+    "probes": [
+      {
+        "area": 2.6551583076050602e-11,
+        "area_error": null,
+        "center": [
+          -0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "0"
+      },
+      {
+        "area": 2.6551583076050602e-11,
+        "area_error": null,
+        "center": [
+          0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "1"
+      },
+      {
+        "area": 2.65515830760506e-11,
+        "area_error": null,
+        "center": [
+          -0.85065080835204,
+          0.0,
+          0.5257311121191336
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "11"
+      },
+      {
+        "area": 3.0255921027749116e-11,
+        "area_error": null,
+        "center": [
+          -0.5773502691896257,
+          0.5773502691896257,
+          0.5773502691896257
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "12"
+      },
+      {
+        "area": 3.025592102876858e-11,
+        "area_error": null,
+        "center": [
+          0.9341723589627157,
+          0.3568220897730899,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "31"
+      },
+      {
+        "area": 3.007485578092399e-11,
+        "area_error": null,
+        "center": [
+          -0.5257226622235908,
+          0.8506560306059486,
+          4.2745420721503005e-6
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "59319802292"
+      },
+      {
+        "area": 2.9591938718100815e-11,
+        "area_error": null,
+        "center": [
+          -0.5257268871790474,
+          0.8506534194914293,
+          2.137271036098581e-6
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "59319802293"
+      },
+      {
+        "area": 3.026301054239751e-11,
+        "area_error": null,
+        "center": [
+          -0.9924802307144285,
+          -0.12240503091033632,
+          -6.991003214123819e-6
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "138412872010"
+      },
+      {
+        "area": 3.02630105420256e-11,
+        "area_error": null,
+        "center": [
+          -0.6418129116360712,
+          0.21057769346028818,
+          -0.7373826831938578
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "207619308016"
+      },
+      {
+        "area": 3.026301054204636e-11,
+        "area_error": null,
+        "center": [
+          0.7373826831938579,
+          0.6418129116360712,
+          0.21057769346028823
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "415238616031"
+      }
+    ]
+  },
+  {
+    "aperture": 13,
+    "count": "856832",
+    "level": 4,
+    "probes": [
+      {
+        "area": 0.000012984927647846172,
+        "area_error": null,
+        "center": [
+          -0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "0"
+      },
+      {
+        "area": 0.000012984927647846172,
+        "area_error": null,
+        "center": [
+          0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "1"
+      },
+      {
+        "area": 0.000012984927647846098,
+        "area_error": null,
+        "center": [
+          -0.85065080835204,
+          0.0,
+          0.5257311121191336
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "11"
+      },
+      {
+        "area": 0.000014650472123018725,
+        "area_error": null,
+        "center": [
+          -0.5773502691896257,
+          0.5773502691896257,
+          0.5773502691896257
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "12"
+      },
+      {
+        "area": 0.000014650472123019023,
+        "area_error": null,
+        "center": [
+          0.9341723589627157,
+          0.3568220897730899,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "31"
+      },
+      {
+        "area": 0.000014666139885745324,
+        "area_error": null,
+        "center": [
+          -0.7406232983602823,
+          0.638753012426193,
+          0.2084987267164965
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "65912"
+      },
+      {
+        "area": 0.000014666140277143862,
+        "area_error": null,
+        "center": [
+          -0.7381126492769702,
+          0.6417562603505644,
+          0.20817929598831533
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "65913"
+      },
+      {
+        "area": 0.000014671687711332001,
+        "area_error": null,
+        "center": [
+          0.4539732425247171,
+          0.2046119969661627,
+          0.867203681824007
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "285610"
+      },
+      {
+        "area": 0.000014666106374940745,
+        "area_error": null,
+        "center": [
+          -0.006305642315420389,
+          0.7635842893304617,
+          -0.6456773745166264
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "428416"
+      },
+      {
+        "area": 0.000014666133809628811,
+        "area_error": null,
+        "center": [
+          0.7372856564468755,
+          0.6733046483802131,
+          0.055413998838720696
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "856831"
+      }
+    ]
+  },
+  {
+    "aperture": 13,
+    "count": "24471921632",
+    "level": 8,
+    "probes": [
+      {
+        "area": 4.5175977955389317e-10,
+        "area_error": null,
+        "center": [
+          -0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "0"
+      },
+      {
+        "area": 4.5175977955389317e-10,
+        "area_error": null,
+        "center": [
+          0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "1"
+      },
+      {
+        "area": 4.517597795535526e-10,
+        "area_error": null,
+        "center": [
+          -0.85065080835204,
+          0.0,
+          0.5257311121191336
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "11"
+      },
+      {
+        "area": 5.132511036123141e-10,
+        "area_error": null,
+        "center": [
+          -0.5773502691896257,
+          0.5773502691896257,
+          0.5773502691896257
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "12"
+      },
+      {
+        "area": 5.132511036091746e-10,
+        "area_error": null,
+        "center": [
+          0.9341723589627157,
+          0.3568220897730899,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "31"
+      },
+      {
+        "area": 5.135015878546501e-10,
+        "area_error": null,
+        "center": [
+          -0.7373943783442937,
+          0.6418083288097655,
+          0.21055070614141594
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "1882455512"
+      },
+      {
+        "area": 5.13501587858072e-10,
+        "area_error": null,
+        "center": [
+          -0.7373797773379199,
+          0.6418188037247923,
+          0.21056991038217251
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "1882455513"
+      },
+      {
+        "area": 5.132680370964339e-10,
+        "area_error": null,
+        "center": [
+          0.45843158818635826,
+          0.207667038266533,
+          0.8641266574817255
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "8157307210"
+      },
+      {
+        "area": 5.135015878353419e-10,
+        "area_error": null,
+        "center": [
+          -0.00005480738722063704,
+          0.7677990263921621,
+          -0.6406907616529197
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "12235960816"
+      },
+      {
+        "area": 5.135015878733738e-10,
+        "area_error": null,
+        "center": [
+          0.7334318190044394,
+          0.6769762737291097,
+          0.06148895575376838
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "24471921631"
+      }
+    ]
+  },
+  {
+    "aperture": 13,
+    "count": "698942553674432",
+    "level": 12,
+    "probes": [
+      {
+        "area": 1.571977711777687e-14,
+        "area_error": null,
+        "center": [
+          -0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "0"
+      },
+      {
+        "area": 1.571977711777687e-14,
+        "area_error": null,
+        "center": [
+          0.5257311121191336,
+          0.85065080835204,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "1"
+      },
+      {
+        "area": 1.5719777117589213e-14,
+        "area_error": null,
+        "center": [
+          -0.85065080835204,
+          0.0,
+          0.5257311121191336
+        ],
+        "center_error": null,
+        "evaluated_sites": 11,
+        "site_budget": 4096,
+        "vertex": "11"
+      },
+      {
+        "area": 1.7980818492370182e-14,
+        "area_error": null,
+        "center": [
+          -0.5773502691896257,
+          0.5773502691896257,
+          0.5773502691896257
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "12"
+      },
+      {
+        "area": 1.798081848533103e-14,
+        "area_error": null,
+        "center": [
+          0.9341723589627157,
+          0.3568220897730899,
+          0.0
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "31"
+      },
+      {
+        "area": 1.797911793516095e-14,
+        "area_error": null,
+        "center": [
+          -0.7373843854131009,
+          0.6418106192049807,
+          0.21057871978113799
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "53764811821112"
+      },
+      {
+        "area": 1.797911794627075e-14,
+        "area_error": null,
+        "center": [
+          -0.7373843759534577,
+          0.6418105842450208,
+          0.2105788594583869
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "53764811821113"
+      },
+      {
+        "area": 1.798385868412548e-14,
+        "area_error": null,
+        "center": [
+          0.45840675436430856,
+          0.20764712137580787,
+          0.8641446178375013
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "232980851224810"
+      },
+      {
+        "area": 1.8015029183472623e-14,
+        "area_error": null,
+        "center": [
+          -5.949902628056426e-8,
+          0.7677917846709602,
+          -0.6406994423220442
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "349471276837216"
+      },
+      {
+        "area": 1.7979117939142023e-14,
+        "area_error": null,
+        "center": [
+          0.7334039959072277,
+          0.6770069843151475,
+          0.06148269655618715
+        ],
+        "center_error": null,
+        "evaluated_sites": 13,
+        "site_budget": 4096,
+        "vertex": "698942553674431"
+      }
+    ]
+  }
+]

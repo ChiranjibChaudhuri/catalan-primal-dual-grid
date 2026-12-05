@@ -1,0 +1,42 @@
+{
+  "all_passed": true,
+  "device": "CUDA",
+  "mode": "isotropic",
+  "dtype": "float32",
+  "cells": 21872,
+  "channels": 8,
+  "batch": 1,
+  "scope": "fixed-parameter forward plus input/weight/bias gradients of output sum; explicit TinyJit; no optimizer update",
+  "timing": {
+    "median_ms": 44.10815,
+    "minimum_ms": 43.919,
+    "maximum_ms": 44.3891,
+    "samples_ms": [
+      44.2703,
+      44.0981,
+      43.919,
+      44.0245,
+      44.0157,
+      43.9955,
+      43.9895,
+      44.0134,
+      43.9828,
+      44.1417,
+      44.1746,
+      44.1596,
+      44.1339,
+      44.1621,
+      44.0817,
+      44.237,
+      44.3891,
+      44.0658,
+      44.1342,
+      44.1182
+    ]
+  },
+  "maximum_absolute_error": 0.00039296954855672084,
+  "reverse_shape": [
+    21872,
+    7
+  ]
+}

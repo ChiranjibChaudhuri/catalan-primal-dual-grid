@@ -1,0 +1,14 @@
+F
+======================================================================
+FAIL: test_transport_module_exists (gpu.tests.test_gauge.GaugeTests.test_transport_module_exists)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_gauge.py", line 17, in test_transport_module_exists
+    self.assertIsNotNone(importlib.util.find_spec('catalan_dggs_gpu.transport'),'checked transport host module required')
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : checked transport host module required
+
+----------------------------------------------------------------------
+Ran 1 test in 0.387s
+
+FAILED (failures=1)

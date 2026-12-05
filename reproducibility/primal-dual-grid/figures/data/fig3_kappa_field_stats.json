@@ -1,0 +1,48 @@
+{
+ "kappa_sampled_max": 1.214468728471527,
+ "kappa_sampled_max_at": {
+  "s": 0.001,
+  "m": 0.5
+ },
+ "kappa_sampled_min": 1.06586997715961,
+ "sigma1_sampled_max": 0.7664294022863847,
+ "sigma2_sampled_min": 0.6310820396758808,
+ "sigma1_sigma2_product_range": [
+  0.48367983046245616,
+  0.4836798304624592
+ ],
+ "J_certified_lower": 0.4836798304624581,
+ "grid": "s in linspace(1e-3,1,400) x m in linspace(0,1,401); complex-step derivative of eq:map",
+ "certified": {
+  "kappa_upper": 1.276212,
+  "kappa_lower_of_sup": 1.213766,
+  "K_upper": 0.7856702,
+  "j_lower": 0.615627
+ },
+ "crosscheck_vs_verify_bisection": {
+  "max_position_chord": 6.568167990716596e-16,
+  "n_points": 324,
+  "max_abs_kappa_diff_fd": 4.040858758713739e-10,
+  "n_interior_points": 253
+ },
+ "panel_a": {
+  "site_index": 27,
+  "level": 3,
+  "aperture": 4,
+  "cell_inradius_over_h": 0.33590533502502734,
+  "cell_circumradius_over_h": 0.40712007175109655,
+  "inner_cap_over_h": 0.3077375549246844,
+  "outer_cap_over_h": 0.45336388375461256
+ },
+ "panel_d": {
+  "angle_O_m_f1_deg": 66.0687558340315,
+  "angle_O_m_f2_deg": 72.39497768939971,
+  "note": "illustrative configuration, triangles exaggerated; checked acute, same orientation"
+ },
+ "panel_c_boxes_drawn": {
+  "every_nth_s_line": 4,
+  "every_nth_u_line": 8,
+  "s_lines": 8,
+  "u_lines": 13
+ }
+}

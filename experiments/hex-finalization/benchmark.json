@@ -1,0 +1,397 @@
+{
+  "arch": "x86_64",
+  "area_queries_per_repeat": 256,
+  "base_refinements": 4,
+  "lookup_preprocessing": "excluded after warming the shared base locator",
+  "os": "windows",
+  "point_queries_per_repeat": 64,
+  "profile": "release",
+  "records": [
+    {
+      "aperture": 3,
+      "area_seconds_per_cold_query_repeats": [
+        7.576953125e-6,
+        6.81015625e-6,
+        7.0015625e-6
+      ],
+      "geometry": "Interpolating",
+      "level": 2,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.000012675,
+        0.0000114796875,
+        0.000011834375
+      ],
+      "mean_sites_evaluated_per_area": 23.3828125
+    },
+    {
+      "aperture": 3,
+      "area_seconds_per_cold_query_repeats": [
+        0.000034620703125,
+        0.0000275703125,
+        0.000026513671875
+      ],
+      "geometry": "Interpolating",
+      "level": 6,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.0000422515625,
+        0.0000402921875,
+        0.0000414015625
+      ],
+      "mean_sites_evaluated_per_area": 40.453125
+    },
+    {
+      "aperture": 3,
+      "area_seconds_per_cold_query_repeats": [
+        0.000032860546875,
+        0.0000317953125,
+        0.000030548046875
+      ],
+      "geometry": "Interpolating",
+      "level": 8,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.000051471875,
+        0.0000500203125,
+        0.000051534375
+      ],
+      "mean_sites_evaluated_per_area": 48.04296875
+    },
+    {
+      "aperture": 3,
+      "area_seconds_per_cold_query_repeats": [
+        3.8171875e-6,
+        3.39765625e-6,
+        3.405078125e-6
+      ],
+      "geometry": "Intrinsic",
+      "level": 2,
+      "lookup_seconds_per_cold_query_repeats": [
+        8.0921875e-6,
+        6.8625e-6,
+        7.06875e-6
+      ],
+      "mean_sites_evaluated_per_area": 13.0
+    },
+    {
+      "aperture": 3,
+      "area_seconds_per_cold_query_repeats": [
+        0.000010490234375,
+        0.0000108671875,
+        0.00001023125
+      ],
+      "geometry": "Intrinsic",
+      "level": 6,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.00003748125,
+        0.0000273265625,
+        0.0000294390625
+      ],
+      "mean_sites_evaluated_per_area": 13.0
+    },
+    {
+      "aperture": 3,
+      "area_seconds_per_cold_query_repeats": [
+        0.000017380078125,
+        0.000016375,
+        0.0000169390625
+      ],
+      "geometry": "Intrinsic",
+      "level": 8,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.0000540765625,
+        0.0000555984375,
+        0.000053740625
+      ],
+      "mean_sites_evaluated_per_area": 13.0
+    },
+    {
+      "aperture": 4,
+      "area_seconds_per_cold_query_repeats": [
+        0.000023591015625,
+        0.000018776171875,
+        0.00001835
+      ],
+      "geometry": "Interpolating",
+      "level": 2,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.0000338328125,
+        0.00003258125,
+        0.00003084375
+      ],
+      "mean_sites_evaluated_per_area": 20.73046875
+    },
+    {
+      "aperture": 4,
+      "area_seconds_per_cold_query_repeats": [
+        0.000067666015625,
+        0.00006822421875,
+        0.000061994140625
+      ],
+      "geometry": "Interpolating",
+      "level": 6,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.000154171875,
+        0.00015414375,
+        0.000148371875
+      ],
+      "mean_sites_evaluated_per_area": 30.88671875
+    },
+    {
+      "aperture": 4,
+      "area_seconds_per_cold_query_repeats": [
+        0.000083907421875,
+        0.000081466796875,
+        0.00008594765625
+      ],
+      "geometry": "Interpolating",
+      "level": 8,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.00020949375,
+        0.0001940015625,
+        0.0002214359375
+      ],
+      "mean_sites_evaluated_per_area": 35.7578125
+    },
+    {
+      "aperture": 4,
+      "area_seconds_per_cold_query_repeats": [
+        0.000013114453125,
+        0.000012869921875,
+        0.00001328203125
+      ],
+      "geometry": "Intrinsic",
+      "level": 2,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.0000254578125,
+        0.00002595,
+        0.0000246296875
+      ],
+      "mean_sites_evaluated_per_area": 13.0
+    },
+    {
+      "aperture": 4,
+      "area_seconds_per_cold_query_repeats": [
+        0.00004435546875,
+        0.00004251796875,
+        0.000042969921875
+      ],
+      "geometry": "Intrinsic",
+      "level": 6,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.0001172609375,
+        0.000110434375,
+        0.00011709375
+      ],
+      "mean_sites_evaluated_per_area": 13.0
+    },
+    {
+      "aperture": 4,
+      "area_seconds_per_cold_query_repeats": [
+        0.00006462421875,
+        0.0000596625,
+        0.000061926953125
+      ],
+      "geometry": "Intrinsic",
+      "level": 8,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.0001952234375,
+        0.0001758375,
+        0.000177321875
+      ],
+      "mean_sites_evaluated_per_area": 13.0
+    },
+    {
+      "aperture": 7,
+      "area_seconds_per_cold_query_repeats": [
+        8.1140625e-6,
+        7.698828125e-6,
+        7.90234375e-6
+      ],
+      "geometry": "Interpolating",
+      "level": 2,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.0000138625,
+        0.000013578125,
+        0.0000134640625
+      ],
+      "mean_sites_evaluated_per_area": 23.5
+    },
+    {
+      "aperture": 7,
+      "area_seconds_per_cold_query_repeats": [
+        0.0000233109375,
+        0.000024210546875,
+        0.000022770703125
+      ],
+      "geometry": "Interpolating",
+      "level": 6,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.0000439375,
+        0.0000437921875,
+        0.000042403125
+      ],
+      "mean_sites_evaluated_per_area": 39.7265625
+    },
+    {
+      "aperture": 7,
+      "area_seconds_per_cold_query_repeats": [
+        0.000027024609375,
+        0.00002727890625,
+        0.0000282765625
+      ],
+      "geometry": "Interpolating",
+      "level": 8,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.000064315625,
+        0.0000579375,
+        0.0000659546875
+      ],
+      "mean_sites_evaluated_per_area": 47.41796875
+    },
+    {
+      "aperture": 7,
+      "area_seconds_per_cold_query_repeats": [
+        4.7421875e-6,
+        4.4296875e-6,
+        5.914453125e-6
+      ],
+      "geometry": "Intrinsic",
+      "level": 2,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.0000112109375,
+        0.0000136015625,
+        0.000010865625
+      ],
+      "mean_sites_evaluated_per_area": 13.0
+    },
+    {
+      "aperture": 7,
+      "area_seconds_per_cold_query_repeats": [
+        0.00001015390625,
+        0.0000104171875,
+        0.00001031328125
+      ],
+      "geometry": "Intrinsic",
+      "level": 6,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.0000371875,
+        0.0000373328125,
+        0.000042003125
+      ],
+      "mean_sites_evaluated_per_area": 13.0
+    },
+    {
+      "aperture": 7,
+      "area_seconds_per_cold_query_repeats": [
+        0.00001258203125,
+        0.000011593359375,
+        0.00001165546875
+      ],
+      "geometry": "Intrinsic",
+      "level": 8,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.000052771875,
+        0.00004894375,
+        0.00004944375
+      ],
+      "mean_sites_evaluated_per_area": 13.0
+    },
+    {
+      "aperture": 13,
+      "area_seconds_per_cold_query_repeats": [
+        8.21015625e-6,
+        7.475390625e-6,
+        8.605859375e-6
+      ],
+      "geometry": "Interpolating",
+      "level": 2,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.0000147890625,
+        0.0000138359375,
+        0.0000147828125
+      ],
+      "mean_sites_evaluated_per_area": 22.625
+    },
+    {
+      "aperture": 13,
+      "area_seconds_per_cold_query_repeats": [
+        0.00001770546875,
+        0.000017074609375,
+        0.000017176171875
+      ],
+      "geometry": "Interpolating",
+      "level": 6,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.000042340625,
+        0.00004335625,
+        0.0000408984375
+      ],
+      "mean_sites_evaluated_per_area": 37.62890625
+    },
+    {
+      "aperture": 13,
+      "area_seconds_per_cold_query_repeats": [
+        0.000020847265625,
+        0.0000235984375,
+        0.000022263671875
+      ],
+      "geometry": "Interpolating",
+      "level": 8,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.000066715625,
+        0.0000632109375,
+        0.000060940625
+      ],
+      "mean_sites_evaluated_per_area": 44.89453125
+    },
+    {
+      "aperture": 13,
+      "area_seconds_per_cold_query_repeats": [
+        4.95390625e-6,
+        4.977734375e-6,
+        5.93203125e-6
+      ],
+      "geometry": "Intrinsic",
+      "level": 2,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.0000118359375,
+        0.00001405,
+        0.00001320625
+      ],
+      "mean_sites_evaluated_per_area": 13.0
+    },
+    {
+      "aperture": 13,
+      "area_seconds_per_cold_query_repeats": [
+        8.35625e-6,
+        8.423046875e-6,
+        9.113671875e-6
+      ],
+      "geometry": "Intrinsic",
+      "level": 6,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.00003653125,
+        0.000042625,
+        0.00003755
+      ],
+      "mean_sites_evaluated_per_area": 13.0
+    },
+    {
+      "aperture": 13,
+      "area_seconds_per_cold_query_repeats": [
+        0.000011207421875,
+        9.75234375e-6,
+        9.712890625e-6
+      ],
+      "geometry": "Intrinsic",
+      "level": 8,
+      "lookup_seconds_per_cold_query_repeats": [
+        0.0000559296875,
+        0.000055553125,
+        0.000056896875
+      ],
+      "mean_sites_evaluated_per_area": 13.0
+    }
+  ],
+  "repeats": 3,
+  "version": "0.2.0"
+}

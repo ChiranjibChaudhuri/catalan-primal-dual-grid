@@ -1,0 +1,37 @@
+{
+  "verified_utc": "2026-10-30T08:57:00.873240+00:00",
+  "protocol_sha256": "ca20e669fabbafce5d7b162ac0cbeacdc4272cd36cacdce69637b80eaf9f2907",
+  "raw_objects_verified": 81,
+  "processed_npzs_verified": 4,
+  "complete_fits_verified": 9,
+  "failed_attempts_retained": 3,
+  "test_frames": 53,
+  "checkpoint_and_prediction_hashes": "all match",
+  "saved_test_rmse": "all reproduced within 1e-12 K",
+  "summary": [
+    {
+      "grid": "catalan-a7-r2-intrinsic",
+      "optimizer_seed_count": 3,
+      "test_rmse_mean_K": 5.380770690772086,
+      "test_rmse_sample_sd_K": 0.056732852588177125,
+      "test_rmse_min_K": 5.317580571515172,
+      "test_rmse_max_K": 5.427328142723115
+    },
+    {
+      "grid": "catalan-a7-r2-legacy",
+      "optimizer_seed_count": 3,
+      "test_rmse_mean_K": 5.388962801261523,
+      "test_rmse_sample_sd_K": 0.06029118125330256,
+      "test_rmse_min_K": 5.323424334983112,
+      "test_rmse_max_K": 5.442068175020909
+    },
+    {
+      "grid": "h3-r2",
+      "optimizer_seed_count": 3,
+      "test_rmse_mean_K": 5.45406573925407,
+      "test_rmse_sample_sd_K": 0.0667768459661461,
+      "test_rmse_min_K": 5.377168865643333,
+      "test_rmse_max_K": 5.497443707361406
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "crs": "OGC:CRS84",
+  "lower": [
+    99.02699403583655,
+    -21.610614254794513
+  ],
+  "upper": [
+    140.40615848178587,
+    21.610614254794513
+  ],
+  "wrapsAntimeridian": false,
+  "zoneId": "mbd1.e6db14dcb69f5e4f8cef31bbbe85c3ddd801ce534770faede4f900fbe492948d.hp.0.0"
+}

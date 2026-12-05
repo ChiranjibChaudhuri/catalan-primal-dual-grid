@@ -1,0 +1,393 @@
+{
+  "areaModel": "configured sphere or authalic sphere; not exactly equal-area cells",
+  "configuration": "3775799d4f47ef9daf1a697d7b741d5ea1985cc35e51b7a0bc9a6356221cb9c7",
+  "crs": [
+    "EPSG:4326",
+    "OGC:CRS84"
+  ],
+  "dggalMethods": [
+    {
+      "dggal": "countZones",
+      "native": "count_zones",
+      "notes": "Mesh-dependent u128 populations.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getMaxDGGRSZoneLevel",
+      "native": "max_level; max_u64_level",
+      "notes": "Full typed domain and highest complete numeric u64 level are separate.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getRefinementRatio",
+      "native": "refinement_ratio",
+      "notes": "Includes logical grouped aperture powers.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getMaxParents",
+      "native": "max_parents",
+      "notes": "Grid-specific shared-parent rules.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getMaxNeighbors",
+      "native": "max_neighbors",
+      "notes": "Three triangle neighbors or up to six dual neighbors.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getMaxChildren",
+      "native": "max_children",
+      "notes": "Includes grouped aperture powers.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneFromCRSCentroid",
+      "native": "zone_from_crs",
+      "notes": "EPSG:4326 and CRS84 only; sphere or authalic mapping.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneFromWGS84Centroid",
+      "native": "zone_from_crs (Crs::Epsg4326)",
+      "notes": "Geodetic-to-authalic mapping for the authalic surface.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "countSubZones",
+      "native": "count_subzones",
+      "notes": "Triangle exact hierarchy; hex positive-area intersection set and budgets.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneLevel",
+      "native": "Zone::level; validate",
+      "notes": "Typed accessor; grid validation rejects invalid/foreign zone kinds.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "countZoneEdges",
+      "native": "edge_count",
+      "notes": "Actual three/five/six cell degree.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneCRSCentroid",
+      "native": "zone_center_crs",
+      "notes": "Existing representative center; true surface centroid is cell_metrics.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneWGS84Centroid",
+      "native": "zone_center_crs (Crs::Epsg4326)",
+      "notes": "Representative center in latitude/longitude order.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneCRSExtent",
+      "native": "extent_crs",
+      "notes": "Conservative geographic arc bounds; explicit axis order and wrap flag.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneWGS84Extent",
+      "native": "extent",
+      "notes": "South/west/north/east with antimeridian wrapping.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneWGS84ExtentApproximate",
+      "native": "extent_approximate",
+      "notes": "Uses the same conservative bounds as extent.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneCRSVertices",
+      "native": "zone_vertices_crs",
+      "notes": "Geographic CRSs; no foreign polyhedron nets.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneWGS84Vertices",
+      "native": "zone_vertices_crs (Crs::Epsg4326)",
+      "notes": "Actual spherical polygon corners mapped to geographic coordinates.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneRefinedCRSVertices",
+      "native": "refined_vertices_crs",
+      "notes": "Explicit positive segments per spherical edge; CLI default 16, zero is invalid.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneRefinedWGS84Vertices",
+      "native": "refined_vertices_crs (Crs::Epsg4326)",
+      "notes": "Densify spherical arcs before geographic conversion.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneArea",
+      "native": "area",
+      "notes": "Configured spherical/authalic area in square meters; not equal-area cells.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneParents",
+      "native": "parents",
+      "notes": "Preserves shared hex logical parents.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZonePrimaryParent",
+      "native": "primary_parent",
+      "notes": "Lowest canonical logical parent; not geometric containment.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneNeighbors",
+      "native": "neighbors; neighbor_relations",
+      "notes": "Typed local topology slots and reverse slots; no compass bearing convention.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneChildren",
+      "native": "children",
+      "notes": "Logical shared children, distinct from geometric subzones.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneCentroidParent",
+      "native": "centroid_parent",
+      "notes": "Parent for which this zone is the retained/central child; differs from I3H naming.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneCentroidChild",
+      "native": "centroid_child",
+      "notes": "Central triangle or retained dual site.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "isZoneCentroidChild",
+      "native": "is_centroid_child",
+      "notes": "Defined by the native central-child relation.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "listZones",
+      "native": "list_zones",
+      "notes": "Whole-level or geographic bbox; bounded collections, deterministic order.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneTextID",
+      "native": "text_id",
+      "notes": "Configuration-scoped canonical native strings; not DGGAL IDs.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getZoneFromTextID",
+      "native": "parse_id",
+      "notes": "Strict native parsing and configuration rejection.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getFirstSubZone",
+      "native": "first_subzone",
+      "notes": "Consistent native order; hex queries are bounded enumeration.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getSubZoneCRSCentroids",
+      "native": "subzone_centers_crs",
+      "notes": "Ordered representative centers in either geographic CRS.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getSubZoneWGS84Centroids",
+      "native": "subzone_centers_crs (Crs::Epsg4326)",
+      "notes": "Same native subzone ordering.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "compactZones",
+      "native": "compact; decompact",
+      "notes": "Exact discrete expansion set round trip; noncongruent polygons do not nest.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getSubZoneIndex",
+      "native": "subzone_index",
+      "notes": "Inverse of native ordering; triangle direct, hex enumerated with budgets.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getSubZoneAtIndex",
+      "native": "subzone_at_index",
+      "notes": "Checked native indexed access with distinct index/collection limits.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "zoneHasSubZone",
+      "native": "zone_has_subzone",
+      "notes": "Strictly finer triangle descendant or positive-area-intersecting hex cell.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getSubZones",
+      "native": "subzones",
+      "notes": "Triangle child DFS; hex persistent vertex rank order.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "get64KDepth",
+      "native": "depth_64k",
+      "notes": "Refinement-ratio-based reference depth.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getMaxDepth",
+      "native": "max_collection_depth",
+      "notes": "Parent-specific budget estimate, not a universal geometry guarantee.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getIndexMaxDepth",
+      "native": "max_index_depth",
+      "notes": "Typed remaining depth; hex geometry/enumeration can impose tighter limits.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getLevelFromRefZoneArea",
+      "native": "level_from_area",
+      "notes": "First sufficiently small mean area, saturating at domain ends.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getRefZoneArea",
+      "native": "reference_area",
+      "notes": "Total configured surface area divided by checked level population.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getLevelFromScaleDenominator",
+      "native": "level_from_scale",
+      "notes": "Native reference-size/display-resolution convention.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getScaleDenominatorFromLevel",
+      "native": "scale_from_level",
+      "notes": "Inverse native reference scale convention.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getLevelFromMetersPerSubZone",
+      "native": "level_from_meters",
+      "notes": "Square root of reference area, not hex diameter.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getMetersPerSubZoneFromLevel",
+      "native": "meters_from_level",
+      "notes": "Includes relative depth and configured surface radius.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "getLevelFromPixelsAndExtent",
+      "native": "level_from_pixels",
+      "notes": "Wrapped geographic bbox and native pixel-size estimate.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "isZoneAncestorOf",
+      "native": "is_ancestor_of",
+      "notes": "Strict logical ancestry with optional depth bound.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "areZonesSiblings",
+      "native": "are_siblings",
+      "notes": "Distinct same-level zones sharing an immediate parent.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "areZonesNeighbors",
+      "native": "are_neighbors",
+      "notes": "Distinct same-level zones sharing an edge.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "isZoneDescendantOf",
+      "native": "is_descendant_of",
+      "notes": "Reverse strict logical ancestry.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "isZoneImmediateParentOf",
+      "native": "is_immediate_parent_of",
+      "notes": "Immediate logical parent membership.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "isZoneImmediateChildOf",
+      "native": "is_immediate_child_of",
+      "notes": "Reverse immediate parent membership.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "doZonesOverlap",
+      "native": "zones_overlap",
+      "notes": "Strict cross-level positive-area overlap; equality is reported separately.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "doesZoneContain",
+      "native": "contains_zone",
+      "notes": "Strict cross-level containment; hex geometry independent of logical parents.",
+      "status": "mapped with native semantics"
+    },
+    {
+      "dggal": "isZoneContainedIn",
+      "native": "is_contained_in",
+      "notes": "Reverse strict geometric containment.",
+      "status": "mapped with native semantics"
+    }
+  ],
+  "dggalReference": "https://github.com/ecere/dggal/blob/be5f31415e938c3fb76f7f73bf5972ae79189b88/src/dggrs.ec",
+  "dggalRevision": "be5f31415e938c3fb76f7f73bf5972ae79189b88",
+  "dggalRuntimeRequired": false,
+  "dggrs": "urn:samavati-mbd:1:3775799d4f47ef9daf1a697d7b741d5ea1985cc35e51b7a0bc9a6356221cb9c7",
+  "family": "HexPower { aperture: Three, steps: 2 }",
+  "formats": {
+    "dggsJSONFG": false,
+    "dggsJSONScalar": true,
+    "dggsJSONTensor": "subzone-major-dimensions-last-fastest-v1",
+    "geojson": true,
+    "tensorAxisSelection": "explicit index for every named dimension",
+    "tensorMaximumDimensions": 16,
+    "ubjson": false
+  },
+  "hexGeometry": "Intrinsic",
+  "implementation": "catalan-dggs",
+  "limits": {
+    "sites": 200000,
+    "visits": 1000000,
+    "zones": 100000
+  },
+  "maxLevel": 15,
+  "nativeSubzoneOrder": "power-vertex-v1",
+  "neighborSlots": "local integer topology order and reciprocal slot; not compass directions or polygon edge numbers",
+  "numericIDs": {
+    "checkedBits": 64,
+    "encoding": "level-prefix-dense-v1",
+    "maxCompleteU64Level": 15,
+    "nativeBits": 128,
+    "scope": "requires this grid configuration; not DGGAL packed IDs"
+  },
+  "ogcConformanceClaimed": false,
+  "refinementRatio": 9,
+  "subzoneSelection": "positive-area intersection",
+  "version": "0.4.0"
+}

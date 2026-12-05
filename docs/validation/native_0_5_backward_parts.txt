@@ -1,0 +1,23 @@
+
+compiling:   0%|                                          | 0/3 [00:00<?, ?it/s]
+compiling r_16_8                                  :  33%|\u258e| 1/3 [00:00<00:01,  1.28it/s]
+compiling E_1367_16_2_7_4                         :  67%|\u258b| 2/3 [00:00<00:00,  2.19it/s]
+compiling r_1367_16_2_4_7                         : 100%|\u2588| 3/3 [00:01<00:00,  2.84it/s]
+compiling r_1367_16_2_4_7                         : 100%|\u2588| 3/3 [00:01<00:00,  2.84it/s]
+scheduled     3 kernels in   179.26 ms | CACHE MISS a70aa6ae |     688 uops in cache | C:\ProgramData\anaconda3\Lib\contextlib.py:85
+*** CUDA       1 r_16_8                                         arg  2 mem   0.00 GB tm     33.44us/     0.03ms (      0 GFLOPS    0|0      GB/s)
+*** CUDA       2 E_1367_16_2_7_4                                arg  4 mem   0.01 GB tm     45.06us/     0.08ms (     39 GFLOPS  114|145    GB/s)
+*** CUDA       3 r_1367_16_2_4_7                                arg  4 mem   0.01 GB tm     77.82us/     0.16ms (     45 GFLOPS   82|82     GB/s)
+COUNTERS dx 5249392 11505312 3
+
+compiling:   0%|                                          | 0/3 [00:00<?, ?it/s]
+compiling r_8_16_16_1367                          :  33%|\u258e| 1/3 [00:00<00:00,  4.11it/s]
+compiling r_1367_16_8_2_6                         :  67%|\u258b| 2/3 [00:00<00:00,  7.80it/s]
+compiling E_9569_16_2_4                           : 100%|\u2588| 3/3 [00:00<00:00, 10.05it/s]
+compiling E_9569_16_2_4                           : 100%|\u2588| 3/3 [00:00<00:00, 10.05it/s]
+scheduled     3 kernels in    81.85 ms | CACHE MISS f5357331 |    1261 uops in cache | C:\ProgramData\anaconda3\Lib\contextlib.py:85
+*** CUDA       1 E_9569_16_2_4                                  arg  4 mem   0.01 GB tm     86.02us/     0.09ms (     28 GFLOPS   74|123    GB/s)
+*** CUDA       2 r_1367_16_8_2_6                                arg  3 mem   0.01 GB tm     86.02us/     0.17ms (     14 GFLOPS   74|81     GB/s)
+*** CUDA       3 r_8_16_16_1367                                 arg  2 mem   0.01 GB tm    190.46us/     0.36ms (      2 GFLOPS    7|7      GB/s)
+COUNTERS dw 4030592 14151696 3
+COUNTERS db 0 0 0

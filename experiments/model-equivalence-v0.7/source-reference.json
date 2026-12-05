@@ -1,0 +1,78 @@
+{
+  "repository": "ChiranjibChaudhuri/dggs-embedding",
+  "commit": "7b39b8c2131088859f466b3ca9a9cfcbdd6653f2",
+  "verified_git_blobs": 10,
+  "sources": [
+    {
+      "path": "dggs_jepa/ordered_filter.py",
+      "github_blob_sha1": "467e0961e28dfb51fe3ce1af973e7d09ca22fcf8",
+      "sha256": "7677b84b9df9f79abc356f0f5a509d07260fbce559ef5b9929821280ec437626",
+      "bytes": 1912
+    },
+    {
+      "path": "dggs_jepa/graph_ops.py",
+      "github_blob_sha1": "e2415a0fcdb474bda6558e3e50357e9dfc2ac0b6",
+      "sha256": "0c0c53b5ff1d03452f126a5de85850bcd26c12a5b488e8667cf3a6e14d36ad5b",
+      "bytes": 2323
+    },
+    {
+      "path": "dggs_jepa/pilot_model.py",
+      "github_blob_sha1": "86d5eabe5592c26677fde746210be85a2eaa3b26",
+      "sha256": "8c651dde9f6d1798f312ed7e3b017eda2afe8f4785a02b7ba7b83339c37b2cda",
+      "bytes": 11704
+    },
+    {
+      "path": "dggs_jepa/aggregation.py",
+      "github_blob_sha1": "dd7012a325a11367287448d445df52e1129724ac",
+      "sha256": "e43dbe84a6022c14b158d163cfaeefe23e5cfc782bc87ad38a29a62a341370ca",
+      "bytes": 1139
+    },
+    {
+      "path": "dggs_jepa/hierarchy.py",
+      "github_blob_sha1": "9a9ef372f5ec93c142c0048f582361aee7154f1b",
+      "sha256": "ddc32949333061d01ba6e36785b3c998cd2b81a481370559efa2f198b36a2ed8",
+      "bytes": 3917
+    },
+    {
+      "path": "tests/test_ordered_filter.py",
+      "github_blob_sha1": "51034ad35d47077e08010896804129e1e01abccc",
+      "sha256": "654e1aec6a01dca00142c8613bffe3ef70aa1db67c7dd890b13389b124a492a8",
+      "bytes": 1702
+    },
+    {
+      "path": "tests/test_graph_ops.py",
+      "github_blob_sha1": "a59868e56972d69070630a8b49354d83e11682ee",
+      "sha256": "998caa01352c61452b254b9ef12b1166a3c74a13305ef1be858b7b5b63c87d38",
+      "bytes": 2300
+    },
+    {
+      "path": "tests/test_pilot_model.py",
+      "github_blob_sha1": "3ba39847856f606eeb8f7aaa62b97f385ce178f1",
+      "sha256": "f00d0ee76922886875045038c53f28ac2ad7870f03543f0abf990335069841f4",
+      "bytes": 8049
+    },
+    {
+      "path": "scripts/check_convolution_equivalence.py",
+      "github_blob_sha1": "f7a88a60628ede6fc65e118243135fb2839291ff",
+      "sha256": "e82f56194011aaf34ab66023c3f711c8c774a04ef1fbae495afa5faaf66e4952",
+      "bytes": 12747
+    },
+    {
+      "path": "docs/experiments/2026-10-30-catalan-code-review.md",
+      "github_blob_sha1": "83a3ba6b34ee23e03454043d5876860ac10abb95",
+      "sha256": "9bc1348a9aa09353765a7b20094f369b5888de7b01e4fd0ef35977db428fc5b7",
+      "bytes": 15320
+    }
+  ],
+  "torch_version": "2.10.0+cu128",
+  "seed": 20261030,
+  "fixture_sha256": "da26a4fca658df0397f4660a55ad2666a68733de7a526ea80a60742ff49b0c41",
+  "downward_execution": "actual OrderedPilotModel.forward parent branch extracted by AST",
+  "prefix_execution": "actual row_normalize(incidence.T) @ coarse, independently checked with mix_parent_prefixes",
+  "extensions": [
+    "batch dimension",
+    "actual variable degree per row",
+    "optional parent visibility",
+    "per-edge slot visibility before normalization"
+  ]
+}

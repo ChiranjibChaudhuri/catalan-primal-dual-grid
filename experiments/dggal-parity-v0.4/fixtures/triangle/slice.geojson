@@ -1,0 +1,106 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          129.8092153509668,
+          5.865205693623686
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.41bbf5f2884e871dcd7e483282d22c9aba500292706a0aae848d927260c4bb56.t.1.2",
+      "mbd": {
+        "configuration": "41bbf5f2884e871dcd7e483282d22c9aba500292706a0aae848d927260c4bb56",
+        "level": 1
+      },
+      "properties": {
+        "signal": 12
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          149.46093499605115,
+          5.892420615439819
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.41bbf5f2884e871dcd7e483282d22c9aba500292706a0aae848d927260c4bb56.t.1.1",
+      "mbd": {
+        "configuration": "41bbf5f2884e871dcd7e483282d22c9aba500292706a0aae848d927260c4bb56",
+        "level": 1
+      },
+      "properties": {
+        "signal": 112
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          136.98422587558147,
+          24.227100942136907
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.41bbf5f2884e871dcd7e483282d22c9aba500292706a0aae848d927260c4bb56.t.1.0",
+      "mbd": {
+        "configuration": "41bbf5f2884e871dcd7e483282d22c9aba500292706a0aae848d927260c4bb56",
+        "level": 1
+      },
+      "properties": {
+        "signal": 212
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.77863454709188,
+          12.085628410895682
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.41bbf5f2884e871dcd7e483282d22c9aba500292706a0aae848d927260c4bb56.t.1.3",
+      "mbd": {
+        "configuration": "41bbf5f2884e871dcd7e483282d22c9aba500292706a0aae848d927260c4bb56",
+        "level": 1
+      },
+      "properties": {
+        "signal": 312
+      },
+      "type": "Feature"
+    }
+  ],
+  "mbd": {
+    "dggrs": "urn:samavati-mbd:1:41bbf5f2884e871dcd7e483282d22c9aba500292706a0aae848d927260c4bb56",
+    "edgeSegments": 16,
+    "slice": {
+      "band": {
+        "coordinate": "b",
+        "grid": {
+          "cellsCount": 3,
+          "coordinates": [
+            "r",
+            "g",
+            "b"
+          ]
+        },
+        "index": 2
+      },
+      "time": {
+        "coordinate": 1,
+        "grid": {
+          "cellsCount": 2,
+          "coordinates": [
+            0,
+            1
+          ]
+        },
+        "index": 1
+      }
+    }
+  },
+  "type": "FeatureCollection"
+}

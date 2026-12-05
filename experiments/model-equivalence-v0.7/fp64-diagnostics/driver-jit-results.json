@@ -1,0 +1,52 @@
+{
+  "recorded_utc": "2026-10-30T09:05:08.469686+00:00",
+  "scope": "driver module JIT primitive probes only; no benchmark or renderer mutation",
+  "environment": {
+    "python": "3.13.5",
+    "tinygrad": "0.14.0",
+    "numpy": "2.2.6",
+    "renderer": "PTXRenderer",
+    "architecture": "sm_86",
+    "nvidia_smi": "NVIDIA RTX A2000 8GB Laptop GPU, 573.57"
+  },
+  "baseline_rendered_reciprocal": "rcp.approx.f64 %d, %x;",
+  "sources": {
+    "probe_sha256": "2f79b4d43a599831763d3f7afe2bad6d21a25277fb63beda7701bc6db2797939",
+    "installed_ptx_renderer_sha256": "eaf37f0995f0a5a3e9399ca0db7cf11b01ed173fd9ba0120a4ecaa92ad7ab7ca",
+    "library_weighted_sha256": "76636a5c0b8c0080a3ef802ce95ac96dddbe0bd22017648be6602ee0ebf04b7c"
+  },
+  "results": [
+    {
+      "instruction": "rcp.approx.f64",
+      "ptx": "rcp-approx-f64.ptx",
+      "sha256": "ce1aa09626a58b773400cb53ec18e9ec1b143c2f99d8f8953b99070be1972de0",
+      "driver_status": 218,
+      "driver_error_log": "ptxas application ptx input, line 7; error   : '.ftz' modifier required for instruction 'rcp.approx.f64'\nptxas fatal   : Ptx assembly aborted due to errors"
+    },
+    {
+      "instruction": "rcp.rn.f64",
+      "ptx": "rcp-rn-f64.ptx",
+      "sha256": "c9b2e88bf0cd06147ce7d4eba98325cddc0a7c4de37df695804ed7d154448677",
+      "driver_status": 0,
+      "driver_error_log": ""
+    },
+    {
+      "instruction": "rcp.approx.ftz.f64",
+      "ptx": "rcp-approx-ftz-f64.ptx",
+      "sha256": "8ffd4b554d2af7c306e2206282b90bde1cf1796a6c363b087d30ec89da374c81",
+      "driver_status": 0,
+      "driver_error_log": ""
+    }
+  ],
+  "chosen_library_instruction": "rcp.rn.f64; correctly rounded FP64 without flush-to-zero or support downcast",
+  "post_probe_host_validation": {
+    "change": "fixed integer 0 < flattened length < 2**32 guard before any Device lookup or compilation",
+    "cases": [
+      "zero",
+      "2**32",
+      "symbolic shape"
+    ],
+    "result": "passed without device access",
+    "note": "weighted source hash refreshed after this host-only guard; recorded PTX probes unchanged"
+  }
+}

@@ -1,0 +1,27 @@
+   Compiling catalan-dggs v0.2.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+    Finished `release` profile [optimized] target(s) in 1.20s
+     Running `target\release\examples\hex_research_benchmark.exe`
+Three Interpolating w=2 area_us=6.81
+Three Interpolating w=6 area_us=27.57
+Three Interpolating w=8 area_us=31.80
+Three Intrinsic w=2 area_us=3.40
+Three Intrinsic w=6 area_us=10.87
+Three Intrinsic w=8 area_us=16.38
+Four Interpolating w=2 area_us=18.78
+Four Interpolating w=6 area_us=68.22
+Four Interpolating w=8 area_us=81.47
+Four Intrinsic w=2 area_us=12.87
+Four Intrinsic w=6 area_us=42.52
+Four Intrinsic w=8 area_us=59.66
+Seven Interpolating w=2 area_us=7.70
+Seven Interpolating w=6 area_us=24.21
+Seven Interpolating w=8 area_us=27.28
+Seven Intrinsic w=2 area_us=4.43
+Seven Intrinsic w=6 area_us=10.42
+Seven Intrinsic w=8 area_us=11.59
+Thirteen Interpolating w=2 area_us=7.48
+Thirteen Interpolating w=6 area_us=17.07
+Thirteen Interpolating w=8 area_us=23.60
+Thirteen Intrinsic w=2 area_us=4.98
+Thirteen Intrinsic w=6 area_us=8.42
+Thirteen Intrinsic w=8 area_us=9.75

@@ -1,0 +1,275 @@
+{
+  "schema": "catalan-consumer-integration-v1",
+  "device": "cuda",
+  "python": "3.13.5",
+  "torch": "2.10.0+cu128",
+  "tinygrad": "0.14.0",
+  "numpy": "2.3.5",
+  "gpu_name": "NVIDIA RTX A2000 8GB Laptop GPU",
+  "torch_cuda": "12.8",
+  "float32_matmul_precision": "highest",
+  "native_sha256": "0629bb40b0ce376773d0b2653962cf3a3ac6d5154f8dd724c791b3cb0bf6ae25",
+  "snapshot_sha256": "65a4dcd0f4e21762ffde5b35a8cf4808539690eba4ca558ee16e066a54eee641",
+  "scope": "bounded existing pilot on deterministic synthetic features; no raster extraction or scientific accuracy claim",
+  "timing_scope": "synchronized host wall, eager public model including bridge copies; two warmups/five trials; no_grad forward, square-mean loss plus backward, or that loss/backward plus AdamW; optimizer construction excluded",
+  "cases": [
+    {
+      "configuration": "5d5eddf278cd77f8b4a7a3465bc7861328b1790d28e8b1fc89db88f2f2219278",
+      "fine_inputs": 122,
+      "fine_outputs": 122,
+      "coarse_tokens": 32,
+      "extra_residual_closure": false,
+      "forward_and_dx_max_errors": {
+        "fine": 1.1920928955078125e-07,
+        "coarse": 1.1920928955078125e-07,
+        "prefix": 1.1920928955078125e-07,
+        "local_code": 7.450580596923828e-09,
+        "embedding": 1.1920928955078125e-07,
+        "input_gradient": 5.960464477539063e-08
+      },
+      "parameter_gradient_max_errors": {
+        "encoder.identity.weight": 1.1175870895385742e-08,
+        "encoder.value.0.weight": 9.778887033462524e-09,
+        "encoder.value.0.bias": 7.450580596923828e-09,
+        "encoder.value.2.weight": 2.9802322387695312e-08,
+        "encoder.value.2.bias": 2.9802322387695312e-08,
+        "encoder.fusion.0.weight": 8.940696716308594e-08,
+        "encoder.fusion.0.bias": 5.960464477539063e-08,
+        "encoder.fusion.2.weight": 1.043081283569336e-07,
+        "encoder.fusion.2.bias": 8.344650268554688e-07,
+        "global_attention.distance_scale": 0.0,
+        "global_attention.fusion.weight": 1.6689300537109375e-06,
+        "global_attention.fusion.bias": 1.430511474609375e-06,
+        "global_attention.qkv.weight": 3.5762786865234375e-07,
+        "global_attention.qkv.bias": 3.5762786865234375e-07,
+        "global_attention.projection.weight": 7.152557373046875e-07,
+        "global_attention.projection.bias": 1.9073486328125e-06,
+        "graph.0.weight": 7.450580596923828e-08,
+        "graph.0.bias": 1.6391277313232422e-07,
+        "graph.3.weight": 1.1920928955078125e-07,
+        "graph.3.bias": 0.0,
+        "child_filter.center.weight": 7.450580596923828e-08,
+        "child_filter.center.bias": 4.76837158203125e-07,
+        "child_filter.side.weight": 1.7881393432617188e-07,
+        "child_filter.side.bias": 1.9073486328125e-06,
+        "parent_filters.0.weight": 2.2351741790771484e-08,
+        "parent_filters.1.weight": 2.9802322387695312e-08,
+        "parent_filters.2.weight": 1.1175870895385742e-08,
+        "parent_filters.3.weight": 9.313225746154785e-09,
+        "neighbor_filter.filter.weight": 1.341104507446289e-07,
+        "coarse_head.weight": 1.430511474609375e-06,
+        "coarse_head.bias": 0.0,
+        "local_projection.weight": 0.0,
+        "local_graph_projection.weight": 1.7881393432617188e-07,
+        "coarse_covariate_projection.weight": 0.0,
+        "coarse_graph_projection.weight": 1.9073486328125e-06
+      },
+      "loss_after_native_model_composition": 0.5120646953582764,
+      "hidden_gradients_exactly_zero": true,
+      "adamw_ema_step_passed": true,
+      "timings": [
+        {
+          "backend": "torch",
+          "scope": "forward",
+          "samples_ms": [
+            12.6003,
+            9.18,
+            13.4218,
+            15.3202,
+            14.5874
+          ],
+          "median_ms": 13.4218
+        },
+        {
+          "backend": "torch",
+          "scope": "forward_backward",
+          "samples_ms": [
+            19.5699,
+            22.2483,
+            24.2951,
+            21.3894,
+            19.6904
+          ],
+          "median_ms": 21.3894
+        },
+        {
+          "backend": "torch",
+          "scope": "adamw_update",
+          "samples_ms": [
+            21.0704,
+            22.9882,
+            20.1499,
+            23.107,
+            21.4723
+          ],
+          "median_ms": 21.4723
+        },
+        {
+          "backend": "tinygrad",
+          "scope": "forward",
+          "samples_ms": [
+            146.5122,
+            133.45,
+            166.1298,
+            153.6393,
+            165.331
+          ],
+          "median_ms": 153.6393
+        },
+        {
+          "backend": "tinygrad",
+          "scope": "forward_backward",
+          "samples_ms": [
+            460.2093,
+            423.6283,
+            480.9107,
+            440.5057,
+            468.9777
+          ],
+          "median_ms": 460.2093
+        },
+        {
+          "backend": "tinygrad",
+          "scope": "adamw_update",
+          "samples_ms": [
+            453.7045,
+            470.827,
+            449.2992,
+            455.9136,
+            474.3501
+          ],
+          "median_ms": 455.9136
+        }
+      ]
+    },
+    {
+      "configuration": "5d5eddf278cd77f8b4a7a3465bc7861328b1790d28e8b1fc89db88f2f2219278",
+      "fine_inputs": 98,
+      "fine_outputs": 2,
+      "coarse_tokens": 18,
+      "extra_residual_closure": true,
+      "forward_and_dx_max_errors": {
+        "fine": 8.940696716308594e-08,
+        "coarse": 1.4901161193847656e-07,
+        "prefix": 5.960464477539063e-08,
+        "local_code": 3.259629011154175e-09,
+        "embedding": 8.940696716308594e-08,
+        "input_gradient": 3.725290298461914e-09
+      },
+      "parameter_gradient_max_errors": {
+        "encoder.identity.weight": 7.916241884231567e-09,
+        "encoder.value.0.weight": 1.6880221664905548e-09,
+        "encoder.value.0.bias": 3.259629011154175e-09,
+        "encoder.value.2.weight": 1.210719347000122e-08,
+        "encoder.value.2.bias": 9.313225746154785e-09,
+        "encoder.fusion.0.weight": 7.450580596923828e-08,
+        "encoder.fusion.0.bias": 5.21540641784668e-08,
+        "encoder.fusion.2.weight": 2.7939677238464355e-08,
+        "encoder.fusion.2.bias": 1.9371509552001953e-07,
+        "global_attention.distance_scale": 0.0,
+        "global_attention.fusion.weight": 4.76837158203125e-07,
+        "global_attention.fusion.bias": 3.5762786865234375e-07,
+        "global_attention.qkv.weight": 5.960464477539063e-08,
+        "global_attention.qkv.bias": 1.1920928955078125e-07,
+        "global_attention.projection.weight": 1.7881393432617188e-07,
+        "global_attention.projection.bias": 3.5762786865234375e-07,
+        "graph.0.weight": 1.1175870895385742e-08,
+        "graph.0.bias": 3.725290298461914e-08,
+        "graph.3.weight": 7.450580596923828e-09,
+        "graph.3.bias": 0.0,
+        "child_filter.center.weight": 2.2351741790771484e-08,
+        "child_filter.center.bias": 2.086162567138672e-07,
+        "child_filter.side.weight": 2.60770320892334e-08,
+        "child_filter.side.bias": 8.344650268554688e-07,
+        "parent_filters.0.weight": 5.587935447692871e-09,
+        "parent_filters.1.weight": 0.0,
+        "parent_filters.2.weight": 0.0,
+        "parent_filters.3.weight": 0.0,
+        "neighbor_filter.filter.weight": 3.725290298461914e-09,
+        "coarse_head.weight": 3.5762786865234375e-07,
+        "coarse_head.bias": 0.0,
+        "local_projection.weight": 0.0,
+        "local_graph_projection.weight": 1.30385160446167e-08,
+        "coarse_covariate_projection.weight": 0.0,
+        "coarse_graph_projection.weight": 1.1920928955078125e-07
+      },
+      "loss_after_native_model_composition": 0.5436554551124573,
+      "hidden_gradients_exactly_zero": true,
+      "adamw_ema_step_passed": true,
+      "timings": [
+        {
+          "backend": "torch",
+          "scope": "forward",
+          "samples_ms": [
+            13.0818,
+            11.7187,
+            11.401,
+            8.2589,
+            12.2799
+          ],
+          "median_ms": 11.7187
+        },
+        {
+          "backend": "torch",
+          "scope": "forward_backward",
+          "samples_ms": [
+            26.8456,
+            32.9695,
+            24.3425,
+            23.9887,
+            24.0936
+          ],
+          "median_ms": 24.3425
+        },
+        {
+          "backend": "torch",
+          "scope": "adamw_update",
+          "samples_ms": [
+            46.4124,
+            33.9477,
+            29.0127,
+            40.6617,
+            32.8776
+          ],
+          "median_ms": 33.9477
+        },
+        {
+          "backend": "tinygrad",
+          "scope": "forward",
+          "samples_ms": [
+            225.978,
+            211.8555,
+            202.5922,
+            165.509,
+            179.9701
+          ],
+          "median_ms": 202.5922
+        },
+        {
+          "backend": "tinygrad",
+          "scope": "forward_backward",
+          "samples_ms": [
+            656.8091,
+            497.5746,
+            500.7703,
+            538.5682,
+            500.8151
+          ],
+          "median_ms": 500.8151
+        },
+        {
+          "backend": "tinygrad",
+          "scope": "adamw_update",
+          "samples_ms": [
+            493.7,
+            465.7759,
+            511.7678,
+            561.1588,
+            639.9681
+          ],
+          "median_ms": 511.7678
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "utc": "2026-10-30T21:03:39.100486+00:00",
+  "device": "CUDA",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "tinygrad": "0.14.0",
+  "renderer": "CUDA::sm_86",
+  "tests_run": 6,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "elapsed_seconds": 23.873244799906388,
+  "scope": "Shared nonlinear scalar edge messages and fixed-candidate spherical assignment/scatter; no candidate discovery or geospatial accuracy claim",
+  "sources_sha256": {
+    "gpu/catalan_dggs_gpu/edge_messages.py": "a2595fa37720e188c4f1c3214cd1144df6f4bdd0a9f4182a59722d4c37742a95",
+    "gpu/catalan_dggs_gpu/soft_assignment.py": "971dc3402f942d4e5bdc97af33225634e73bb74dd9e60d5316daf9f05e2d3f13",
+    "gpu/tests/test_edge_messages.py": "3fe231f2e6cc0879dde3197e583b35315df12c4759f66072ceb682719a20f47e",
+    "gpu/tests/test_soft_assignment.py": "0cf89f3a7e237e32e9142532e3b5e317c1c6f0517de5c9dfe15ad2ace1e9032a",
+    "experiments/gpu-matched-v1/validate_optionals.py": "1fe715c70d7011c56534afa4e1f2a83c275639b7926abe81383b5b7cd20227e1"
+  }
+}

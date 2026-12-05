@@ -1,0 +1,139 @@
+{
+  "implementation": "catalan-dggs-gpu",
+  "version": "0.5.0",
+  "tinygrad": "0.14.0",
+  "numpy": "2.2.6",
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "device": "CUDA",
+  "renderer": "PTXRenderer",
+  "architecture": "unknown",
+  "nvidia_smi": "NVIDIA RTX A2000 8GB Laptop GPU, 8192 MiB, 573.57, 8.6",
+  "grid": {
+    "configuration": "8ffdaab2d9e0dc1a56e63f39ced906570ea42b60744af448f615f7b2d07cc811",
+    "level": 6,
+    "aperture": 3,
+    "paper_refinements": 0
+  },
+  "shape": {
+    "batch": 1,
+    "input_cells": 21872,
+    "output_cells": 21872,
+    "in_channels": 32,
+    "out_channels": 32
+  },
+  "mode": "isotropic",
+  "depthwise": false,
+  "dtype": "float32",
+  "accumulation_output": "float32",
+  "beam": 0,
+  "seed": 5,
+  "setup": {
+    "topology_seconds": 0.3968491000123322,
+    "layer_upload_seconds": 1.005898900097236,
+    "compile_warmup_tuning_seconds": 3.4622005000710487
+  },
+  "timing_scope": "synchronized host wall time; uploaded inputs and warmed TinyJit; excludes topology/transfers/compilation",
+  "tuning": {
+    "selected": "split",
+    "median_ms": {
+      "packed": 0.794,
+      "split": 0.6118
+    },
+    "records": {
+      "packed": {
+        "median_ms": 0.794,
+        "minimum_ms": 0.6228,
+        "maximum_ms": 0.9137,
+        "samples_ms": [
+          0.669,
+          0.6376,
+          0.6248,
+          0.6454,
+          0.6346,
+          0.6359,
+          0.6228,
+          0.623,
+          0.6516,
+          0.8958,
+          0.826,
+          0.8352,
+          0.8303,
+          0.7445,
+          0.7358,
+          0.7334,
+          0.7417,
+          0.8566,
+          0.7937,
+          0.7901,
+          0.7943,
+          0.8013,
+          0.8428,
+          0.7953,
+          0.811,
+          0.8134,
+          0.8104,
+          0.864,
+          0.9035,
+          0.9137
+        ]
+      },
+      "split": {
+        "median_ms": 0.6118,
+        "minimum_ms": 0.5258,
+        "maximum_ms": 0.8186,
+        "samples_ms": [
+          0.6335,
+          0.6281,
+          0.6992,
+          0.7395,
+          0.7394,
+          0.665,
+          0.6872,
+          0.6138,
+          0.614,
+          0.6247,
+          0.62,
+          0.6094,
+          0.6227,
+          0.6089,
+          0.6112,
+          0.6065,
+          0.6077,
+          0.6124,
+          0.6067,
+          0.613,
+          0.6033,
+          0.5348,
+          0.5258,
+          0.5311,
+          0.5589,
+          0.5624,
+          0.8186,
+          0.5969,
+          0.5926,
+          0.5946
+        ]
+      }
+    },
+    "iterations": 30,
+    "warmup": 5,
+    "device": "CUDA",
+    "input_shape": [
+      1,
+      21872,
+      32
+    ],
+    "dtype": "dtypes.float"
+  },
+  "output_cells_per_second": 35750245.1781628,
+  "oracle": {
+    "sampled_output_rows": 128,
+    "execution": "retained warmed timed candidate replay under original BEAM context",
+    "maximum_absolute_error": {
+      "packed": 5.689715081302893e-07,
+      "split": 6.093681871321976e-07
+    },
+    "all_passed": true
+  }
+}

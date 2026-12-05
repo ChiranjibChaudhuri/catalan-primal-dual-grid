@@ -1,0 +1,145 @@
+{
+ "grid": "mbd-paper4",
+ "level": 0,
+ "scale": "S",
+ "N": 15360,
+ "edge_geometry": "geodesic triangles: great-circle arcs between the three spherical vertices (as Mbd::area)",
+ "centre_used": "Mbd::center",
+ "edge_class_counts": {
+  "3": 15360
+ },
+ "setup_seconds": 0.0878593921661377,
+ "versions": {
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "scipy": "1.15.3",
+  "h3": {
+   "c": "4.4.1",
+   "python": "4.4.2"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "dggal": null,
+  "ecrt": null,
+  "note": "DGGAL not used for this grid; the installed-but-unused dggal 0.0.4 label was cleared (2026-12-04)"
+ },
+ "rust_export_meta": {
+  "configuration_id": "e29b7d92cd1c76c64a582997f79e903bbed447c51576eb545824517de400fdd5",
+  "count": 15360,
+  "degree5_count": 0,
+  "export_seconds": 8.4869391,
+  "grid": "mbd-paper4",
+  "level": 0,
+  "library_area_sum_sr": 12.566370614358911,
+  "library_closure_rel": -2.0761170560490427e-14,
+  "surface": "unit sphere (Surface::Sphere { radius: 1.0 })",
+  "vertex_count_histogram": {
+   "3": 15360
+  }
+ },
+ "delaunay": {
+  "seconds": 0.170607328414917,
+  "degree_counts": {
+   "4": 112,
+   "5": 1172,
+   "6": 12760,
+   "7": 1267,
+   "8": 30,
+   "9": 19
+  }
+ },
+ "densification": {
+  "applies": false,
+  "sequence": [
+   {
+    "r": null,
+    "seconds": 1.1249775886535645,
+    "total_vertices": 46080,
+    "signed_area_sign_counts": {
+     "neg": 0,
+     "pos": 15360
+    },
+    "closure_rel": 0.0,
+    "cv_percent": 0.6632475699714505,
+    "min": 0.9327243439798749,
+    "max": 1.033641174659579,
+    "max_over_min": 1.1081957722354479,
+    "ipq_mean": 0.6000024302778421,
+    "ipq_min": 0.5926999273202138
+   }
+  ],
+  "final_r": null,
+  "converged": true,
+  "criterion": "all of CV, min, max, max/min, IPQ mean, IPQ min change by <= 1e-06 relative between successive doublings (CV alternatively <= 1e-06 percentage points)"
+ },
+ "metrics": {
+  "N": 15360,
+  "area_sum_sr_fsum": 12.566370614359172,
+  "closure_rel": 0.0,
+  "mean_area_sr": 0.0008181230868723419,
+  "nominal_area_sr": 0.0008181230868723419,
+  "norm_area": {
+   "cv_percent": 0.6632475699714505,
+   "min": 0.9327243439798749,
+   "max": 1.033641174659579,
+   "max_over_min": 1.1081957722354479,
+   "mean": 1.0
+  },
+  "ipq": {
+   "mean": 0.6000024302778421,
+   "min": 0.5926999273202138,
+   "max": 0.6035296038778506
+  },
+  "ipq_by_edge_count": {
+   "3": {
+    "n": 15360,
+    "mean": 0.6000024302778421,
+    "min": 0.5926999273202138,
+    "max": 0.6035296038778506
+   }
+  },
+  "norm_area_by_edge_count": {
+   "3": {
+    "n": 15360,
+    "mean": 1.0,
+    "min": 0.9327243439798749,
+    "max": 1.033641174659579
+   }
+  },
+  "perimeter_mean_rad": 0.13089466379375686
+ },
+ "native_area_check": {
+  "native_norm_area_cv_percent": 0.6632475699714506,
+  "native_norm_area_min": 0.9327243439798748,
+  "native_norm_area_max": 1.0336411746595786,
+  "max_rel_diff_measured_vs_native": 4.440892098500626e-16,
+  "native_closure_rel": 0.0,
+  "native_source": "SphericalPolygon::area (Rust)"
+ },
+ "residual": [
+  {
+   "r": null,
+   "seconds": 6.586481094360352,
+   "mean": 0.06588680049587396,
+   "max": 0.11414817095146079,
+   "min": 0.006317610146434283,
+   "median": 0.0653630944104091,
+   "area_weighted_global": 0.06593808692522699,
+   "zones_clipped": 15360,
+   "zones_residual_gt_1e-9": 15360,
+   "edge3": {
+    "n": 15360,
+    "mean": 0.06588680049587396,
+    "max": 0.11414817095146079
+   }
+  }
+ ],
+ "lattice_check": {
+  "points": 2000000,
+  "r": null,
+  "misassigned_fraction": 0.065928,
+  "binomial_se": 0.0001754729306987263,
+  "seconds": 2.778705358505249,
+  "compare_to": "residual area_weighted_global"
+ },
+ "total_seconds": 10.915082931518555
+}

@@ -1,0 +1,11 @@
+{
+  "configuration": "5d5eddf278cd77f8b4a7a3465bc7861328b1790d28e8b1fc89db88f2f2219278",
+  "fine_level": 3,
+  "coarse_level": 2,
+  "output_cells": 1922,
+  "input_cells": 1922,
+  "coarse_cells": 482,
+  "halo_cells": 0,
+  "provider_sha256": "86c1ef9be1bc521a2f6a58b895a2b158794a114c73788ec4d85537d2acf9cf4c",
+  "metric_sha256": "19ff4f686789cacbe0d9b8f4a733eb37ca7f31d8d791d91c798fad5f3b41f2cb"
+}

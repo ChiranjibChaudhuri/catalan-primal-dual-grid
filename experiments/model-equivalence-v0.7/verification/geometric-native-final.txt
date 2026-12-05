@@ -1,0 +1,14 @@
+   Compiling catalan-dggs v0.5.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.24s
+     Running tests\geometric_hierarchy.rs (target\debug\deps\geometric_hierarchy-80c01827625bad02.exe)
+
+running 6 tests
+test invalid_selection_and_small_metric_budgets_fail ... ok
+test weighted_transfer_preserves_constants_integrals_and_mass_adjoint ... ok
+test geometric_halos_include_every_parent_not_only_logical_parent ... ok
+test fine_resolution_patches_close_without_materializing_the_globe ... ok
+test geometric_cli_exposes_complete_center_and_cyclic_permutations ... ok
+test overlaps_match_all_pairs_clipping_and_both_direction_weights ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+

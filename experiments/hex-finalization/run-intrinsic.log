@@ -1,0 +1,63 @@
+   Compiling catalan-dggs v0.2.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+    Finished `release` profile [optimized] target(s) in 1.63s
+     Running `target\release\examples\hex_research_experiment.exe experiments/hex-finalization intrinsic`
+intrinsic-k0-a3-w0 n=32 cv=0.0290324 min=0.9625193 max=1.0224884 invalid=0
+intrinsic-k0-a3-w1 n=92 cv=0.0552335 min=0.8679647 max=1.0585778 invalid=0
+intrinsic-k0-a3-w2 n=272 cv=0.0303759 min=0.8971883 max=1.0301180 invalid=0
+intrinsic-k0-a3-w3 n=812 cv=0.0455693 min=0.7602813 max=1.0521080 invalid=0
+intrinsic-k0-a3-w4 n=2432 cv=0.0445103 min=0.8345755 max=1.0597964 invalid=0
+intrinsic-k0-a3-w5 n=7292 cv=0.0470495 min=0.7184696 max=1.0640198 invalid=0
+intrinsic-k0-a3-w6 n=21872 cv=0.0471081 min=0.8110710 max=1.0648944 invalid=0
+intrinsic-k0-a4-w0 n=32 cv=0.0290324 min=0.9625193 max=1.0224884 invalid=0
+intrinsic-k0-a4-w1 n=122 cv=0.0242485 min=0.9327471 max=1.0202513 invalid=0
+intrinsic-k0-a4-w2 n=482 cv=0.0359434 min=0.8754142 max=1.0414944 invalid=0
+intrinsic-k0-a4-w3 n=1922 cv=0.0438161 min=0.8388691 max=1.0601946 invalid=0
+intrinsic-k0-a4-w4 n=7682 cv=0.0464557 min=0.8192556 max=1.0638872 invalid=0
+intrinsic-k0-a4-w5 n=30722 cv=0.0472149 min=0.8091974 max=1.0649057 invalid=0
+intrinsic-k0-a7-w0 n=32 cv=0.0290324 min=0.9625193 max=1.0224884 invalid=0
+intrinsic-k0-a7-w1 n=212 cv=0.0447011 min=0.8303985 max=1.0248951 invalid=0
+intrinsic-k0-a7-w2 n=1472 cv=0.0465988 min=0.7525524 max=1.0576557 invalid=0
+intrinsic-k0-a7-w3 n=10292 cv=0.0469768 min=0.8006430 max=1.0642821 invalid=0
+intrinsic-k0-a13-w0 n=32 cv=0.0290324 min=0.9625193 max=1.0224884 invalid=0
+intrinsic-k0-a13-w1 n=392 cv=0.0433561 min=0.8171302 max=1.0422632 invalid=0
+intrinsic-k0-a13-w2 n=5072 cv=0.0470357 min=0.7232822 max=1.0629395 invalid=0
+intrinsic-k0-a13-w3 n=65912 cv=0.0474758 min=0.7210584 max=1.0652866 invalid=0
+intrinsic-k2-a3-w0 n=482 cv=0.0179132 min=0.8948173 max=1.0095730 invalid=0
+intrinsic-k2-a3-w1 n=1442 cv=0.0226618 min=0.7822918 max=1.0093975 invalid=0
+intrinsic-k2-a3-w2 n=4322 cv=0.0167905 min=0.8909093 max=1.0386046 invalid=0
+intrinsic-k2-a3-w3 n=12962 cv=0.0188256 min=0.7761476 max=1.0399952 invalid=0
+intrinsic-k2-a3-w4 n=38882 cv=0.0196891 min=0.8870843 max=1.0404618 invalid=0
+intrinsic-k2-a4-w0 n=482 cv=0.0179132 min=0.8948173 max=1.0095730 invalid=0
+intrinsic-k2-a4-w1 n=1922 cv=0.0155468 min=0.8929574 max=1.0128557 invalid=0
+intrinsic-k2-a4-w2 n=7682 cv=0.0177468 min=0.8896203 max=1.0386812 invalid=0
+intrinsic-k2-a4-w3 n=30722 cv=0.0194798 min=0.8873595 max=1.0404286 invalid=0
+intrinsic-k2-a7-w0 n=482 cv=0.0179132 min=0.8948173 max=1.0095730 invalid=0
+intrinsic-k2-a7-w1 n=3362 cv=0.0193382 min=0.7954968 max=1.0240685 invalid=0
+intrinsic-k2-a7-w2 n=23522 cv=0.0191140 min=0.7843542 max=1.0402729 invalid=0
+intrinsic-k2-a13-w0 n=482 cv=0.0179132 min=0.8948173 max=1.0095730 invalid=0
+intrinsic-k2-a13-w1 n=6242 cv=0.0181329 min=0.8123429 max=1.0294113 invalid=0
+intrinsic-k2-a13-w2 n=81122 cv=0.0199621 min=0.7744439 max=1.0406229 invalid=0
+intrinsic-k4-a3-w0 n=7682 cv=0.0046305 min=0.8906998 max=1.0047932 invalid=0
+intrinsic-k4-a3-w1 n=23042 cv=0.0058168 min=0.7773806 max=1.0038259 invalid=0
+intrinsic-k4-a3-w2 n=69122 cv=0.0046579 min=0.8904561 max=1.0337665 invalid=0
+intrinsic-k4-a3-w3 n=207362 cv=0.0054293 min=0.7769987 max=1.0338525 invalid=0
+intrinsic-k4-a3-w4-samples cv=0.005859047655023246 errors=0
+intrinsic-k4-a3-w6-samples cv=0.006385624184892459 errors=0
+intrinsic-k4-a3-w8-samples cv=0.006790670600093682 errors=0
+intrinsic-k4-a4-w0 n=7682 cv=0.0046305 min=0.8906998 max=1.0047932 invalid=0
+intrinsic-k4-a4-w1 n=30722 cv=0.0040096 min=0.8905835 max=1.0084929 invalid=0
+intrinsic-k4-a4-w2 n=122882 cv=0.0050888 min=0.8903758 max=1.0337714 invalid=0
+intrinsic-k4-a4-w4-samples cv=0.006121880622282066 errors=0
+intrinsic-k4-a4-w6-samples cv=0.0061257242699350855 errors=0
+intrinsic-k4-a4-w8-samples cv=0.006050460281662689 errors=0
+intrinsic-k4-a7-w0 n=7682 cv=0.0046305 min=0.8906998 max=1.0047932 invalid=0
+intrinsic-k4-a7-w1 n=53762 cv=0.0052147 min=0.7933908 max=1.0214783 invalid=0
+intrinsic-k4-a7-w2 n=376322 cv=0.0056062 min=0.7861880 max=1.0338700 invalid=0
+intrinsic-k4-a7-w4-samples cv=0.006648057181747882 errors=0
+intrinsic-k4-a7-w6-samples cv=0.006713683064319323 errors=0
+intrinsic-k4-a7-w8-samples cv=0.006242353349075255 errors=0
+intrinsic-k4-a13-w0 n=7682 cv=0.0046305 min=0.8906998 max=1.0047932 invalid=0
+intrinsic-k4-a13-w1 n=99842 cv=0.0050129 min=0.8119638 max=1.0246264 invalid=0
+intrinsic-k4-a13-w4-samples cv=0.006433619798077806 errors=0
+intrinsic-k4-a13-w6-samples cv=0.00646810731655647 errors=0
+intrinsic-k4-a13-w8-samples cv=0.006777627915839623 errors=0

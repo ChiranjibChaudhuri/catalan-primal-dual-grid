@@ -1,0 +1,6 @@
+test_patch_adjoint_preserves_unused_input_zeros_and_mixed_precision_gradients (test_convolution.ConvolutionTests.test_patch_adjoint_preserves_unused_input_zeros_and_mixed_precision_gradients) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 8.328s
+
+OK

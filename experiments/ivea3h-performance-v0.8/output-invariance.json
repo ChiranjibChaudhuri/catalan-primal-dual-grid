@@ -1,0 +1,113 @@
+{
+  "selected_zone_ranks_identical": true,
+  "checks": [
+    {
+      "case": "whole",
+      "level": 3,
+      "operation": "centers_unit_vectors_reused_query",
+      "identical": true
+    },
+    {
+      "case": "whole",
+      "level": 3,
+      "operation": "polygons_unit_vectors_reused_query",
+      "identical": true
+    },
+    {
+      "case": "whole",
+      "level": 3,
+      "operation": "point_lookup_reused_query",
+      "identical": true
+    },
+    {
+      "case": "whole",
+      "level": 4,
+      "operation": "centers_unit_vectors_reused_query",
+      "identical": true
+    },
+    {
+      "case": "whole",
+      "level": 4,
+      "operation": "polygons_unit_vectors_reused_query",
+      "identical": true
+    },
+    {
+      "case": "whole",
+      "level": 4,
+      "operation": "point_lookup_reused_query",
+      "identical": true
+    },
+    {
+      "case": "whole",
+      "level": 5,
+      "operation": "centers_unit_vectors_reused_query",
+      "identical": true
+    },
+    {
+      "case": "whole",
+      "level": 5,
+      "operation": "polygons_unit_vectors_reused_query",
+      "identical": true
+    },
+    {
+      "case": "whole",
+      "level": 5,
+      "operation": "point_lookup_reused_query",
+      "identical": true
+    },
+    {
+      "case": "ordinary",
+      "level": 15,
+      "operation": "centers_unit_vectors_reused_query",
+      "identical": true
+    },
+    {
+      "case": "ordinary",
+      "level": 15,
+      "operation": "polygons_unit_vectors_reused_query",
+      "identical": true
+    },
+    {
+      "case": "ordinary",
+      "level": 15,
+      "operation": "point_lookup_reused_query",
+      "identical": true
+    },
+    {
+      "case": "seam",
+      "level": 15,
+      "operation": "centers_unit_vectors_reused_query",
+      "identical": true
+    },
+    {
+      "case": "seam",
+      "level": 15,
+      "operation": "polygons_unit_vectors_reused_query",
+      "identical": true
+    },
+    {
+      "case": "seam",
+      "level": 15,
+      "operation": "point_lookup_reused_query",
+      "identical": true
+    },
+    {
+      "case": "native_pentagon",
+      "level": 15,
+      "operation": "centers_unit_vectors_reused_query",
+      "identical": true
+    },
+    {
+      "case": "native_pentagon",
+      "level": 15,
+      "operation": "polygons_unit_vectors_reused_query",
+      "identical": true
+    },
+    {
+      "case": "native_pentagon",
+      "level": 15,
+      "operation": "point_lookup_reused_query",
+      "identical": true
+    }
+  ]
+}

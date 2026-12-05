@@ -1,0 +1,2 @@
+{"key": "whole-l2-tinygrad-s1", "status": 0, "seconds": 64.29626822471619}
+{"key": "whole-l2-torch-s1", "status": 0, "seconds": 34.90770220756531}

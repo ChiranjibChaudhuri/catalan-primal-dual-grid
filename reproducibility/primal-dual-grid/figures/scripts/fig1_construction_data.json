@@ -1,0 +1,72 @@
+{
+  "seed": {
+    "vertices": 32,
+    "faces": 60,
+    "edges": 90,
+    "degree5": 12,
+    "degree6": 20
+  },
+  "charts": {
+    "3": {
+      "masks_ok": true,
+      "rotation_deg": -29.999999999999996,
+      "born_sites_owned_by_parent_closed_face": 1,
+      "mask_area_sum_over_parent": 1.0
+    },
+    "4": {
+      "masks_ok": true,
+      "rotation_deg": 0.0,
+      "born_sites_owned_by_parent_closed_face": 3,
+      "mask_area_sum_over_parent": 1.0
+    },
+    "7": {
+      "masks_ok": true,
+      "rotation_deg": -19.106605350869096,
+      "born_sites_owned_by_parent_closed_face": 3,
+      "mask_area_sum_over_parent": 1.0
+    },
+    "13": {
+      "masks_ok": true,
+      "rotation_deg": -13.897886248013984,
+      "born_sites_owned_by_parent_closed_face": 6,
+      "mask_area_sum_over_parent": 1.0
+    }
+  },
+  "map_max_deviation_from_great_circle_deg": {
+    "slice_m=0.0000": 8.169190650887396e-15,
+    "slice_m=0.1667": 9.1465207754568e-15,
+    "slice_m=0.3333": 1.2928507114385084e-14,
+    "slice_m=0.5000": 6.959613069786419e-15,
+    "slice_m=0.6667": 8.011825423345444e-15,
+    "slice_m=0.8333": 7.666154245744965e-15,
+    "slice_m=1.0000": 5.050146022447607e-15,
+    "dice_s=0.4472": 0.581508228996818,
+    "dice_s=0.6325": 0.6231229665159419,
+    "dice_s=0.7746": 0.5138817328203245,
+    "dice_s=0.8944": 0.29958574761953755,
+    "dice_s=1.0000": 1.2510707689766168e-14
+  },
+  "map_equal_area_cells_sr": [
+    0.006981313634788612,
+    0.006981323755397086
+  ],
+  "map_expected_cell_area_sr": 0.0069813170079773175,
+  "root_area_sr": 0.2094395102393196,
+  "dual": {
+    "aperture": 4,
+    "level": 2,
+    "sites": 482,
+    "triangles": 960,
+    "edges": 1440,
+    "pentagons": 12,
+    "hexagons": 470,
+    "lattice_edges_equal_hull_edges": true,
+    "native_export_check": {
+      "raw_file": "data/analysis/validation/raw/a4-l2.json",
+      "native_count": 482,
+      "bidirectional_max_chord": 3.9350319887992495e-16,
+      "retained_equal_native_first_k": true,
+      "match": true
+    }
+  }
+}

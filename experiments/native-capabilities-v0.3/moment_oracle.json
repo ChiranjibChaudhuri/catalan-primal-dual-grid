@@ -1,0 +1,322 @@
+{
+  "all_passed": true,
+  "precision_digits": 320,
+  "cases": [
+    {
+      "label": "unit octant",
+      "centroid_chord_error": 1.3435868287034857e-16,
+      "relative_moment_error": 3.8981718325193755e-17,
+      "relative_perimeter_error": 3.8981718325193755e-17
+    },
+    {
+      "label": "axis-aligned h=1e-90",
+      "centroid_chord_error": 3.5969409601242882e-106,
+      "relative_moment_error": 3.069705193609717e-17,
+      "relative_perimeter_error": 1.084594263210343e-16
+    },
+    {
+      "label": "long nearly antipodal edge",
+      "centroid_chord_error": 1.3975727837541894e-16,
+      "relative_moment_error": 4.979188280275384e-17,
+      "relative_perimeter_error": 8.012992782168197e-17
+    },
+    {
+      "label": "rotated asymmetric h=0.01",
+      "centroid_chord_error": 2.6392752488850145e-16,
+      "relative_moment_error": 2.5748915330453135e-16,
+      "relative_perimeter_error": 1.2962198300250572e-16
+    },
+    {
+      "label": "rotated asymmetric h=0.0001",
+      "centroid_chord_error": 8.239804608806367e-17,
+      "relative_moment_error": 1.5924602510034424e-16,
+      "relative_perimeter_error": 3.78789272687127e-18
+    },
+    {
+      "label": "rotated asymmetric h=0.000001",
+      "centroid_chord_error": 1.3787774874647832e-16,
+      "relative_moment_error": 9.63921989676622e-17,
+      "relative_perimeter_error": 1.8317408442158286e-16
+    },
+    {
+      "label": "rotated asymmetric h=0.000000001",
+      "centroid_chord_error": 9.078136680516535e-17,
+      "relative_moment_error": 1.2994574601951225e-16,
+      "relative_perimeter_error": 3.3557870090504282e-15
+    },
+    {
+      "label": "Triangle level=1 rank=0",
+      "centroid_chord_error": 1.1517680168550125e-16,
+      "relative_moment_error": 1.5096616320247377e-16,
+      "relative_perimeter_error": 7.94501521124237e-18
+    },
+    {
+      "label": "Triangle level=1 rank=320",
+      "centroid_chord_error": 1.1626848034389912e-16,
+      "relative_moment_error": 8.159117961656381e-17,
+      "relative_perimeter_error": 5.500902317031642e-17
+    },
+    {
+      "label": "Triangle level=1 rank=959",
+      "centroid_chord_error": 7.129705924725156e-17,
+      "relative_moment_error": 2.3202577200466613e-17,
+      "relative_perimeter_error": 2.3896376933847227e-17
+    },
+    {
+      "label": "Triangle level=4 rank=0",
+      "centroid_chord_error": 3.4603604865186964e-17,
+      "relative_moment_error": 1.7929075941817925e-16,
+      "relative_perimeter_error": 1.2265355733325828e-17
+    },
+    {
+      "label": "Triangle level=4 rank=20480",
+      "centroid_chord_error": 3.603004487499995e-17,
+      "relative_moment_error": 4.894623635029434e-17,
+      "relative_perimeter_error": 5.288407726322886e-17
+    },
+    {
+      "label": "Triangle level=4 rank=61439",
+      "centroid_chord_error": 1.671531932166366e-16,
+      "relative_moment_error": 1.3380537522169826e-16,
+      "relative_perimeter_error": 7.059343441935065e-17
+    },
+    {
+      "label": "Triangle level=30 rank=0",
+      "centroid_chord_error": 6.448504487077427e-17,
+      "relative_moment_error": 1.8545191198385754e-16,
+      "relative_perimeter_error": 3.430459030909836e-14
+    },
+    {
+      "label": "Triangle level=30 rank=92233720368547758080",
+      "centroid_chord_error": 7.958139748053346e-17,
+      "relative_moment_error": 7.80742234679537e-17,
+      "relative_perimeter_error": 3.627276660321995e-16
+    },
+    {
+      "label": "Triangle level=30 rank=276701161105643274239",
+      "centroid_chord_error": 8.856042464984642e-17,
+      "relative_moment_error": 1.464039531318689e-16,
+      "relative_perimeter_error": 5.133931716861662e-14
+    },
+    {
+      "label": "Hexagon level=1 rank=0",
+      "centroid_chord_error": 1.2129903399891347e-16,
+      "relative_moment_error": 2.0978993678894374e-17,
+      "relative_perimeter_error": 1.374065884947551e-16
+    },
+    {
+      "label": "Hexagon level=1 rank=120",
+      "centroid_chord_error": 4.186585981784724e-18,
+      "relative_moment_error": 8.105514964597011e-17,
+      "relative_perimeter_error": 5.770789043492022e-17
+    },
+    {
+      "label": "Hexagon level=1 rank=361",
+      "centroid_chord_error": 9.830797820907259e-17,
+      "relative_moment_error": 1.32204053825177e-16,
+      "relative_perimeter_error": 3.600213317465788e-19
+    },
+    {
+      "label": "Hexagon level=4 rank=0",
+      "centroid_chord_error": 1.2120709024223244e-16,
+      "relative_moment_error": 1.9748934564644982e-16,
+      "relative_perimeter_error": 8.591039913565793e-17
+    },
+    {
+      "label": "Hexagon level=4 rank=3240",
+      "centroid_chord_error": 8.573383813788883e-17,
+      "relative_moment_error": 1.2500430683695159e-16,
+      "relative_perimeter_error": 4.842173883984976e-17
+    },
+    {
+      "label": "Hexagon level=4 rank=9721",
+      "centroid_chord_error": 9.660181659413463e-17,
+      "relative_moment_error": 9.748355111576876e-17,
+      "relative_perimeter_error": 1.6406608887654402e-17
+    },
+    {
+      "label": "Hexagon level=30 rank=0",
+      "centroid_chord_error": 1.1539909450904039e-16,
+      "relative_moment_error": 1.2085466388317009e-17,
+      "relative_perimeter_error": 2.4252387231920605e-18
+    },
+    {
+      "label": "Hexagon level=30 rank=8235645283785960",
+      "centroid_chord_error": 3.8275448542482616e-17,
+      "relative_moment_error": 7.340073587490096e-17,
+      "relative_perimeter_error": 2.3401536936752125e-16
+    },
+    {
+      "label": "Hexagon level=30 rank=24706935851357881",
+      "centroid_chord_error": 1.3583098576078796e-16,
+      "relative_moment_error": 8.076291476110081e-17,
+      "relative_perimeter_error": 6.855226743057342e-17
+    },
+    {
+      "label": "Hexagon4 level=1 rank=0",
+      "centroid_chord_error": 1.2605656048254284e-16,
+      "relative_moment_error": 2.8498315090967966e-16,
+      "relative_perimeter_error": 4.802576266253105e-17
+    },
+    {
+      "label": "Hexagon4 level=1 rank=160",
+      "centroid_chord_error": 1.2679962851215965e-16,
+      "relative_moment_error": 1.7733170218816223e-16,
+      "relative_perimeter_error": 2.1711903673562656e-16
+    },
+    {
+      "label": "Hexagon4 level=1 rank=481",
+      "centroid_chord_error": 7.94945095167287e-17,
+      "relative_moment_error": 2.1786556056573262e-16,
+      "relative_perimeter_error": 1.6625153015002558e-16
+    },
+    {
+      "label": "Hexagon4 level=4 rank=0",
+      "centroid_chord_error": 1.1407953448272727e-16,
+      "relative_moment_error": 5.47172813749322e-17,
+      "relative_perimeter_error": 5.410011638207986e-17
+    },
+    {
+      "label": "Hexagon4 level=4 rank=10240",
+      "centroid_chord_error": 7.776931669126634e-17,
+      "relative_moment_error": 6.339670955440675e-17,
+      "relative_perimeter_error": 8.819061322657831e-17
+    },
+    {
+      "label": "Hexagon4 level=4 rank=30721",
+      "centroid_chord_error": 1.041886880876175e-16,
+      "relative_moment_error": 1.9310301264001693e-17,
+      "relative_perimeter_error": 3.293396140424972e-17
+    },
+    {
+      "label": "Hexagon4 level=28 rank=0",
+      "centroid_chord_error": 1.3056827721243026e-16,
+      "relative_moment_error": 1.2138355838466112e-16,
+      "relative_perimeter_error": 1.555872115106623e-14
+    },
+    {
+      "label": "Hexagon4 level=28 rank=2882303761517117440",
+      "centroid_chord_error": 2.9020174260371226e-17,
+      "relative_moment_error": 2.3537705155218917e-16,
+      "relative_perimeter_error": 1.4074844625161635e-17
+    },
+    {
+      "label": "Hexagon4 level=28 rank=8646911284551352321",
+      "centroid_chord_error": 1.9573018373114442e-16,
+      "relative_moment_error": 1.282385932432434e-16,
+      "relative_perimeter_error": 1.8581536303885966e-14
+    },
+    {
+      "label": "Hexagon7 level=1 rank=0",
+      "centroid_chord_error": 1.1878490451094505e-16,
+      "relative_moment_error": 3.6919336382456316e-17,
+      "relative_perimeter_error": 2.3093090345249762e-17
+    },
+    {
+      "label": "Hexagon7 level=1 rank=280",
+      "centroid_chord_error": 1.2556708034968419e-16,
+      "relative_moment_error": 6.36665983950188e-17,
+      "relative_perimeter_error": 1.4497951487939607e-16
+    },
+    {
+      "label": "Hexagon7 level=1 rank=841",
+      "centroid_chord_error": 1.0321448210013415e-16,
+      "relative_moment_error": 1.5017007775971482e-16,
+      "relative_perimeter_error": 6.725919861623711e-17
+    },
+    {
+      "label": "Hexagon7 level=4 rank=0",
+      "centroid_chord_error": 6.123074784031427e-17,
+      "relative_moment_error": 2.994969093320037e-17,
+      "relative_perimeter_error": 2.8345958926502575e-17
+    },
+    {
+      "label": "Hexagon7 level=4 rank=96040",
+      "centroid_chord_error": 4.921934397430407e-17,
+      "relative_moment_error": 1.8928670714261837e-16,
+      "relative_perimeter_error": 9.550669335081774e-18
+    },
+    {
+      "label": "Hexagon7 level=4 rank=288121",
+      "centroid_chord_error": 2.1951887348826653e-17,
+      "relative_moment_error": 6.409109459932901e-17,
+      "relative_perimeter_error": 5.951372009825923e-17
+    },
+    {
+      "label": "Hexagon7 level=19 rank=0",
+      "centroid_chord_error": 1.550434400983073e-16,
+      "relative_moment_error": 1.247738453961878e-16,
+      "relative_perimeter_error": 4.258432132683345e-16
+    },
+    {
+      "label": "Hexagon7 level=19 rank=455955807414925720",
+      "centroid_chord_error": 3.6706223174795364e-17,
+      "relative_moment_error": 2.2253488653002654e-16,
+      "relative_perimeter_error": 6.269723435869958e-16
+    },
+    {
+      "label": "Hexagon7 level=19 rank=1367867422244777161",
+      "centroid_chord_error": 7.030632295636159e-17,
+      "relative_moment_error": 2.1471854205260664e-16,
+      "relative_perimeter_error": 1.1111716006931435e-15
+    },
+    {
+      "label": "Hexagon13 level=1 rank=0",
+      "centroid_chord_error": 5.768533730021075e-17,
+      "relative_moment_error": 1.9496082934707104e-17,
+      "relative_perimeter_error": 4.245334489584128e-17
+    },
+    {
+      "label": "Hexagon13 level=1 rank=520",
+      "centroid_chord_error": 1.0106059567453634e-16,
+      "relative_moment_error": 1.5591909507108117e-16,
+      "relative_perimeter_error": 3.182853611827604e-17
+    },
+    {
+      "label": "Hexagon13 level=1 rank=1561",
+      "centroid_chord_error": 5.387202656754427e-17,
+      "relative_moment_error": 9.515840099770534e-17,
+      "relative_perimeter_error": 2.9475886235753605e-17
+    },
+    {
+      "label": "Hexagon13 level=4 rank=0",
+      "centroid_chord_error": 6.117722543928715e-17,
+      "relative_moment_error": 6.887080253727503e-17,
+      "relative_perimeter_error": 1.0499104085396463e-17
+    },
+    {
+      "label": "Hexagon13 level=4 rank=1142440",
+      "centroid_chord_error": 1.3847694445898592e-16,
+      "relative_moment_error": 9.93791318375666e-17,
+      "relative_perimeter_error": 8.487709675374032e-17
+    },
+    {
+      "label": "Hexagon13 level=4 rank=3427321",
+      "centroid_chord_error": 1.4961912295365247e-16,
+      "relative_moment_error": 1.4633963489064758e-16,
+      "relative_perimeter_error": 1.9558939718170574e-17
+    },
+    {
+      "label": "Hexagon13 level=15 rank=0",
+      "centroid_chord_error": 1.3712070315132685e-16,
+      "relative_moment_error": 1.9556604841165907e-16,
+      "relative_perimeter_error": 4.793641791438373e-15
+    },
+    {
+      "label": "Hexagon13 level=15 rank=2047435720563630280",
+      "centroid_chord_error": 1.0020098006782891e-16,
+      "relative_moment_error": 6.883089883733946e-17,
+      "relative_perimeter_error": 5.2097792095644085e-15
+    },
+    {
+      "label": "Hexagon13 level=15 rank=6142307161690890841",
+      "centroid_chord_error": 1.4360100662572244e-16,
+      "relative_moment_error": 9.158442122426123e-17,
+      "relative_perimeter_error": 7.27525364786516e-15
+    }
+  ],
+  "snapshot_sha256": "6f379fa015cba3eb4f7c9aa29a8584cac85a2bc0b313a14072af9767a4a463c2",
+  "maximum_centroid_chord_error": 2.6392752488850145e-16,
+  "maximum_relative_moment_error": 2.8498315090967966e-16,
+  "maximum_relative_perimeter_error": 5.133931716861662e-14
+}

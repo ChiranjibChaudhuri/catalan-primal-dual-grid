@@ -1,0 +1,26 @@
+{
+  "areaRatioStats": {
+    "cv": 0.05523347907670511,
+    "max": 1.0585777527159883,
+    "mean": 1.0,
+    "min": 0.8679647274387725,
+    "rmseFromIdeal": 0.0552334790767051,
+    "std": 0.05523347907670511
+  },
+  "checkedZones": "92",
+  "complete": true,
+  "coverageResidual_steradians": 0.0,
+  "coverageTolerance_steradians": 1.2566370614359173e-08,
+  "delaunayChecked": true,
+  "dggrs": "urn:samavati-mbd:1:8ffdaab2d9e0dc1a56e63f39ced906570ea42b60744af448f615f7b2d07cc811",
+  "hexagons": "80",
+  "level": 1,
+  "minimumDelaunayMargin": 0.49428535448502386,
+  "neighborLinks": "540",
+  "neighborReciprocityChecked": true,
+  "pentagons": "12",
+  "referenceArea_m2": 5544191540479.223,
+  "scope": "single-level numerical audit",
+  "totalArea_steradians": 12.566370614359172,
+  "triangles": "0"
+}

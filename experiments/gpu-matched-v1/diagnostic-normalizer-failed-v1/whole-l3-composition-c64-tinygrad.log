@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\gpu-matched-v1\diagnose_gradients.py", line 153, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\gpu-matched-v1\diagnose_gradients.py", line 143, in main
+    np.testing.assert_allclose(explicit,wanted,atol=2e-10,rtol=2e-10)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\AppData\Roaming\Python\Python313\site-packages\numpy\testing\_private\utils.py", line 1711, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         verbose=verbose, header=header, equal_nan=equal_nan,
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         strict=strict)
+                         ^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\AppData\Roaming\Python\Python313\site-packages\numpy\testing\_private\utils.py", line 919, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=2e-10, atol=2e-10
+
+Mismatched elements: 8157 / 8192 (99.6%)
+Max absolute difference among violations: 1.93313419e-06
+Max relative difference among violations: 9.41560018e-05
+ ACTUAL: array([[[ 1.151144e+01,  1.407878e+01, -6.616795e+00, ...,
+         -2.953534e-01,  4.687160e+00,  1.819975e+00],
+        [-9.047756e+00,  1.462850e+01, -2.638176e+00, ...,...
+ DESIRED: array([[[ 1.151144e+01,  1.407878e+01, -6.616795e+00, ...,
+         -2.953533e-01,  4.687160e+00,  1.819975e+00],
+        [-9.047757e+00,  1.462850e+01, -2.638176e+00, ...,...

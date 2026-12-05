@@ -1,0 +1,61 @@
+{
+  "format": {
+    "command": [
+      "cargo",
+      "fmt",
+      "--check"
+    ],
+    "exit_code": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  "clippy": {
+    "command": [
+      "cargo",
+      "clippy",
+      "--all-targets",
+      "--",
+      "-D",
+      "warnings"
+    ],
+    "exit_code": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  "release": {
+    "command": [
+      "cargo",
+      "test",
+      "--release",
+      "--all-targets",
+      "--",
+      "--include-ignored"
+    ],
+    "exit_code": 0,
+    "passed": 63,
+    "failed": 0
+  },
+  "doctests": {
+    "command": [
+      "cargo",
+      "test",
+      "--doc"
+    ],
+    "exit_code": 0,
+    "passed": 1,
+    "failed": 0
+  },
+  "mutations": {
+    "detected": 9,
+    "restored_suite_passed": true
+  },
+  "gis": {
+    "levels": 8,
+    "features": 2108,
+    "polygons": 2162,
+    "max_spherical_area_closure": 2.220446049250313e-16,
+    "max_geographic_gap_fraction": 1.9984014443252818e-15,
+    "max_geographic_overlap_fraction": 1.9088160407579976e-15
+  },
+  "verified_utc": "2026-10-27T21:54:58.469991+00:00"
+}

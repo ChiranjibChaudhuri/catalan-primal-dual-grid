@@ -1,0 +1,6 @@
+test_benchmark_validates_timed_replays_rather_than_fresh_runners (test_convolution.ConvolutionTests.test_benchmark_validates_timed_replays_rather_than_fresh_runners) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 4.229s
+
+OK

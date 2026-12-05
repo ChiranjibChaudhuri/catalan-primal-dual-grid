@@ -1,0 +1,2 @@
+{"aperture":4,"configuration_id":"5d5eddf278cd77f8b4a7a3465bc7861328b1790d28e8b1fc89db88f2f2219278","geometry":"Some(SliceDice)","kind":"configuration"}
+{"actual_mean_area_m2":66397503478.791824,"case":"whole","configuration":"5d5eddf278cd77f8b4a7a3465bc7861328b1790d28e8b1fc89db88f2f2219278","count":7682,"kind":"correctness","level":4,"pentagons":12,"sha256":"2df0a58fa43735b9b8f8b1ba0c00992e8e1218155488b4ee59fa448f0d6513a3"}

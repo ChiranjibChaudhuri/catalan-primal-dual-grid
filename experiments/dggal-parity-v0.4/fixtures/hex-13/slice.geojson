@@ -1,0 +1,412 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          121.717474411461,
+          -6.323067069935463e-15
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.0",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 12
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          127.20429118712798,
+          8.09346156935191
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.32",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 112
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          133.35800202266495,
+          16.70348798989147
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.33",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 212
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          138.15140683145435,
+          5.495826118843585
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.35",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 312
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          144.81216970541738,
+          13.945956872091323
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.36",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 412
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          115.69070285833584,
+          7.697472337341842
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.50",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 512
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          108.9594322248312,
+          15.869692238092528
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.51",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 612
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.49803319621711,
+          17.368591877116835
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.53",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 712
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          114.65857826930852,
+          25.96975216655185
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.54",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 812
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          112.55420716091345,
+          -3.325722029322735
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.68",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 912
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          102.63462883203324,
+          -6.803194628753366
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.69",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 1012
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          105.15885443476445,
+          5.093838690129796
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.71",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 1112
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          95.01705799281272,
+          1.7075327926238872
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.72",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 1212
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          122.05457518372262,
+          -9.775342114462704
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.86",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 1312
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          122.44040577932617,
+          -20.27780485285276
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.87",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 1412
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          111.51749518612782,
+          -14.104808020591488
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.89",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 1512
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          111.12459866313321,
+          -24.80465596165745
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.90",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 1612
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          131.08368337375543,
+          -2.690057196325414
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.104",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 1712
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          141.19841523342643,
+          -5.499535737420885
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.105",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 1812
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          132.26100909313644,
+          -13.850048337063486
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.107",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 1912
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          142.89256328585088,
+          -16.80856570229196
+        ],
+        "type": "Point"
+      },
+      "id": "mbd1.1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350.h13.1.108",
+      "mbd": {
+        "configuration": "1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+        "level": 1
+      },
+      "properties": {
+        "signal": 2012
+      },
+      "type": "Feature"
+    }
+  ],
+  "mbd": {
+    "dggrs": "urn:samavati-mbd:1:1754e3ccef26036e82b73fae04c0b5c34254e71c5ecb2bf51662d804f718d350",
+    "edgeSegments": 16,
+    "slice": {
+      "band": {
+        "coordinate": "b",
+        "grid": {
+          "cellsCount": 3,
+          "coordinates": [
+            "r",
+            "g",
+            "b"
+          ]
+        },
+        "index": 2
+      },
+      "time": {
+        "coordinate": 1,
+        "grid": {
+          "cellsCount": 2,
+          "coordinates": [
+            0,
+            1
+          ]
+        },
+        "index": 1
+      }
+    }
+  },
+  "type": "FeatureCollection"
+}

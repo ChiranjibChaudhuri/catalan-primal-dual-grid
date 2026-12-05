@@ -1,0 +1,11 @@
+test_all_hidden_sum_and_changing_compiled_replay (test_edge_messages.EdgeMessageTests.test_all_hidden_sum_and_changing_compiled_replay) ... ok
+test_masked_nonlinear_shared_message_gradients_match_finite_differences (test_edge_messages.EdgeMessageTests.test_masked_nonlinear_shared_message_gradients_match_finite_differences) ... ok
+test_public_compiled_api_accepts_masks_and_rejects_replaced_parameters (test_edge_messages.EdgeMessageTests.test_public_compiled_api_accepts_masks_and_rejects_replaced_parameters) ... ok
+test_assignment_scatter_and_all_feature_point_gradients (test_soft_assignment.SoftAssignmentTests.test_assignment_scatter_and_all_feature_point_gradients) ... ok
+test_candidate_validation_and_allocation_bounds (test_soft_assignment.SoftAssignmentTests.test_candidate_validation_and_allocation_bounds) ... ok
+test_hidden_nan_out_of_support_and_replay (test_soft_assignment.SoftAssignmentTests.test_hidden_nan_out_of_support_and_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 23.756s
+
+OK

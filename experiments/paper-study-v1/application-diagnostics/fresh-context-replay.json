@@ -1,0 +1,12 @@
+{
+  "sha256": "7611945279a06c5fade83ce2fd46af1f0148f2af2d884dc768df77d6357e1bfe",
+  "bytes": 1410,
+  "load_status": 0,
+  "free_device_bytes": 7545552896,
+  "total_device_bytes": 8589410304,
+  "jit_error_log": "",
+  "jit_info_log": "ptxas info    : 0 bytes gmem\nptxas info    : Compiling entry function 'r_8' for 'sm_86'\nptxas info    : Function properties for r_8\nptxas         .     0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads\nptxas info    : Used 14 registers, used 0 barriers, 368 bytes cmem[0]\nptxas info    : Compile time = 0.000 ms",
+  "actual": 0.5925330519676208,
+  "expected": 0.5925330519676208,
+  "exact_result": true
+}

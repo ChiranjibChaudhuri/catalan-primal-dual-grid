@@ -1,0 +1,30 @@
+FEE
+======================================================================
+ERROR: test_candidate_validation_and_allocation_bounds (test_soft_assignment.SoftAssignmentTests.test_candidate_validation_and_allocation_bounds)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_soft_assignment.py", line 77, in test_candidate_validation_and_allocation_bounds
+    from catalan_dggs_gpu.soft_assignment import FixedCandidateAssignment
+ModuleNotFoundError: No module named 'catalan_dggs_gpu.soft_assignment'
+
+======================================================================
+ERROR: test_hidden_nan_out_of_support_and_replay (test_soft_assignment.SoftAssignmentTests.test_hidden_nan_out_of_support_and_replay)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_soft_assignment.py", line 58, in test_hidden_nan_out_of_support_and_replay
+    from catalan_dggs_gpu.soft_assignment import FixedCandidateAssignment
+ModuleNotFoundError: No module named 'catalan_dggs_gpu.soft_assignment'
+
+======================================================================
+FAIL: test_assignment_scatter_and_all_feature_point_gradients (test_soft_assignment.SoftAssignmentTests.test_assignment_scatter_and_all_feature_point_gradients)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_soft_assignment.py", line 21, in test_assignment_scatter_and_all_feature_point_gradients
+    self.assertIsNotNone(importlib.util.find_spec('catalan_dggs_gpu.soft_assignment'),'fixed-support assignment implementation required')
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : fixed-support assignment implementation required
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.023s
+
+FAILED (failures=1, errors=2)

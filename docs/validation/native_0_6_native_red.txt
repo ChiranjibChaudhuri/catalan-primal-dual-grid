@@ -1,0 +1,155 @@
+   Compiling catalan-dggs v0.5.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+error[E0432]: unresolved import `catalan_dggs::native::HierarchyRelation`
+ --> tests\hierarchy_stencil.rs:4:22
+  |
+4 |     native::{Family, HierarchyRelation, Limits, NativeError, NativeGrid},
+  |                      ^^^^^^^^^^^^^^^^^ no `HierarchyRelation` in `native`
+
+error[E0599]: no method named `hierarchy_stencil` found for struct `NativeGrid` in the current scope
+  --> tests\hierarchy_stencil.rs:21:22
+   |
+21 |         let down = g.hierarchy_stencil(0, HierarchyRelation::Children, None).unwrap();
+   |                      ^^^^^^^^^^^^^^^^^
+   |
+help: there is a method `hex_stencil` with a similar name, but with different arguments
+  --> src\native\stencil.rs:14:5
+   |
+14 |     pub fn hex_stencil(&self, level: u8, outputs: Option<&[Zone]>) -> Result<HexStencil> {
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no method named `hierarchy_stencil` found for struct `NativeGrid` in the current scope
+  --> tests\hierarchy_stencil.rs:22:20
+   |
+22 |         let up = g.hierarchy_stencil(1, HierarchyRelation::Parents, None).unwrap();
+   |                    ^^^^^^^^^^^^^^^^^
+   |
+help: there is a method `hex_stencil` with a similar name, but with different arguments
+  --> src\native\stencil.rs:14:5
+   |
+14 |     pub fn hex_stencil(&self, level: u8, outputs: Option<&[Zone]>) -> Result<HexStencil> {
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no method named `hierarchy_stencil` found for struct `NativeGrid` in the current scope
+  --> tests\hierarchy_stencil.rs:60:26
+   |
+60 |             let full = g.hierarchy_stencil(level, relation, None).unwrap();
+   |                          ^^^^^^^^^^^^^^^^^
+   |
+help: there is a method `hex_stencil` with a similar name, but with different arguments
+  --> src\native\stencil.rs:14:5
+   |
+14 |     pub fn hex_stencil(&self, level: u8, outputs: Option<&[Zone]>) -> Result<HexStencil> {
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no method named `hierarchy_stencil` found for struct `NativeGrid` in the current scope
+  --> tests\hierarchy_stencil.rs:63:27
+   |
+63 |             let patch = g.hierarchy_stencil(level, relation, Some(&selection)).unwrap();
+   |                           ^^^^^^^^^^^^^^^^^
+   |
+help: there is a method `hex_stencil` with a similar name, but with different arguments
+  --> src\native\stencil.rs:14:5
+   |
+14 |     pub fn hex_stencil(&self, level: u8, outputs: Option<&[Zone]>) -> Result<HexStencil> {
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no method named `hierarchy_stencil` found for struct `NativeGrid` in the current scope
+  --> tests\hierarchy_stencil.rs:88:19
+   |
+88 |         let s = g.hierarchy_stencil(level,HierarchyRelation::Parents,Some(&[z])).unwrap();
+   |                   ^^^^^^^^^^^^^^^^^
+   |
+help: there is a method `hex_stencil` with a similar name, but with different arguments
+  --> src\native\stencil.rs:14:5
+   |
+14 |     pub fn hex_stencil(&self, level: u8, outputs: Option<&[Zone]>) -> Result<HexStencil> {
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no method named `hierarchy_stencil` found for struct `NativeGrid` in the current scope
+  --> tests\hierarchy_stencil.rs:91:19
+   |
+91 |         assert!(g.hierarchy_stencil(level,HierarchyRelation::Parents,None).is_err());
+   |                   ^^^^^^^^^^^^^^^^^
+   |
+help: there is a method `hex_stencil` with a similar name, but with different arguments
+  --> src\native\stencil.rs:14:5
+   |
+14 |     pub fn hex_stencil(&self, level: u8, outputs: Option<&[Zone]>) -> Result<HexStencil> {
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no method named `hierarchy_stencil` found for struct `NativeGrid` in the current scope
+  --> tests\hierarchy_stencil.rs:99:15
+   |
+99 |     assert!(g.hierarchy_stencil(0,HierarchyRelation::Parents,None).is_err());
+   |               ^^^^^^^^^^^^^^^^^
+   |
+help: there is a method `hex_stencil` with a similar name, but with different arguments
+  --> src\native\stencil.rs:14:5
+   |
+14 |     pub fn hex_stencil(&self, level: u8, outputs: Option<&[Zone]>) -> Result<HexStencil> {
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no method named `hierarchy_stencil` found for struct `NativeGrid` in the current scope
+   --> tests\hierarchy_stencil.rs:100:15
+    |
+100 |     assert!(g.hierarchy_stencil(g.max_level(),HierarchyRelation::Children,None).is_err());
+    |               ^^^^^^^^^^^^^^^^^
+    |
+help: there is a method `hex_stencil` with a similar name, but with different arguments
+   --> src\native\stencil.rs:14:5
+    |
+ 14 |     pub fn hex_stencil(&self, level: u8, outputs: Option<&[Zone]>) -> Result<HexStencil> {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no method named `hierarchy_stencil` found for struct `NativeGrid` in the current scope
+   --> tests\hierarchy_stencil.rs:101:15
+    |
+101 |     assert!(g.hierarchy_stencil(1,HierarchyRelation::Parents,Some(&[])).is_err());
+    |               ^^^^^^^^^^^^^^^^^
+    |
+help: there is a method `hex_stencil` with a similar name, but with different arguments
+   --> src\native\stencil.rs:14:5
+    |
+ 14 |     pub fn hex_stencil(&self, level: u8, outputs: Option<&[Zone]>) -> Result<HexStencil> {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no method named `hierarchy_stencil` found for struct `NativeGrid` in the current scope
+   --> tests\hierarchy_stencil.rs:102:15
+    |
+102 |     assert!(g.hierarchy_stencil(1,HierarchyRelation::Parents,Some(&[z,z])).is_err());
+    |               ^^^^^^^^^^^^^^^^^
+    |
+help: there is a method `hex_stencil` with a similar name, but with different arguments
+   --> src\native\stencil.rs:14:5
+    |
+ 14 |     pub fn hex_stencil(&self, level: u8, outputs: Option<&[Zone]>) -> Result<HexStencil> {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no method named `hierarchy_stencil` found for struct `NativeGrid` in the current scope
+   --> tests\hierarchy_stencil.rs:103:15
+    |
+103 |     assert!(g.hierarchy_stencil(0,HierarchyRelation::Children,Some(&[z])).is_err());
+    |               ^^^^^^^^^^^^^^^^^
+    |
+help: there is a method `hex_stencil` with a similar name, but with different arguments
+   --> src\native\stencil.rs:14:5
+    |
+ 14 |     pub fn hex_stencil(&self, level: u8, outputs: Option<&[Zone]>) -> Result<HexStencil> {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no method named `hierarchy_stencil` found for struct `NativeGrid` in the current scope
+   --> tests\hierarchy_stencil.rs:106:28
+    |
+106 |     assert!(matches!(small.hierarchy_stencil(0,HierarchyRelation::Children,None),Err(NativeError::ResourceLimit)));
+    |                            ^^^^^^^^^^^^^^^^^
+    |
+help: there is a method `hex_stencil` with a similar name, but with different arguments
+   --> src\native\stencil.rs:14:5
+    |
+ 14 |     pub fn hex_stencil(&self, level: u8, outputs: Option<&[Zone]>) -> Result<HexStencil> {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Some errors have detailed explanations: E0432, E0599.
+For more information about an error, try `rustc --explain E0432`.
+error: could not compile `catalan-dggs` (test "hierarchy_stencil") due to 13 previous errors
+warning: build failed, waiting for other jobs to finish...

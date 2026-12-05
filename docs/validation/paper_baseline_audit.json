@@ -1,0 +1,164 @@
+{
+  "source": {
+    "title": "Constructing Efficient Mesh-Based Global Grid Systems with Reduced Distortions",
+    "doi": "10.3390/ijgi13110373",
+    "main_pdf_pages": 29,
+    "pdf_sha256": "959ceba3217702a6786e89cd4af54451f739749a70b318570ce8b86372a2f051"
+  },
+  "area_cases": [
+    {
+      "initial_polyhedron": "I",
+      "inclusive_last_level": 5,
+      "cells": 27300,
+      "actual": {
+        "sample_std": 0.1326388189844142,
+        "min": 0.6266417402802271,
+        "max": 1.2063092354535894,
+        "rmse": 0.13263638967976865
+      },
+      "table2_printed": {
+        "sample_std": 0.13263882,
+        "min": 0.6266417,
+        "max": 1.20630924,
+        "rmse": 0.13263639
+      },
+      "max_absolute_difference": 4.028022715374391e-08,
+      "matches_printed_at_5e_8": true
+    },
+    {
+      "initial_polyhedron": "I",
+      "inclusive_last_level": 6,
+      "cells": 109220,
+      "actual": {
+        "sample_std": 0.1331846892145599,
+        "min": 0.6159868920772695,
+        "max": 1.2065025652491987,
+        "rmse": 0.13318407950482694
+      },
+      "table2_printed": {
+        "sample_std": 0.13263882,
+        "min": 0.6266417,
+        "max": 1.20630924,
+        "rmse": 0.13263639
+      },
+      "max_absolute_difference": 0.010654807922730436,
+      "matches_printed_at_5e_8": false
+    },
+    {
+      "initial_polyhedron": "P",
+      "inclusive_last_level": 5,
+      "cells": 81900,
+      "actual": {
+        "sample_std": 0.04720454757822701,
+        "min": 0.8473916254098325,
+        "max": 1.0653892915960783,
+        "rmse": 0.04720425939329617
+      },
+      "table2_printed": {
+        "sample_std": 0.04720455,
+        "min": 0.8473916,
+        "max": 1.06538929,
+        "rmse": 0.04720426
+      },
+      "max_absolute_difference": 2.5409832460354664e-08,
+      "matches_printed_at_5e_8": true
+    },
+    {
+      "initial_polyhedron": "P",
+      "inclusive_last_level": 6,
+      "cells": 327660,
+      "actual": {
+        "sample_std": 0.047404486991919535,
+        "min": 0.8420783057570809,
+        "max": 1.06544011628521,
+        "rmse": 0.04740441465394243
+      },
+      "table2_printed": {
+        "sample_std": 0.04720455,
+        "min": 0.8473916,
+        "max": 1.06538929,
+        "rmse": 0.04720426
+      },
+      "max_absolute_difference": 0.005313294242919153,
+      "matches_printed_at_5e_8": false
+    }
+  ],
+  "angle_cases": [
+    {
+      "initial_polyhedron": "I",
+      "sample_level": 5,
+      "actual": {
+        "mean": 0.06571111537755689,
+        "population_std": 0.047110507949205994,
+        "all_faces_sample_std": 0.04711165815021326,
+        "representative_face_sample_std": null,
+        "min": 0.0,
+        "max": 0.2179482994885627,
+        "rmse": 0.0808538845287893
+      },
+      "table1_printed": {
+        "mean": 0.0657528,
+        "sample_std": 0.0471647,
+        "max": 0.2236343,
+        "rmse": 0.080916
+      }
+    },
+    {
+      "initial_polyhedron": "I",
+      "sample_level": 6,
+      "actual": {
+        "mean": 0.0657527972757875,
+        "population_std": 0.04715900768876889,
+        "all_faces_sample_std": 0.04715929552714442,
+        "representative_face_sample_std": 0.04716476545787511,
+        "min": 0.0,
+        "max": 0.22363430607278537,
+        "rmse": 0.08091602039015619
+      },
+      "table1_printed": {
+        "mean": 0.0657528,
+        "sample_std": 0.0471647,
+        "max": 0.2236343,
+        "rmse": 0.080916
+      }
+    },
+    {
+      "initial_polyhedron": "P",
+      "sample_level": 5,
+      "actual": {
+        "mean": 0.02150464716737557,
+        "population_std": 0.016168892258006145,
+        "all_faces_sample_std": 0.016169023842394447,
+        "representative_face_sample_std": null,
+        "min": 3.384320950648267e-06,
+        "max": 0.07630419471319498,
+        "rmse": 0.026905072507694996
+      },
+      "table1_printed": {
+        "mean": 0.0215192,
+        "sample_std": 0.0161894,
+        "max": 0.0784088,
+        "rmse": 0.0269278
+      }
+    },
+    {
+      "initial_polyhedron": "P",
+      "sample_level": 6,
+      "actual": {
+        "mean": 0.02151925391026444,
+        "population_std": 0.016187437128339536,
+        "all_faces_sample_std": 0.01618747006186519,
+        "representative_face_sample_std": 0.016189413495739408,
+        "min": 3.384320950648267e-06,
+        "max": 0.07840887108383303,
+        "rmse": 0.026927892781247787
+      },
+      "table1_printed": {
+        "mean": 0.0215192,
+        "sample_std": 0.0161894,
+        "max": 0.0784088,
+        "rmse": 0.0269278
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "source_commit": "7b39b8c2131088859f466b3ca9a9cfcbdd6653f2",
+  "device": "CUDA",
+  "dtype": "float32",
+  "atol": 3e-05,
+  "rtol": 3e-05,
+  "learned_parameter_contract": "neighbor two tied matrices; child shared center/three-tap matrices and biases; parent shared slot projections; prefix none",
+  "cases": {
+    "neighbor_visible": {
+      "y": 3.91155481338501e-08,
+      "dx": 4.470348358154297e-08,
+      "dw": 2.980232238769531e-07
+    },
+    "neighbor_hidden_nan": {
+      "y": 5.960464477539063e-08,
+      "dx": 2.980232238769531e-07,
+      "dw": 9.5367431640625e-07
+    },
+    "neighbor_all_hidden": {
+      "y": 0.0,
+      "dx": 0.0,
+      "dw": 0.0
+    },
+    "neighbor_slot_hidden": {
+      "y": 2.9802322387695312e-08,
+      "dx": 1.1920928955078125e-07,
+      "dw": 2.980232238769531e-07
+    },
+    "child_visible": {
+      "y": 8.940696716308594e-08,
+      "dx": 4.470348358154297e-08,
+      "dcenter_weight": 1.1920928955078125e-07,
+      "dcenter_bias": 2.384185791015625e-07,
+      "dside_weight": 1.564621925354004e-07,
+      "dside_bias": 9.5367431640625e-07
+    },
+    "child_hidden_nan": {
+      "y": 5.960464477539063e-08,
+      "dx": 1.1920928955078125e-07,
+      "dcenter_weight": 1.4901161193847656e-08,
+      "dcenter_bias": 1.1920928955078125e-07,
+      "dside_weight": 4.76837158203125e-07,
+      "dside_bias": 9.5367431640625e-07
+    },
+    "child_all_hidden": {
+      "y": 1.1920928955078125e-07,
+      "dx": 0.0,
+      "dcenter_weight": 0.0,
+      "dcenter_bias": 2.384185791015625e-07,
+      "dside_weight": 0.0,
+      "dside_bias": 4.76837158203125e-07
+    },
+    "child_slot_hidden": {
+      "y": 2.384185791015625e-07,
+      "dx": 5.960464477539063e-08,
+      "dcenter_weight": 2.9802322387695312e-08,
+      "dcenter_bias": 1.1920928955078125e-07,
+      "dside_weight": 4.76837158203125e-07,
+      "dside_bias": 1.9073486328125e-06
+    },
+    "parent_visible": {
+      "y": 5.960464477539063e-08,
+      "dx": 1.7881393432617188e-07,
+      "dw": 4.76837158203125e-07
+    },
+    "parent_hidden_nan": {
+      "y": 1.1920928955078125e-07,
+      "dx": 1.1920928955078125e-07,
+      "dw": 7.152557373046875e-07
+    },
+    "parent_all_hidden": {
+      "y": 0.0,
+      "dx": 0.0,
+      "dw": 0.0
+    },
+    "parent_slot_hidden": {
+      "y": 5.960464477539063e-08,
+      "dx": 1.1920928955078125e-07,
+      "dw": 4.76837158203125e-07
+    },
+    "prefix_visible": {
+      "y": 2.384185791015625e-07,
+      "dx": 4.76837158203125e-07
+    },
+    "prefix_hidden_nan": {
+      "y": 1.1920928955078125e-07,
+      "dx": 1.1920928955078125e-07
+    },
+    "prefix_all_hidden": {
+      "y": 0.0,
+      "dx": 0.0
+    },
+    "prefix_slot_hidden": {
+      "y": 1.7881393432617188e-07,
+      "dx": 2.384185791015625e-07
+    }
+  },
+  "performance": "correctness only; no timing claims"
+}

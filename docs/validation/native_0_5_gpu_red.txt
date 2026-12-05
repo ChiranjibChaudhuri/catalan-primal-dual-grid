@@ -1,0 +1,287 @@
+test_autotune_selects_measured_correct_strategy (test_convolution.ConvolutionTests.test_autotune_selects_measured_correct_strategy) ... ERROR
+test_directional_mode_has_explicit_local_slot_semantics (test_convolution.ConvolutionTests.test_directional_mode_has_explicit_local_slot_semantics) ... ERROR
+test_forward_matches_independent_oracle_for_modes_precisions_and_batches (test_convolution.ConvolutionTests.test_forward_matches_independent_oracle_for_modes_precisions_and_batches) ... 
+  test_forward_matches_independent_oracle_for_modes_precisions_and_batches (test_convolution.ConvolutionTests.test_forward_matches_independent_oracle_for_modes_precisions_and_batches) (mode='isotropic', dtype='float32', depthwise=False) ... ERROR
+  test_forward_matches_independent_oracle_for_modes_precisions_and_batches (test_convolution.ConvolutionTests.test_forward_matches_independent_oracle_for_modes_precisions_and_batches) (mode='isotropic', dtype='float32', depthwise=True) ... ERROR
+  test_forward_matches_independent_oracle_for_modes_precisions_and_batches (test_convolution.ConvolutionTests.test_forward_matches_independent_oracle_for_modes_precisions_and_batches) (mode='isotropic', dtype='float16', depthwise=False) ... ERROR
+  test_forward_matches_independent_oracle_for_modes_precisions_and_batches (test_convolution.ConvolutionTests.test_forward_matches_independent_oracle_for_modes_precisions_and_batches) (mode='isotropic', dtype='float16', depthwise=True) ... ERROR
+  test_forward_matches_independent_oracle_for_modes_precisions_and_batches (test_convolution.ConvolutionTests.test_forward_matches_independent_oracle_for_modes_precisions_and_batches) (mode='directional', dtype='float32', depthwise=False) ... ERROR
+  test_forward_matches_independent_oracle_for_modes_precisions_and_batches (test_convolution.ConvolutionTests.test_forward_matches_independent_oracle_for_modes_precisions_and_batches) (mode='directional', dtype='float32', depthwise=True) ... ERROR
+  test_forward_matches_independent_oracle_for_modes_precisions_and_batches (test_convolution.ConvolutionTests.test_forward_matches_independent_oracle_for_modes_precisions_and_batches) (mode='directional', dtype='float16', depthwise=False) ... ERROR
+  test_forward_matches_independent_oracle_for_modes_precisions_and_batches (test_convolution.ConvolutionTests.test_forward_matches_independent_oracle_for_modes_precisions_and_batches) (mode='directional', dtype='float16', depthwise=True) ... ERROR
+test_input_weight_and_bias_gradients_match_independent_scatter_oracle (test_convolution.ConvolutionTests.test_input_weight_and_bias_gradients_match_independent_scatter_oracle) ... 
+  test_input_weight_and_bias_gradients_match_independent_scatter_oracle (test_convolution.ConvolutionTests.test_input_weight_and_bias_gradients_match_independent_scatter_oracle) (mode='isotropic', depthwise=False) ... ERROR
+  test_input_weight_and_bias_gradients_match_independent_scatter_oracle (test_convolution.ConvolutionTests.test_input_weight_and_bias_gradients_match_independent_scatter_oracle) (mode='isotropic', depthwise=True) ... ERROR
+  test_input_weight_and_bias_gradients_match_independent_scatter_oracle (test_convolution.ConvolutionTests.test_input_weight_and_bias_gradients_match_independent_scatter_oracle) (mode='directional', depthwise=False) ... ERROR
+  test_input_weight_and_bias_gradients_match_independent_scatter_oracle (test_convolution.ConvolutionTests.test_input_weight_and_bias_gradients_match_independent_scatter_oracle) (mode='directional', depthwise=True) ... ERROR
+test_invalid_shapes_types_devices_modes_and_channels_are_rejected (test_convolution.ConvolutionTests.test_invalid_shapes_types_devices_modes_and_channels_are_rejected) ... ERROR
+test_isotropic_constants_and_neighbor_permutations_treat_pentagons_consistently (test_convolution.ConvolutionTests.test_isotropic_constants_and_neighbor_permutations_treat_pentagons_consistently) ... ERROR
+test_jit_replay_uses_changed_inputs_and_fixed_shape_contract (test_convolution.ConvolutionTests.test_jit_replay_uses_changed_inputs_and_fixed_shape_contract) ... ERROR
+test_patch_outputs_match_corresponding_whole_level_outputs (test_convolution.ConvolutionTests.test_patch_outputs_match_corresponding_whole_level_outputs) ... ERROR
+test_pentagon_padding_does_not_leak_unused_nan (test_convolution.ConvolutionTests.test_pentagon_padding_does_not_leak_unused_nan) ... ERROR
+test_training_step_reduces_loss_using_normal_tinygrad_optimizer (test_convolution.ConvolutionTests.test_training_step_reduces_loss_using_normal_tinygrad_optimizer) ... ERROR
+
+======================================================================
+ERROR: test_autotune_selects_measured_correct_strategy (test_convolution.ConvolutionTests.test_autotune_selects_measured_correct_strategy)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 156, in test_autotune_selects_measured_correct_strategy
+    layer = self.layer()
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+                                                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 4, in __init__
+    raise NotImplementedError("GPU hex convolution not implemented")
+NotImplementedError: GPU hex convolution not implemented
+
+======================================================================
+ERROR: test_directional_mode_has_explicit_local_slot_semantics (test_convolution.ConvolutionTests.test_directional_mode_has_explicit_local_slot_semantics)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 75, in test_directional_mode_has_explicit_local_slot_semantics
+    first = self.layer(mode="directional")
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+                                                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 4, in __init__
+    raise NotImplementedError("GPU hex convolution not implemented")
+NotImplementedError: GPU hex convolution not implemented
+
+======================================================================
+ERROR: test_forward_matches_independent_oracle_for_modes_precisions_and_batches (test_convolution.ConvolutionTests.test_forward_matches_independent_oracle_for_modes_precisions_and_batches) (mode='isotropic', dtype='float32', depthwise=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 48, in test_forward_matches_independent_oracle_for_modes_precisions_and_batches
+    layer = self.layer(mode=mode,depthwise=depthwise,dtype=dtype)
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+                                                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 4, in __init__
+    raise NotImplementedError("GPU hex convolution not implemented")
+NotImplementedError: GPU hex convolution not implemented
+
+======================================================================
+ERROR: test_forward_matches_independent_oracle_for_modes_precisions_and_batches (test_convolution.ConvolutionTests.test_forward_matches_independent_oracle_for_modes_precisions_and_batches) (mode='isotropic', dtype='float32', depthwise=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 48, in test_forward_matches_independent_oracle_for_modes_precisions_and_batches
+    layer = self.layer(mode=mode,depthwise=depthwise,dtype=dtype)
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 9, in __init__
+    raise NotImplementedError("GPU hex depthwise convolution not implemented")
+NotImplementedError: GPU hex depthwise convolution not implemented
+
+======================================================================
+ERROR: test_forward_matches_independent_oracle_for_modes_precisions_and_batches (test_convolution.ConvolutionTests.test_forward_matches_independent_oracle_for_modes_precisions_and_batches) (mode='isotropic', dtype='float16', depthwise=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 48, in test_forward_matches_independent_oracle_for_modes_precisions_and_batches
+    layer = self.layer(mode=mode,depthwise=depthwise,dtype=dtype)
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+                                                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 4, in __init__
+    raise NotImplementedError("GPU hex convolution not implemented")
+NotImplementedError: GPU hex convolution not implemented
+
+======================================================================
+ERROR: test_forward_matches_independent_oracle_for_modes_precisions_and_batches (test_convolution.ConvolutionTests.test_forward_matches_independent_oracle_for_modes_precisions_and_batches) (mode='isotropic', dtype='float16', depthwise=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 48, in test_forward_matches_independent_oracle_for_modes_precisions_and_batches
+    layer = self.layer(mode=mode,depthwise=depthwise,dtype=dtype)
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 9, in __init__
+    raise NotImplementedError("GPU hex depthwise convolution not implemented")
+NotImplementedError: GPU hex depthwise convolution not implemented
+
+======================================================================
+ERROR: test_forward_matches_independent_oracle_for_modes_precisions_and_batches (test_convolution.ConvolutionTests.test_forward_matches_independent_oracle_for_modes_precisions_and_batches) (mode='directional', dtype='float32', depthwise=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 48, in test_forward_matches_independent_oracle_for_modes_precisions_and_batches
+    layer = self.layer(mode=mode,depthwise=depthwise,dtype=dtype)
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+                                                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 4, in __init__
+    raise NotImplementedError("GPU hex convolution not implemented")
+NotImplementedError: GPU hex convolution not implemented
+
+======================================================================
+ERROR: test_forward_matches_independent_oracle_for_modes_precisions_and_batches (test_convolution.ConvolutionTests.test_forward_matches_independent_oracle_for_modes_precisions_and_batches) (mode='directional', dtype='float32', depthwise=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 48, in test_forward_matches_independent_oracle_for_modes_precisions_and_batches
+    layer = self.layer(mode=mode,depthwise=depthwise,dtype=dtype)
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 9, in __init__
+    raise NotImplementedError("GPU hex depthwise convolution not implemented")
+NotImplementedError: GPU hex depthwise convolution not implemented
+
+======================================================================
+ERROR: test_forward_matches_independent_oracle_for_modes_precisions_and_batches (test_convolution.ConvolutionTests.test_forward_matches_independent_oracle_for_modes_precisions_and_batches) (mode='directional', dtype='float16', depthwise=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 48, in test_forward_matches_independent_oracle_for_modes_precisions_and_batches
+    layer = self.layer(mode=mode,depthwise=depthwise,dtype=dtype)
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+                                                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 4, in __init__
+    raise NotImplementedError("GPU hex convolution not implemented")
+NotImplementedError: GPU hex convolution not implemented
+
+======================================================================
+ERROR: test_forward_matches_independent_oracle_for_modes_precisions_and_batches (test_convolution.ConvolutionTests.test_forward_matches_independent_oracle_for_modes_precisions_and_batches) (mode='directional', dtype='float16', depthwise=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 48, in test_forward_matches_independent_oracle_for_modes_precisions_and_batches
+    layer = self.layer(mode=mode,depthwise=depthwise,dtype=dtype)
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 9, in __init__
+    raise NotImplementedError("GPU hex depthwise convolution not implemented")
+NotImplementedError: GPU hex depthwise convolution not implemented
+
+======================================================================
+ERROR: test_input_weight_and_bias_gradients_match_independent_scatter_oracle (test_convolution.ConvolutionTests.test_input_weight_and_bias_gradients_match_independent_scatter_oracle) (mode='isotropic', depthwise=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 111, in test_input_weight_and_bias_gradients_match_independent_scatter_oracle
+    layer = self.layer(mode=mode,depthwise=depthwise,stencil=s)
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+                                                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 4, in __init__
+    raise NotImplementedError("GPU hex convolution not implemented")
+NotImplementedError: GPU hex convolution not implemented
+
+======================================================================
+ERROR: test_input_weight_and_bias_gradients_match_independent_scatter_oracle (test_convolution.ConvolutionTests.test_input_weight_and_bias_gradients_match_independent_scatter_oracle) (mode='isotropic', depthwise=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 111, in test_input_weight_and_bias_gradients_match_independent_scatter_oracle
+    layer = self.layer(mode=mode,depthwise=depthwise,stencil=s)
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 9, in __init__
+    raise NotImplementedError("GPU hex depthwise convolution not implemented")
+NotImplementedError: GPU hex depthwise convolution not implemented
+
+======================================================================
+ERROR: test_input_weight_and_bias_gradients_match_independent_scatter_oracle (test_convolution.ConvolutionTests.test_input_weight_and_bias_gradients_match_independent_scatter_oracle) (mode='directional', depthwise=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 111, in test_input_weight_and_bias_gradients_match_independent_scatter_oracle
+    layer = self.layer(mode=mode,depthwise=depthwise,stencil=s)
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+                                                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 4, in __init__
+    raise NotImplementedError("GPU hex convolution not implemented")
+NotImplementedError: GPU hex convolution not implemented
+
+======================================================================
+ERROR: test_input_weight_and_bias_gradients_match_independent_scatter_oracle (test_convolution.ConvolutionTests.test_input_weight_and_bias_gradients_match_independent_scatter_oracle) (mode='directional', depthwise=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 111, in test_input_weight_and_bias_gradients_match_independent_scatter_oracle
+    layer = self.layer(mode=mode,depthwise=depthwise,stencil=s)
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 9, in __init__
+    raise NotImplementedError("GPU hex depthwise convolution not implemented")
+NotImplementedError: GPU hex depthwise convolution not implemented
+
+======================================================================
+ERROR: test_invalid_shapes_types_devices_modes_and_channels_are_rejected (test_convolution.ConvolutionTests.test_invalid_shapes_types_devices_modes_and_channels_are_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 167, in test_invalid_shapes_types_devices_modes_and_channels_are_rejected
+    layer = self.layer()
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+                                                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 4, in __init__
+    raise NotImplementedError("GPU hex convolution not implemented")
+NotImplementedError: GPU hex convolution not implemented
+
+======================================================================
+ERROR: test_isotropic_constants_and_neighbor_permutations_treat_pentagons_consistently (test_convolution.ConvolutionTests.test_isotropic_constants_and_neighbor_permutations_treat_pentagons_consistently)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 58, in test_isotropic_constants_and_neighbor_permutations_treat_pentagons_consistently
+    layer = self.layer()
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+                                                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 4, in __init__
+    raise NotImplementedError("GPU hex convolution not implemented")
+NotImplementedError: GPU hex convolution not implemented
+
+======================================================================
+ERROR: test_jit_replay_uses_changed_inputs_and_fixed_shape_contract (test_convolution.ConvolutionTests.test_jit_replay_uses_changed_inputs_and_fixed_shape_contract)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 145, in test_jit_replay_uses_changed_inputs_and_fixed_shape_contract
+    layer = self.layer(mode="directional")
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+                                                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 4, in __init__
+    raise NotImplementedError("GPU hex convolution not implemented")
+NotImplementedError: GPU hex convolution not implemented
+
+======================================================================
+ERROR: test_patch_outputs_match_corresponding_whole_level_outputs (test_convolution.ConvolutionTests.test_patch_outputs_match_corresponding_whole_level_outputs)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 98, in test_patch_outputs_match_corresponding_whole_level_outputs
+    full_layer = self.layer(mode=mode)
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+                                                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 4, in __init__
+    raise NotImplementedError("GPU hex convolution not implemented")
+NotImplementedError: GPU hex convolution not implemented
+
+======================================================================
+ERROR: test_pentagon_padding_does_not_leak_unused_nan (test_convolution.ConvolutionTests.test_pentagon_padding_does_not_leak_unused_nan)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 89, in test_pentagon_padding_does_not_leak_unused_nan
+    layer = self.layer(mode=mode,depthwise=depthwise,stencil=stencil)
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+                                                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 4, in __init__
+    raise NotImplementedError("GPU hex convolution not implemented")
+NotImplementedError: GPU hex convolution not implemented
+
+======================================================================
+ERROR: test_training_step_reduces_loss_using_normal_tinygrad_optimizer (test_convolution.ConvolutionTests.test_training_step_reduces_loss_using_normal_tinygrad_optimizer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 134, in test_training_step_reduces_loss_using_normal_tinygrad_optimizer
+    layer = self.layer()
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 41, in layer
+    return cls(s,3,mode=mode,dtype=dtype) if depthwise else cls(s,3,5,mode=mode,dtype=dtype)
+                                                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\conv.py", line 4, in __init__
+    raise NotImplementedError("GPU hex convolution not implemented")
+NotImplementedError: GPU hex convolution not implemented
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.073s
+
+FAILED (errors=20)

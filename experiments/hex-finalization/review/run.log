@@ -1,0 +1,43 @@
+    Updating crates.io index
+     Locking 26 packages to latest Rust 1.98.0 compatible versions
+      Adding generic-array v0.14.7 (available: v0.14.9)
+      Adding thiserror v2.0.12 (available: v2.0.21)
+      Adding thiserror-impl v2.0.12 (available: v2.0.21)
+   Compiling version_check v0.9.5
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling typenum v1.20.1
+   Compiling zmij v1.0.23
+   Compiling serde_core v1.0.229
+   Compiling serde_json v1.0.154
+   Compiling thiserror v2.0.12
+   Compiling itoa v1.0.18
+   Compiling memchr v2.8.3
+   Compiling cfg-if v1.0.5
+   Compiling cpufeatures v0.2.17
+   Compiling glam v0.32.1
+   Compiling generic-array v0.14.7
+   Compiling syn v2.0.119
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling digest v0.10.7
+   Compiling sha2 v0.10.9
+   Compiling thiserror-impl v2.0.12
+   Compiling catalan-dggs v0.2.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+   Compiling hex-independent-release-review v0.1.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\hex-finalization\review)
+    Finished `release` profile [optimized] target(s) in 24.84s
+     Running `experiments\hex-finalization\review\target\release\hex-independent-release-review.exe`
+PASS k=0 a=Three max=30 elapsed=393.0932ms
+PASS k=0 a=Four max=29 elapsed=1.5299532s
+PASS k=0 a=Seven max=20 elapsed=1.6195949s
+PASS k=0 a=Thirteen max=15 elapsed=1.6876073s
+PASS k=1 a=Three max=30 elapsed=1.9987799s
+PASS k=1 a=Four max=28 elapsed=2.978587s
+PASS k=1 a=Seven max=19 elapsed=3.0705002s
+PASS k=1 a=Thirteen max=15 elapsed=3.1384995s
+PASS k=4 a=Three max=30 elapsed=3.5718655s
+PASS k=4 a=Four max=25 elapsed=4.4606432s
+PASS k=4 a=Seven max=17 elapsed=4.5886495s
+PASS k=4 a=Thirteen max=13 elapsed=4.7084273s
+PASS 4800 random upper-domain center/area/lookup cases in 4.7157793s

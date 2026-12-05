@@ -1,0 +1,13 @@
+
+compiling:   0%|                                          | 0/4 [00:00<?, ?it/s]
+compiling r_16_8                                  :  25%|\u258e| 1/4 [00:00<00:02,  1.09it/s]
+compiling r_1367_16_8_2_6                         :  50%|\u258c| 2/4 [00:00<00:00,  2.06it/s]
+compiling E_9569_16_2_4                           :  75%|\u258a| 3/4 [00:01<00:00,  2.99it/s]
+compiling r_21889_2_4_7_5468_4                    : 100%|\u2588| 4/4 [00:01<00:00,  3.50it/s]
+compiling r_21889_2_4_7_5468_4                    : 100%|\u2588| 4/4 [00:01<00:00,  3.50it/s]
+scheduled     4 kernels in   217.65 ms | CACHE MISS 9b34a703 |    1159 uops in cache | C:\ProgramData\anaconda3\Lib\contextlib.py:85
+*** CUDA       1 E_9569_16_2_4                                  arg  4 mem   0.01 GB tm     79.62us/     0.08ms (     31 GFLOPS   80|133    GB/s)
+*** CUDA       2 r_16_8                                         arg  2 mem   0.01 GB tm     43.01us/     0.12ms (      0 GFLOPS    0|0      GB/s)
+*** CUDA       3 r_1367_16_8_2_6                                arg  3 mem   0.01 GB tm     97.28us/     0.22ms (     13 GFLOPS   66|72     GB/s)
+*** CUDA       4 r_21889_2_4_7_5468_4                           arg  7 mem   0.01 GB tm     63.69ms/    63.91ms (     15 GFLOPS    0|60     GB/s)
+COUNTERS 972043968 15858384 4

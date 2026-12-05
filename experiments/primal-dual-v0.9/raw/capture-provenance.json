@@ -1,0 +1,32 @@
+{
+  "schema": "primal-dual-native-capture-v1",
+  "started_utc": "2026-10-30T19:32:33.345852+00:00",
+  "finished_utc": "2026-10-30T19:33:31.332232+00:00",
+  "command": [
+    "cargo",
+    "run",
+    "--locked",
+    "--release",
+    "--manifest-path",
+    "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\primal-dual-v0.9\\Cargo.toml",
+    "--target-dir",
+    "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\primal-reference-check",
+    "--",
+    "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\primal-dual-v0.9\\raw"
+  ],
+  "source_sha256": {
+    "src/analytic_base.rs": "4f9cdbc9ca7658a75eae35cd13ca1484450c191d49b8177f4e829a82d9035823",
+    "src/hex_a3.rs": "e89511506e357a7b636d10c933e39ff0e97a8906ffee0487fdcdb5af42aa9415",
+    "src/hex_geometry.rs": "4a5fd458ddd64f60eec761c85bbe1701ad7edb649248de61952df4f74686c00b",
+    "src/hex_slice_dice.rs": "d19bc760ba02f696ead63e8b1dfe40476210f24a76e18a230bdfa76f2aca257f",
+    "src/hex_metric.rs": "c099392a6b6cfcd646ace7a9e085e05f2901aca822e2d66e0940c08d0697745d",
+    "src/mesh.rs": "5856e06014739f24458b3626bc759932b28bd808ee6c8fa6cde7e7a2488c2cc2",
+    "src/polyhedra.rs": "b14fbe217300fa59fc495395a37cbba580a340f0bd624af24c3975101940e798",
+    "experiments/primal-dual-v0.9/src/main.rs": "ac9be700b2a0687587946017e1ff1baa5c48d4d84ae62c643871dc49b0aa8462",
+    "experiments/primal-dual-v0.9/Cargo.toml": "6bebf6f155713b24eeeff7ae20b07c6cfae8f311430c0d348617cc7fac3244f7",
+    "experiments/primal-dual-v0.9/Cargo.lock": "6f4b43115bac54972bc553c55401f8c68afe99b8ae50d845f108de60b89fbc50",
+    "experiments/primal-dual-v0.9/capture.py": "64db24a96b7b6db09174aafdf39449e9f7ad642405dda86093f3b4d94eb9dcca"
+  },
+  "source_unchanged_during_capture": true,
+  "rustc": "rustc 1.98.0 (88d9e12ae 2026-08-18)"
+}

@@ -1,0 +1,298 @@
+{
+  "environment": {
+    "utc": "2026-10-30T21:36:04.315086+00:00",
+    "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+    "executable": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.3.5",
+    "torch": "2.10.0+cu128",
+    "cpu_affinity_policy": "not explicitly bound; inherited operating-system affinity",
+    "gpu_clock_policy": "not locked; nvidia-smi snapshots retained for each operator",
+    "tinygrad": "0.14.0",
+    "source_sha256": {
+      "experiments/gpu-matched-v1/benchmark.py": "a1f4f16b9f94bff1353386118785defc9266c0edf7fc003a3d3ef4680b7aad7c",
+      "experiments/gpu-matched-v1/torch_reference.py": "acbcb0e80b7cbe3cdc363c539043bb69fbc44c44e661b4d8be0e6726c82354e6",
+      "experiments/gpu-matched-v1/PROTOCOL.md": "f80c574d35ede81fd6f86ad5be533e05afe551d72bf667e0b8de4d56e699c514",
+      "gpu/catalan_dggs_gpu/model_ops.py": "4b79d85387e6edc3ed89ae4b318e3e9f22e67443612829665c991f99eb276d64",
+      "gpu/catalan_dggs_gpu/operators.py": "cb42b9e555d0413e0079b109ab4f85ead7d65368ebb45971703d4e2ea1d0bd4b",
+      "gpu/catalan_dggs_gpu/physics.py": "651cf51b154fdfa0fcae0078a406f291792c53c6b5f83a8cdf0997443f55fa8c",
+      "gpu/catalan_dggs_gpu/provider.py": "1ef906268930d6671abe060925fe9f68417d93ee43fb4714e5dce98da25aa534",
+      "gpu/catalan_dggs_gpu/topology.py": "6f43607566c8a613f378b2e7bbd24792618c6f3ac2d06f10c45b69f205ec4381"
+    }
+  },
+  "engine": "tinygrad",
+  "case": "whole-l4",
+  "op": "mean",
+  "channels": 16,
+  "session": 2,
+  "fixture_sha256": "5ec2295210d3842314c0e31ab3b62bb24ed80169a82f3c7be96ad1a7b6bd6c10",
+  "topology": {
+    "configuration": "5d5eddf278cd77f8b4a7a3465bc7861328b1790d28e8b1fc89db88f2f2219278",
+    "fine_level": 4,
+    "coarse_level": 3,
+    "output_cells": 7682,
+    "input_cells": 7682,
+    "coarse_cells": 1922,
+    "halo_cells": 0,
+    "provider_sha256": "c5dbde8913aa446530f9399d43236f5f8581f58c4e7475c0abeb307aecc852ca",
+    "metric_sha256": "401b4d83ada3bbf566bafd95dacdcca07fd70b9a77dbb81f3a1c6df04d452c7f"
+  },
+  "scopes": {
+    "forward": "forward only",
+    "vjp": "forward plus VJP for x and all learned parameters",
+    "update": "SGD parameter update only with matched precomputed gradients, lr=1e-4"
+  },
+  "hardware_before": {
+    "status": {
+      "returncode": 0,
+      "stdout": "NVIDIA RTX A2000 8GB Laptop GPU, 573.57, P0, 1177 MHz, 5500 MHz, 12.72 W, [N/A], 8192 MiB",
+      "stderr": ""
+    },
+    "processes": {
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  },
+  "host_bytes": {
+    "features": 491648,
+    "visibility": 7682,
+    "upstream": 491648,
+    "learned_parameters": 0,
+    "provider_cache": 6315938,
+    "metric_cache": 409176,
+    "note": "host array/storage bytes; not a device peak allocation estimate"
+  },
+  "halo_host_gather_ns": [
+    1282100,
+    1103000,
+    961200
+  ],
+  "capture_scope": "first three TinyJit calls, including tracing, compilation, capture and execution; not pure compiler time",
+  "upload_seconds": 1.3390979000832886,
+  "checks_before_timing": {
+    "case0": [
+      {
+        "max_absolute": 2.384185791015625e-07,
+        "max_scaled": 0.003956042230129242
+      },
+      {
+        "max_absolute": 3.5762786865234375e-07,
+        "max_scaled": 0.005499593913555145
+      }
+    ],
+    "case1": [
+      {
+        "max_absolute": 2.384185791015625e-07,
+        "max_scaled": 0.003555278293788433
+      },
+      {
+        "max_absolute": 2.384185791015625e-07,
+        "max_scaled": 0.004182337783277035
+      }
+    ],
+    "case2": [
+      {
+        "max_absolute": 0.0,
+        "max_scaled": 0.0
+      },
+      {
+        "max_absolute": 0.0,
+        "max_scaled": 0.0
+      }
+    ]
+  },
+  "capture": {
+    "forward": {
+      "seconds": 0.20599579997360706,
+      "passed": true
+    },
+    "vjp": {
+      "seconds": 0.2386576000135392,
+      "passed": true
+    }
+  },
+  "checks_retained_runner": {
+    "forward_case1": [
+      {
+        "max_absolute": 2.384185791015625e-07,
+        "max_scaled": 0.003555278293788433
+      }
+    ],
+    "forward_case2": [
+      {
+        "max_absolute": 0.0,
+        "max_scaled": 0.0
+      }
+    ],
+    "forward_case0": [
+      {
+        "max_absolute": 2.384185791015625e-07,
+        "max_scaled": 0.003956042230129242
+      }
+    ],
+    "vjp_case1": [
+      {
+        "max_absolute": 2.384185791015625e-07,
+        "max_scaled": 0.003555278293788433
+      },
+      {
+        "max_absolute": 2.384185791015625e-07,
+        "max_scaled": 0.004182337783277035
+      }
+    ],
+    "vjp_case2": [
+      {
+        "max_absolute": 0.0,
+        "max_scaled": 0.0
+      },
+      {
+        "max_absolute": 0.0,
+        "max_scaled": 0.0
+      }
+    ],
+    "vjp_case0": [
+      {
+        "max_absolute": 2.384185791015625e-07,
+        "max_scaled": 0.003956042230129242
+      },
+      {
+        "max_absolute": 3.5762786865234375e-07,
+        "max_scaled": 0.005499593913555145
+      }
+    ]
+  },
+  "timings": {
+    "forward_tinyjit": {
+      "warmup": 5,
+      "samples_ms": [
+        19.9547,
+        20.8123,
+        19.9832,
+        19.7407,
+        19.8684,
+        19.9814,
+        20.8684,
+        21.1643,
+        56.0727,
+        56.8499,
+        56.3581,
+        56.1524,
+        56.1785,
+        56.4518,
+        56.2419,
+        56.0588,
+        55.9217,
+        55.9856,
+        55.9051,
+        55.7533
+      ],
+      "median_ms": 55.913399999999996,
+      "minimum_ms": 19.7407,
+      "maximum_ms": 56.8499,
+      "cuda_event": {
+        "samples_ms": [
+          55.66566467285156,
+          55.49977493286133,
+          55.629825592041016,
+          55.53459167480469,
+          55.48953628540039,
+          55.8284797668457,
+          55.52947235107422,
+          55.49875259399414,
+          55.793663024902344,
+          55.59910583496094,
+          55.84486389160156,
+          56.31795120239258,
+          55.982078552246094,
+          55.92166519165039,
+          55.87046432495117,
+          55.73324966430664,
+          55.72710418701172,
+          55.797760009765625,
+          55.82233428955078,
+          55.561214447021484
+        ],
+        "median_ms": 55.73017692565918,
+        "minimum_ms": 55.48953628540039,
+        "maximum_ms": 56.31795120239258,
+        "scope": "separate 20 device event samples after host-wall samples, same retained runner"
+      }
+    },
+    "vjp_tinyjit": {
+      "warmup": 5,
+      "samples_ms": [
+        56.2035,
+        56.4074,
+        56.4209,
+        56.3356,
+        56.1551,
+        56.1633,
+        56.379,
+        56.4683,
+        56.1941,
+        56.5066,
+        56.572,
+        56.1515,
+        56.3858,
+        56.1335,
+        56.3744,
+        56.385,
+        56.4787,
+        56.2702,
+        56.5208,
+        56.2512
+      ],
+      "median_ms": 56.3767,
+      "minimum_ms": 56.1335,
+      "maximum_ms": 56.572,
+      "cuda_event": {
+        "samples_ms": [
+          56.608768463134766,
+          56.411136627197266,
+          56.34048080444336,
+          56.51148986816407,
+          57.50067138671875,
+          57.28870391845703,
+          57.210880279541016,
+          56.61695861816406,
+          57.31840133666993,
+          57.36857604980469,
+          57.39724731445313,
+          57.3941764831543,
+          57.29894256591797,
+          58.14886474609375,
+          57.62355041503906,
+          57.631744384765625,
+          57.29280090332031,
+          57.00198364257813,
+          56.416255950927734,
+          56.379390716552734
+        ],
+        "median_ms": 57.29075241088867,
+        "minimum_ms": 56.34048080444336,
+        "maximum_ms": 58.14886474609375,
+        "scope": "separate 20 device event samples after host-wall samples, same retained runner"
+      }
+    }
+  },
+  "memory": {
+    "metric": "tinygrad GlobalCounters current live buffer bytes; not allocator peak/reserved bytes",
+    "before": 0,
+    "after": 7759204
+  },
+  "renderer": "CUDA::sm_86",
+  "passed": true,
+  "hardware_after": {
+    "status": {
+      "returncode": 0,
+      "stdout": "NVIDIA RTX A2000 8GB Laptop GPU, 573.57, P8, 210 MHz, 405 MHz, 12.73 W, [N/A], 8192 MiB",
+      "stderr": ""
+    },
+    "processes": {
+      "returncode": 0,
+      "stdout": "35732, C:\\ProgramData\\anaconda3\\python.exe, [N/A]",
+      "stderr": ""
+    }
+  }
+}

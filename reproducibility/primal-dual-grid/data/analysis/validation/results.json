@@ -1,0 +1,1855 @@
+{
+  "schema": "paper-a-independent-reference-v1",
+  "generated_utc": "2026-12-04T17:37:17.807933+00:00",
+  "environment": {
+    "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.2.5",
+    "scipy": "1.15.3"
+  },
+  "records": [
+    {
+      "aperture": 3,
+      "level": 0,
+      "count": 32,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 20
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 20
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 4.718447854656915e-15,
+      "max_rel_area_discrepancy": 1.1751163741257218e-14,
+      "independent_closure_sr": -4.263256414560601e-14,
+      "native_closure_sr": 0.0,
+      "reference": {
+        "left_count": 32,
+        "right_count": 32,
+        "bidirectional_max_chord": 1.9229626863835638e-16,
+        "match_2e-12": true,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 3,
+        "independent_count": 32
+      },
+      "reference_mirror": {
+        "left_count": 32,
+        "right_count": 32,
+        "bidirectional_max_chord": 1.9229626863835638e-16,
+        "match_2e-12": true,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 3,
+        "independent_count": 32
+      },
+      "normalized_area": {
+        "n": 32,
+        "mean": 1.0,
+        "cv": 0.029032419852712165,
+        "min": 0.9625193071367812,
+        "max": 1.0224884157179315
+      },
+      "normalized_area_hexagons": {
+        "n": 20,
+        "mean": 1.022488415717931,
+        "cv": 2.7894835278864093e-16,
+        "min": 1.022488415717931,
+        "max": 1.0224884157179315
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.9625193071367817,
+        "cv": 2.844930013826764e-16,
+        "min": 0.9625193071367812,
+        "max": 0.9625193071367817
+      },
+      "share_within_0.5pct": 0.0,
+      "pentagon_cv_floor": 0.029032419852711943,
+      "ipq_hexagons": {
+        "n": 20,
+        "mean": 0.9093233337895583,
+        "cv": 2.0970215924940614e-16,
+        "min": 0.909323333789558,
+        "max": 0.9093233337895584
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8805891448866774,
+        "cv": 1.925862580436545e-16,
+        "min": 0.8805891448866773,
+        "max": 0.8805891448866777
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 32,
+        "mean": 4.0791118078896074e-16,
+        "cv": 0.5334850090782812,
+        "min": 0.0,
+        "max": 8.25249762363844e-16
+      }
+    },
+    {
+      "aperture": 3,
+      "level": 1,
+      "count": 92,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 80
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 80
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 2.609024107869118e-15,
+      "max_rel_area_discrepancy": 1.818011770351624e-14,
+      "independent_closure_sr": 6.750155989720952e-14,
+      "native_closure_sr": -1.7763568394002505e-15,
+      "reference": {
+        "left_count": 92,
+        "right_count": 92,
+        "bidirectional_max_chord": 1.9229626863835638e-16,
+        "match_2e-12": true,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 4,
+        "independent_count": 92
+      },
+      "reference_mirror": {
+        "left_count": 92,
+        "right_count": 92,
+        "bidirectional_max_chord": 2.5438405243138006e-16,
+        "match_2e-12": true,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 4,
+        "independent_count": 92
+      },
+      "normalized_area": {
+        "n": 92,
+        "mean": 1.0000000000000002,
+        "cv": 0.04762447702272381,
+        "min": 0.8862442684507261,
+        "max": 1.050653144743802
+      },
+      "normalized_area_hexagons": {
+        "n": 80,
+        "mean": 1.017063359732391,
+        "cv": 0.0190677121860552,
+        "min": 1.005866764728587,
+        "max": 1.050653144743802
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.8862442684507262,
+        "cv": 2.2871579770057525e-16,
+        "min": 0.8862442684507261,
+        "max": 0.8862442684507266
+      },
+      "share_within_0.5pct": 0.0,
+      "pentagon_cv_floor": 0.04405740538259789,
+      "ipq_hexagons": {
+        "n": 80,
+        "mean": 0.9050409700141145,
+        "cv": 0.0029459648179353324,
+        "min": 0.9035016278396235,
+        "max": 0.9096589965375872
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8699678945441427,
+        "cv": 2.240872996434859e-16,
+        "min": 0.8699678945441424,
+        "max": 0.8699678945441428
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 92,
+        "mean": 1.6325488234939098e-05,
+        "cv": 0.7302967432862311,
+        "min": 2.592294682199987e-16,
+        "max": 2.5032415294646213e-05
+      }
+    },
+    {
+      "aperture": 3,
+      "level": 2,
+      "count": 272,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 260
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 260
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 1.8596235662471372e-15,
+      "max_rel_area_discrepancy": 4.003826200153005e-14,
+      "independent_closure_sr": 1.1723955140041653e-13,
+      "native_closure_sr": 0.0,
+      "reference": {
+        "left_count": 272,
+        "right_count": 272,
+        "bidirectional_max_chord": 3.6821932062951477e-16,
+        "match_2e-12": true,
+        "seam_residual": 1.6653345369377348e-16,
+        "lattice_points_per_face": 10,
+        "independent_count": 272
+      },
+      "reference_mirror": {
+        "left_count": 272,
+        "right_count": 272,
+        "bidirectional_max_chord": 3.2487068343022356e-16,
+        "match_2e-12": true,
+        "seam_residual": 1.6653345369377348e-16,
+        "lattice_points_per_face": 10,
+        "independent_count": 272
+      },
+      "normalized_area": {
+        "n": 272,
+        "mean": 1.0,
+        "cv": 0.023205954324646692,
+        "min": 0.898242925091398,
+        "max": 1.0136420696999597
+      },
+      "normalized_area_hexagons": {
+        "n": 260,
+        "mean": 1.0046964803803968,
+        "cv": 0.007926058756262733,
+        "min": 0.9917896348464142,
+        "max": 1.0136420696999597
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.8982429250913984,
+        "cv": 3.5501229892454726e-16,
+        "min": 0.898242925091398,
+        "max": 0.8982429250913984
+      },
+      "share_within_0.5pct": 0.07352941176470588,
+      "pentagon_cv_floor": 0.02186092646423832,
+      "ipq_hexagons": {
+        "n": 260,
+        "mean": 0.9011825011665862,
+        "cv": 0.0026313475582580813,
+        "min": 0.8970803988537256,
+        "max": 0.903570523219729
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8665871070556875,
+        "cv": 2.396801283583071e-16,
+        "min": 0.8665871070556871,
+        "max": 0.8665871070556876
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 272,
+        "mean": 0.00843176084090741,
+        "cv": 0.4503251902306904,
+        "min": 1.940350572318864e-15,
+        "max": 0.012129012462039426
+      }
+    },
+    {
+      "aperture": 3,
+      "level": 3,
+      "count": 812,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 800
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 800
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 4.1147640850169864e-15,
+      "max_rel_area_discrepancy": 2.656457545400403e-13,
+      "independent_closure_sr": -3.1796787425264483e-13,
+      "native_closure_sr": 0.0,
+      "reference": {
+        "left_count": 812,
+        "right_count": 812,
+        "bidirectional_max_chord": 4.311058334485492e-16,
+        "match_2e-12": true,
+        "seam_residual": 1.6653345369377348e-16,
+        "lattice_points_per_face": 19,
+        "independent_count": 812
+      },
+      "reference_mirror": {
+        "left_count": 812,
+        "right_count": 812,
+        "bidirectional_max_chord": 3.973993651728112e-16,
+        "match_2e-12": true,
+        "seam_residual": 1.6653345369377348e-16,
+        "lattice_points_per_face": 19,
+        "independent_count": 812
+      },
+      "normalized_area": {
+        "n": 812,
+        "mean": 1.0,
+        "cv": 0.017252740519277714,
+        "min": 0.8659937167640143,
+        "max": 1.0092139123235868
+      },
+      "normalized_area_hexagons": {
+        "n": 800,
+        "mean": 1.0020100942485397,
+        "cv": 0.005347997371886937,
+        "min": 0.9850202137624468,
+        "max": 1.0092139123235868
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.8659937167640144,
+        "cv": 1.227442646354692e-16,
+        "min": 0.8659937167640143,
+        "max": 0.8659937167640144
+      },
+      "share_within_0.5pct": 0.7389162561576355,
+      "pentagon_cv_floor": 0.016412350812752205,
+      "ipq_hexagons": {
+        "n": 800,
+        "mean": 0.9009193771362675,
+        "cv": 0.0025394833527155555,
+        "min": 0.8963998297183821,
+        "max": 0.9065406838018266
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8653826825092145,
+        "cv": 2.3422939806068084e-16,
+        "min": 0.8653826825092145,
+        "max": 0.8653826825092149
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 812,
+        "mean": 0.007484138201387855,
+        "cv": 1.2386799531926813,
+        "min": 3.967129098334724e-15,
+        "max": 0.035153185756214865
+      }
+    },
+    {
+      "aperture": 3,
+      "level": 4,
+      "count": 2432,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 2420
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 2420
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 3.3792413312028202e-15,
+      "max_rel_area_discrepancy": 6.561911611910455e-13,
+      "independent_closure_sr": -3.4283687000424834e-13,
+      "native_closure_sr": 0.0,
+      "reference": {
+        "left_count": 2432,
+        "right_count": 2432,
+        "bidirectional_max_chord": 4.311058334485492e-16,
+        "match_2e-12": true,
+        "seam_residual": 3.0436364816617974e-16,
+        "lattice_points_per_face": 55,
+        "independent_count": 2432
+      },
+      "reference_mirror": {
+        "left_count": 2432,
+        "right_count": 2432,
+        "bidirectional_max_chord": 3.973993651728112e-16,
+        "match_2e-12": true,
+        "seam_residual": 3.0436364816617974e-16,
+        "lattice_points_per_face": 55,
+        "independent_count": 2432
+      },
+      "normalized_area": {
+        "n": 2432,
+        "mean": 1.0,
+        "cv": 0.008193422750386217,
+        "min": 0.8912920627960746,
+        "max": 1.0054729863589185
+      },
+      "normalized_area_hexagons": {
+        "n": 2420,
+        "mean": 1.0005390476224987,
+        "cv": 0.0029268580023572703,
+        "min": 0.9835963366527415,
+        "max": 1.0054729863589185
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.8912920627960745,
+        "cv": 3.523182858283814e-16,
+        "min": 0.8912920627960746,
+        "max": 0.891292062796075
+      },
+      "share_within_0.5pct": 0.9457236842105263,
+      "pentagon_cv_floor": 0.007654982370752092,
+      "ipq_hexagons": {
+        "n": 2420,
+        "mean": 0.8998534138873862,
+        "cv": 0.0027865526828037834,
+        "min": 0.8943088840976097,
+        "max": 0.904238468548631
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8650044824635691,
+        "cv": 2.4854641635515188e-16,
+        "min": 0.8650044824635686,
+        "max": 0.8650044824635693
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 2432,
+        "mean": 0.004855817562553505,
+        "cv": 0.8281514400311214,
+        "min": 4.109182590599429e-15,
+        "max": 0.01782041640448173
+      }
+    },
+    {
+      "aperture": 3,
+      "level": 5,
+      "count": 7292,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 7280
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 7280
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 4.440024736762638e-15,
+      "max_rel_area_discrepancy": 2.576016336657747e-12,
+      "independent_closure_sr": -2.984279490192421e-13,
+      "native_closure_sr": 0.0,
+      "reference": {
+        "left_count": 7292,
+        "right_count": 7292,
+        "bidirectional_max_chord": 5.229666233758517e-16,
+        "match_2e-12": true,
+        "seam_residual": 3.0436364816617974e-16,
+        "lattice_points_per_face": 136,
+        "independent_count": 7292
+      },
+      "reference_mirror": {
+        "left_count": 7292,
+        "right_count": 7292,
+        "bidirectional_max_chord": 4.839349969133127e-16,
+        "match_2e-12": true,
+        "seam_residual": 3.0436364816617974e-16,
+        "lattice_points_per_face": 136,
+        "independent_count": 7292
+      },
+      "normalized_area": {
+        "n": 7292,
+        "mean": 1.0,
+        "cv": 0.005819138803597532,
+        "min": 0.863762203684683,
+        "max": 1.006542312449255
+      },
+      "normalized_area_hexagons": {
+        "n": 7280,
+        "mean": 1.0002245677961243,
+        "cv": 0.0018087762625539775,
+        "min": 0.982240713990428,
+        "max": 1.006542312449255
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.8637622036846831,
+        "cv": 1.2853341115055828e-16,
+        "min": 0.863762203684683,
+        "max": 0.8637622036846833
+      },
+      "share_within_0.5pct": 0.981897970378497,
+      "pentagon_cv_floor": 0.005531240517943635,
+      "ipq_hexagons": {
+        "n": 7280,
+        "mean": 0.900173154375383,
+        "cv": 0.0026621313520698645,
+        "min": 0.8954950889009925,
+        "max": 0.9064867504873253
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8648703484216962,
+        "cv": 6.628932367795335e-16,
+        "min": 0.8648703484216953,
+        "max": 0.8648703484216965
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 7292,
+        "mean": 0.0034556249064809997,
+        "cv": 1.5325473680121897,
+        "min": 4.428627680099621e-14,
+        "max": 0.036965100473550984
+      }
+    },
+    {
+      "aperture": 4,
+      "level": 0,
+      "count": 32,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 20
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 20
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 4.718447854656915e-15,
+      "max_rel_area_discrepancy": 1.1751163741257218e-14,
+      "independent_closure_sr": -4.263256414560601e-14,
+      "native_closure_sr": 0.0,
+      "reference": {
+        "left_count": 32,
+        "right_count": 32,
+        "bidirectional_max_chord": 1.9229626863835638e-16,
+        "match_2e-12": true,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 3,
+        "independent_count": 32
+      },
+      "reference_mirror": {
+        "left_count": 32,
+        "right_count": 32,
+        "bidirectional_max_chord": 1.9229626863835638e-16,
+        "match_2e-12": true,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 3,
+        "independent_count": 32
+      },
+      "normalized_area": {
+        "n": 32,
+        "mean": 1.0,
+        "cv": 0.029032419852712165,
+        "min": 0.9625193071367812,
+        "max": 1.0224884157179315
+      },
+      "normalized_area_hexagons": {
+        "n": 20,
+        "mean": 1.022488415717931,
+        "cv": 2.7894835278864093e-16,
+        "min": 1.022488415717931,
+        "max": 1.0224884157179315
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.9625193071367817,
+        "cv": 2.844930013826764e-16,
+        "min": 0.9625193071367812,
+        "max": 0.9625193071367817
+      },
+      "share_within_0.5pct": 0.0,
+      "pentagon_cv_floor": 0.029032419852711943,
+      "ipq_hexagons": {
+        "n": 20,
+        "mean": 0.9093233337895583,
+        "cv": 2.0970215924940614e-16,
+        "min": 0.909323333789558,
+        "max": 0.9093233337895584
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8805891448866774,
+        "cv": 1.925862580436545e-16,
+        "min": 0.8805891448866773,
+        "max": 0.8805891448866777
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 32,
+        "mean": 4.0791118078896074e-16,
+        "cv": 0.5334850090782812,
+        "min": 0.0,
+        "max": 8.25249762363844e-16
+      }
+    },
+    {
+      "aperture": 4,
+      "level": 1,
+      "count": 122,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 110
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 110
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 1.4849232954361469e-15,
+      "max_rel_area_discrepancy": 1.4036863410685624e-14,
+      "independent_closure_sr": 2.842170943040401e-14,
+      "native_closure_sr": 0.0,
+      "reference": {
+        "left_count": 122,
+        "right_count": 122,
+        "bidirectional_max_chord": 2.9893669801409083e-16,
+        "match_2e-12": true,
+        "seam_residual": 2.7194799110210365e-16,
+        "lattice_points_per_face": 6,
+        "independent_count": 122
+      },
+      "reference_mirror": {
+        "left_count": 122,
+        "right_count": 122,
+        "bidirectional_max_chord": 2.9893669801409083e-16,
+        "match_2e-12": true,
+        "seam_residual": 2.7194799110210365e-16,
+        "lattice_points_per_face": 6,
+        "independent_count": 122
+      },
+      "normalized_area": {
+        "n": 122,
+        "mean": 1.0,
+        "cv": 0.031930247863104284,
+        "min": 0.9080787871958454,
+        "max": 1.027031852889904
+      },
+      "normalized_area_hexagons": {
+        "n": 110,
+        "mean": 1.0100277686695442,
+        "cv": 0.01031018716156088,
+        "min": 1.003567029321913,
+        "max": 1.027031852889904
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.9080787871958459,
+        "cv": 2.393729058937105e-16,
+        "min": 0.9080787871958454,
+        "max": 0.908078787195846
+      },
+      "share_within_0.5pct": 0.6557377049180327,
+      "pentagon_cv_floor": 0.03036057736315288,
+      "ipq_hexagons": {
+        "n": 110,
+        "mean": 0.9026621884903099,
+        "cv": 0.0025894826658950615,
+        "min": 0.9007258475661823,
+        "max": 0.9061750257716773
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8688033942357815,
+        "cv": 3.6143792004055484e-16,
+        "min": 0.868803394235781,
+        "max": 0.8688033942357819
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 122,
+        "mean": 0.0037067256383397956,
+        "cv": 1.0165300454646395,
+        "min": 3.600052446244661e-16,
+        "max": 0.007537008797960439
+      }
+    },
+    {
+      "aperture": 4,
+      "level": 2,
+      "count": 482,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 470
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 470
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 2.4216739724636227e-15,
+      "max_rel_area_discrepancy": 9.255747462581708e-14,
+      "independent_closure_sr": 6.217248937900877e-14,
+      "native_closure_sr": 0.0,
+      "reference": {
+        "left_count": 482,
+        "right_count": 482,
+        "bidirectional_max_chord": 3.9350319887992495e-16,
+        "match_2e-12": true,
+        "seam_residual": 2.7194799110210365e-16,
+        "lattice_points_per_face": 15,
+        "independent_count": 482
+      },
+      "reference_mirror": {
+        "left_count": 482,
+        "right_count": 482,
+        "bidirectional_max_chord": 4.2001807449902774e-16,
+        "match_2e-12": true,
+        "seam_residual": 2.7194799110210365e-16,
+        "lattice_points_per_face": 15,
+        "independent_count": 482
+      },
+      "normalized_area": {
+        "n": 482,
+        "mean": 1.0,
+        "cv": 0.017913205461845313,
+        "min": 0.8948173352055907,
+        "max": 1.009573010292165
+      },
+      "normalized_area_hexagons": {
+        "n": 470,
+        "mean": 1.0026855148458147,
+        "cv": 0.0062596605525773365,
+        "min": 0.9877381811612723,
+        "max": 1.009573010292165
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.8948173352055909,
+        "cv": 2.1490002604182325e-16,
+        "min": 0.8948173352055907,
+        "max": 0.894817335205591
+      },
+      "share_within_0.5pct": 0.4149377593360996,
+      "pentagon_cv_floor": 0.01680683217705635,
+      "ipq_hexagons": {
+        "n": 470,
+        "mean": 0.9005877353165851,
+        "cv": 0.002583141593673463,
+        "min": 0.8957344618218744,
+        "max": 0.9033646247021803
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8658088481014695,
+        "cv": 1.887488268586713e-16,
+        "min": 0.8658088481014693,
+        "max": 0.8658088481014699
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 482,
+        "mean": 0.007908032064475892,
+        "cv": 0.5668293277804507,
+        "min": 1.2152195848835404e-15,
+        "max": 0.015026825240384031
+      }
+    },
+    {
+      "aperture": 4,
+      "level": 3,
+      "count": 1922,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 1910
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 1910
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 2.1614654510671016e-15,
+      "max_rel_area_discrepancy": 3.29843861569586e-13,
+      "independent_closure_sr": -4.671818487622659e-13,
+      "native_closure_sr": 0.0,
+      "reference": {
+        "left_count": 1922,
+        "right_count": 1922,
+        "bidirectional_max_chord": 4.1540741810552243e-16,
+        "match_2e-12": true,
+        "seam_residual": 2.7894008272968645e-16,
+        "lattice_points_per_face": 45,
+        "independent_count": 1922
+      },
+      "reference_mirror": {
+        "left_count": 1922,
+        "right_count": 1922,
+        "bidirectional_max_chord": 4.2001807449902774e-16,
+        "match_2e-12": true,
+        "seam_residual": 2.7894008272968645e-16,
+        "lattice_points_per_face": 45,
+        "independent_count": 1922
+      },
+      "normalized_area": {
+        "n": 1922,
+        "mean": 1.0,
+        "cv": 0.009200618823587105,
+        "min": 0.8915222818934266,
+        "max": 1.0057379329215776
+      },
+      "normalized_area_hexagons": {
+        "n": 1910,
+        "mean": 1.0006815354017167,
+        "cv": 0.003282170522671343,
+        "min": 0.983865965981843,
+        "max": 1.0057379329215776
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.8915222818934269,
+        "cv": 1.969010500287411e-16,
+        "min": 0.8915222818934266,
+        "max": 0.8915222818934271
+      },
+      "share_within_0.5pct": 0.931321540062435,
+      "pentagon_cv_floor": 0.008598337350155156,
+      "ipq_hexagons": {
+        "n": 1910,
+        "mean": 0.8999098137312083,
+        "cv": 0.00274734837325331,
+        "min": 0.8944032278344217,
+        "max": 0.9041014850154038
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8650571191688275,
+        "cv": 1.3862413206715872e-16,
+        "min": 0.8650571191688273,
+        "max": 0.8650571191688277
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 1922,
+        "mean": 0.005305713519209425,
+        "cv": 0.7864697157157053,
+        "min": 5.811684615188784e-15,
+        "max": 0.017643969447565928
+      }
+    },
+    {
+      "aperture": 4,
+      "level": 4,
+      "count": 7682,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 7670
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 7670
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 2.732189474663471e-15,
+      "max_rel_area_discrepancy": 1.6698744495497766e-12,
+      "independent_closure_sr": -5.329070518200751e-15,
+      "native_closure_sr": 1.7763568394002505e-15,
+      "reference": {
+        "left_count": 7682,
+        "right_count": 7682,
+        "bidirectional_max_chord": 5.23691153334427e-16,
+        "match_2e-12": true,
+        "seam_residual": 4.577566798522237e-16,
+        "lattice_points_per_face": 153,
+        "independent_count": 7682
+      },
+      "reference_mirror": {
+        "left_count": 7682,
+        "right_count": 7682,
+        "bidirectional_max_chord": 4.577566798522237e-16,
+        "match_2e-12": true,
+        "seam_residual": 4.577566798522237e-16,
+        "lattice_points_per_face": 153,
+        "independent_count": 7682
+      },
+      "normalized_area": {
+        "n": 7682,
+        "mean": 1.0,
+        "cv": 0.004630543848782733,
+        "min": 0.8906997662611043,
+        "max": 1.004793186805725
+      },
+      "normalized_area_hexagons": {
+        "n": 7670,
+        "mean": 1.0001710042770362,
+        "cv": 0.0016596659267585315,
+        "min": 0.9829031979835868,
+        "max": 1.004793186805725
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.8906997662611044,
+        "cv": 6.23230782514711e-17,
+        "min": 0.8906997662611043,
+        "max": 0.8906997662611045
+      },
+      "share_within_0.5pct": 0.9906274407706327,
+      "pentagon_cv_floor": 0.004323286649112526,
+      "ipq_hexagons": {
+        "n": 7670,
+        "mean": 0.8996932732348971,
+        "cv": 0.002940361275599349,
+        "min": 0.8940653635255622,
+        "max": 0.9047705516703971
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8648689922760707,
+        "cv": 1.4352082080743827e-16,
+        "min": 0.8648689922760707,
+        "max": 0.864868992276071
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 7682,
+        "mean": 0.0029823828276902458,
+        "cv": 1.0650789845620665,
+        "min": 4.8653130909952975e-15,
+        "max": 0.018270463120968576
+      }
+    },
+    {
+      "aperture": 4,
+      "level": 5,
+      "count": 30722,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 30710
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 30710
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 4.862592533488863e-15,
+      "max_rel_area_discrepancy": 1.1887473627578564e-11,
+      "independent_closure_sr": 2.922107000813412e-12,
+      "native_closure_sr": 0.0,
+      "reference": {
+        "left_count": 30722,
+        "right_count": 30722,
+        "bidirectional_max_chord": 6.018865528812212e-16,
+        "match_2e-12": true,
+        "seam_residual": 4.577566798522237e-16,
+        "lattice_points_per_face": 561,
+        "independent_count": 30722
+      },
+      "reference_mirror": {
+        "left_count": 30722,
+        "right_count": 30722,
+        "bidirectional_max_chord": 4.710277376051325e-16,
+        "match_2e-12": true,
+        "seam_residual": 4.577566798522237e-16,
+        "lattice_points_per_face": 561,
+        "independent_count": 30722
+      },
+      "normalized_area": {
+        "n": 30722,
+        "mean": 1.0000000000000002,
+        "cv": 0.0023189725536176837,
+        "min": 0.8904942150010008,
+        "max": 1.004557891855393
+      },
+      "normalized_area_hexagons": {
+        "n": 30710,
+        "mean": 1.00004278962618,
+        "cv": 0.0008319454527469209,
+        "min": 0.982662835815445,
+        "max": 1.004557891855393
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.8904942150010043,
+        "cv": 2.9294186734831546e-15,
+        "min": 0.8904942150010008,
+        "max": 0.8904942150010084
+      },
+      "share_within_0.5pct": 0.9976564025779572,
+      "pentagon_cv_floor": 0.0021646504578464866,
+      "ipq_hexagons": {
+        "n": 30710,
+        "mean": 0.899626644792852,
+        "cv": 0.003034644957129728,
+        "min": 0.8938136213138622,
+        "max": 0.9051503496347598
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8648219483648342,
+        "cv": 9.024439762468588e-16,
+        "min": 0.8648219483648324,
+        "max": 0.8648219483648352
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 30722,
+        "mean": 0.0015741899703859404,
+        "cv": 1.374823300880998,
+        "min": 0.0,
+        "max": 0.018425327294311466
+      }
+    },
+    {
+      "aperture": 4,
+      "level": 6,
+      "count": 122882,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 122870
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 122870
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 4.418842136817702e-15,
+      "max_rel_area_discrepancy": 4.3209262517800794e-11,
+      "independent_closure_sr": 1.8598456108520622e-12,
+      "native_closure_sr": -1.7763568394002505e-15,
+      "reference": {
+        "left_count": 122882,
+        "right_count": 122882,
+        "bidirectional_max_chord": 6.080941944488118e-16,
+        "match_2e-12": true,
+        "seam_residual": 4.577566798522237e-16,
+        "lattice_points_per_face": 2145,
+        "independent_count": 122882
+      },
+      "reference_mirror": {
+        "left_count": 122882,
+        "right_count": 122882,
+        "bidirectional_max_chord": 7.195067539997724e-16,
+        "match_2e-12": true,
+        "seam_residual": 4.577566798522237e-16,
+        "lattice_points_per_face": 2145,
+        "independent_count": 122882
+      },
+      "normalized_area": {
+        "n": 122882,
+        "mean": 1.0000000000000002,
+        "cv": 0.0011599243151157242,
+        "min": 0.8904428320337872,
+        "max": 1.0044991240781838
+      },
+      "normalized_area_hexagons": {
+        "n": 122870,
+        "mean": 1.0000106998129372,
+        "cv": 0.00041616874110079414,
+        "min": 0.982602765879208,
+        "max": 1.0044991240781838
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.8904428320337924,
+        "cv": 3.844814729356503e-15,
+        "min": 0.8904428320337872,
+        "max": 0.8904428320337949
+      },
+      "share_within_0.5pct": 0.9994140720365879,
+      "pentagon_cv_floor": 0.0010827008835169898,
+      "ipq_hexagons": {
+        "n": 122870,
+        "mean": 0.8996068001183255,
+        "cv": 0.0030706898746459383,
+        "min": 0.893431534404578,
+        "max": 0.9053358884152969
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8648101866249278,
+        "cv": 1.268169364985943e-15,
+        "min": 0.8648101866249261,
+        "max": 0.8648101866249289
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 122882,
+        "mean": 0.0008080053130415756,
+        "cv": 1.7445324909418893,
+        "min": 3.716937767523767e-13,
+        "max": 0.018463933060448502
+      }
+    },
+    {
+      "aperture": 7,
+      "level": 0,
+      "count": 32,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 20
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 20
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 4.718447854656915e-15,
+      "max_rel_area_discrepancy": 1.1751163741257218e-14,
+      "independent_closure_sr": -4.263256414560601e-14,
+      "native_closure_sr": 0.0,
+      "reference": {
+        "left_count": 32,
+        "right_count": 32,
+        "bidirectional_max_chord": 1.9229626863835638e-16,
+        "match_2e-12": true,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 3,
+        "independent_count": 32
+      },
+      "reference_mirror": {
+        "left_count": 32,
+        "right_count": 32,
+        "bidirectional_max_chord": 1.9229626863835638e-16,
+        "match_2e-12": true,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 3,
+        "independent_count": 32
+      },
+      "normalized_area": {
+        "n": 32,
+        "mean": 1.0,
+        "cv": 0.029032419852712165,
+        "min": 0.9625193071367812,
+        "max": 1.0224884157179315
+      },
+      "normalized_area_hexagons": {
+        "n": 20,
+        "mean": 1.022488415717931,
+        "cv": 2.7894835278864093e-16,
+        "min": 1.022488415717931,
+        "max": 1.0224884157179315
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.9625193071367817,
+        "cv": 2.844930013826764e-16,
+        "min": 0.9625193071367812,
+        "max": 0.9625193071367817
+      },
+      "share_within_0.5pct": 0.0,
+      "pentagon_cv_floor": 0.029032419852711943,
+      "ipq_hexagons": {
+        "n": 20,
+        "mean": 0.9093233337895583,
+        "cv": 2.0970215924940614e-16,
+        "min": 0.909323333789558,
+        "max": 0.9093233337895584
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8805891448866774,
+        "cv": 1.925862580436545e-16,
+        "min": 0.8805891448866773,
+        "max": 0.8805891448866777
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 32,
+        "mean": 4.0791118078896074e-16,
+        "cv": 0.5334850090782812,
+        "min": 0.0,
+        "max": 8.25249762363844e-16
+      }
+    },
+    {
+      "aperture": 7,
+      "level": 1,
+      "count": 212,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 200
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 200
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 2.609024107869118e-15,
+      "max_rel_area_discrepancy": 4.447908157064884e-14,
+      "independent_closure_sr": -7.460698725481052e-14,
+      "native_closure_sr": 0.0,
+      "reference": {
+        "left_count": 212,
+        "right_count": 212,
+        "bidirectional_max_chord": 3.885780586188048e-16,
+        "match_2e-12": true,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 6,
+        "independent_count": 212
+      },
+      "reference_mirror": {
+        "left_count": 212,
+        "right_count": 212,
+        "bidirectional_max_chord": 0.10849392876427436,
+        "match_2e-12": false,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 6,
+        "independent_count": 212
+      },
+      "normalized_area": {
+        "n": 212,
+        "mean": 1.0,
+        "cv": 0.032140443304978374,
+        "min": 0.8780905730053353,
+        "max": 1.0190120711646964
+      },
+      "normalized_area_hexagons": {
+        "n": 200,
+        "mean": 1.0073145656196798,
+        "cv": 0.012149238353099967,
+        "min": 0.9895740039482324,
+        "max": 1.0190120711646964
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.8780905730053356,
+        "cv": 1.6322823700796565e-16,
+        "min": 0.8780905730053353,
+        "max": 0.8780905730053356
+      },
+      "share_within_0.5pct": 0.0,
+      "pentagon_cv_floor": 0.029861589097200523,
+      "ipq_hexagons": {
+        "n": 200,
+        "mean": 0.9026013480541839,
+        "cv": 0.0028697585616127563,
+        "min": 0.8989624422527419,
+        "max": 0.9063976739225937
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8670379676324688,
+        "cv": 2.366864628870355e-16,
+        "min": 0.8670379676324687,
+        "max": 0.8670379676324691
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 212,
+        "mean": 0.007261284574411451,
+        "cv": 0.9645677361048611,
+        "min": 5.658251048537029e-16,
+        "max": 0.018019986118587766
+      }
+    },
+    {
+      "aperture": 7,
+      "level": 2,
+      "count": 1472,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 1460
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 1460
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 3.689756833402669e-15,
+      "max_rel_area_discrepancy": 4.3094416189502336e-13,
+      "independent_closure_sr": -8.704148513061227e-14,
+      "native_closure_sr": 0.0,
+      "reference": {
+        "left_count": 1472,
+        "right_count": 1472,
+        "bidirectional_max_chord": 4.08865160135725e-16,
+        "match_2e-12": true,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 27,
+        "independent_count": 1472
+      },
+      "reference_mirror": {
+        "left_count": 1472,
+        "right_count": 1472,
+        "bidirectional_max_chord": 0.05427659468160909,
+        "match_2e-12": false,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 27,
+        "independent_count": 1472
+      },
+      "normalized_area": {
+        "n": 1472,
+        "mean": 1.0,
+        "cv": 0.012923257691816502,
+        "min": 0.8676667701492672,
+        "max": 1.0096162356085137
+      },
+      "normalized_area_hexagons": {
+        "n": 1460,
+        "mean": 1.0010876703823348,
+        "cv": 0.004818172893738273,
+        "min": 0.9799145286096954,
+        "max": 1.0096162356085137
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.8676667701492672,
+        "cv": 3.344826287876026e-16,
+        "min": 0.8676667701492672,
+        "max": 0.8676667701492677
+      },
+      "share_within_0.5pct": 0.9103260869565217,
+      "pentagon_cv_floor": 0.011997288639827927,
+      "ipq_hexagons": {
+        "n": 1460,
+        "mean": 0.90055236052302,
+        "cv": 0.0025793389915085368,
+        "min": 0.8957669867799544,
+        "max": 0.9061669009856073
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8651250019995657,
+        "cv": 4.0071322355352524e-16,
+        "min": 0.8651250019995651,
+        "max": 0.8651250019995659
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 1472,
+        "mean": 0.005995098997461537,
+        "cv": 1.0961074238606374,
+        "min": 8.8380869050468e-15,
+        "max": 0.027173103655384962
+      }
+    },
+    {
+      "aperture": 7,
+      "level": 3,
+      "count": 10292,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 10280
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 10280
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 4.356974850350248e-15,
+      "max_rel_area_discrepancy": 3.567077611728529e-12,
+      "independent_closure_sr": 6.696865284538944e-13,
+      "native_closure_sr": 0.0,
+      "reference": {
+        "left_count": 10292,
+        "right_count": 10292,
+        "bidirectional_max_chord": 4.974877233821075e-16,
+        "match_2e-12": true,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 174,
+        "independent_count": 10292
+      },
+      "reference_mirror": {
+        "left_count": 10292,
+        "right_count": 10292,
+        "bidirectional_max_chord": 0.02136556284230744,
+        "match_2e-12": false,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 174,
+        "independent_count": 10292
+      },
+      "normalized_area": {
+        "n": 10292,
+        "mean": 1.0,
+        "cv": 0.004152497548220704,
+        "min": 0.8876665692204534,
+        "max": 1.0044818069687034
+      },
+      "normalized_area_hexagons": {
+        "n": 10280,
+        "mean": 1.0001311285184196,
+        "cv": 0.0015859991868078756,
+        "min": 0.981329641458555,
+        "max": 1.0044818069687034
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.8876665692204538,
+        "cv": 7.599265287869638e-16,
+        "min": 0.8876665692204534,
+        "max": 0.887666569220455
+      },
+      "share_within_0.5pct": 0.9871745044694908,
+      "pentagon_cv_floor": 0.003837983369834245,
+      "ipq_hexagons": {
+        "n": 10280,
+        "mean": 0.8997299870795826,
+        "cv": 0.0029704443426730007,
+        "min": 0.8941716368627262,
+        "max": 0.9050006667381486
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8648529271522225,
+        "cv": 1.6153035502706036e-16,
+        "min": 0.8648529271522223,
+        "max": 0.8648529271522227
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 10292,
+        "mean": 0.0026072762112769204,
+        "cv": 1.0660873466530498,
+        "min": 1.0087867268530534e-13,
+        "max": 0.01856726758343722
+      }
+    },
+    {
+      "aperture": 13,
+      "level": 0,
+      "count": 32,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 20
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 20
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 4.718447854656915e-15,
+      "max_rel_area_discrepancy": 1.1751163741257218e-14,
+      "independent_closure_sr": -4.263256414560601e-14,
+      "native_closure_sr": 0.0,
+      "reference": {
+        "left_count": 32,
+        "right_count": 32,
+        "bidirectional_max_chord": 1.9229626863835638e-16,
+        "match_2e-12": true,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 3,
+        "independent_count": 32
+      },
+      "reference_mirror": {
+        "left_count": 32,
+        "right_count": 32,
+        "bidirectional_max_chord": 1.9229626863835638e-16,
+        "match_2e-12": true,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 3,
+        "independent_count": 32
+      },
+      "normalized_area": {
+        "n": 32,
+        "mean": 1.0,
+        "cv": 0.029032419852712165,
+        "min": 0.9625193071367812,
+        "max": 1.0224884157179315
+      },
+      "normalized_area_hexagons": {
+        "n": 20,
+        "mean": 1.022488415717931,
+        "cv": 2.7894835278864093e-16,
+        "min": 1.022488415717931,
+        "max": 1.0224884157179315
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.9625193071367817,
+        "cv": 2.844930013826764e-16,
+        "min": 0.9625193071367812,
+        "max": 0.9625193071367817
+      },
+      "share_within_0.5pct": 0.0,
+      "pentagon_cv_floor": 0.029032419852711943,
+      "ipq_hexagons": {
+        "n": 20,
+        "mean": 0.9093233337895583,
+        "cv": 2.0970215924940614e-16,
+        "min": 0.909323333789558,
+        "max": 0.9093233337895584
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8805891448866774,
+        "cv": 1.925862580436545e-16,
+        "min": 0.8805891448866773,
+        "max": 0.8805891448866777
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 32,
+        "mean": 4.0791118078896074e-16,
+        "cv": 0.5334850090782812,
+        "min": 0.0,
+        "max": 8.25249762363844e-16
+      }
+    },
+    {
+      "aperture": 13,
+      "level": 1,
+      "count": 392,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 380
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 380
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 3.740063814205996e-15,
+      "max_rel_area_discrepancy": 1.186027394474337e-13,
+      "independent_closure_sr": -1.0835776720341528e-13,
+      "native_closure_sr": 0.0,
+      "reference": {
+        "left_count": 392,
+        "right_count": 392,
+        "bidirectional_max_chord": 3.002224531865041e-16,
+        "match_2e-12": true,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 9,
+        "independent_count": 392
+      },
+      "reference_mirror": {
+        "left_count": 392,
+        "right_count": 392,
+        "bidirectional_max_chord": 0.09974646016913748,
+        "match_2e-12": false,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 9,
+        "independent_count": 392
+      },
+      "normalized_area": {
+        "n": 392,
+        "mean": 1.0,
+        "cv": 0.023418447558543214,
+        "min": 0.8788492044838371,
+        "max": 1.0127913192532736
+      },
+      "normalized_area_hexagons": {
+        "n": 380,
+        "mean": 1.0038258145952472,
+        "cv": 0.009324081515088851,
+        "min": 0.9836950703797648,
+        "max": 1.0127913192532736
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.8788492044838373,
+        "cv": 2.2480038006238884e-16,
+        "min": 0.8788492044838371,
+        "max": 0.8788492044838376
+      },
+      "share_within_0.5pct": 0.15306122448979592,
+      "pentagon_cv_floor": 0.021529061329086076,
+      "ipq_hexagons": {
+        "n": 380,
+        "mean": 0.9014593828536742,
+        "cv": 0.0026160946223542187,
+        "min": 0.8969498553176244,
+        "max": 0.9052247202759512
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8660165642091856,
+        "cv": 4.2357376749105753e-16,
+        "min": 0.8660165642091849,
+        "max": 0.8660165642091858
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 392,
+        "mean": 0.007473598563472387,
+        "cv": 0.7799409470928854,
+        "min": 1.7579031021330512e-15,
+        "max": 0.017814902934592463
+      }
+    },
+    {
+      "aperture": 13,
+      "level": 2,
+      "count": 5072,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 5060
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 5060
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 4.86242990316299e-15,
+      "max_rel_area_discrepancy": 1.961364321938888e-12,
+      "independent_closure_sr": 9.414691248821327e-14,
+      "native_closure_sr": 0.0,
+      "reference": {
+        "left_count": 5072,
+        "right_count": 5072,
+        "bidirectional_max_chord": 4.75098925995612e-16,
+        "match_2e-12": true,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 87,
+        "independent_count": 5072
+      },
+      "reference_mirror": {
+        "left_count": 5072,
+        "right_count": 5072,
+        "bidirectional_max_chord": 0.0307271746552203,
+        "match_2e-12": false,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 87,
+        "independent_count": 5072
+      },
+      "normalized_area": {
+        "n": 5072,
+        "mean": 1.0,
+        "cv": 0.007005388114030403,
+        "min": 0.8640897521113353,
+        "max": 1.0068418266792534
+      },
+      "normalized_area_hexagons": {
+        "n": 5060,
+        "mean": 1.0003223167934119,
+        "cv": 0.0022974769934251023,
+        "min": 0.9812233030655596,
+        "max": 1.0068418266792534
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.8640897521113361,
+        "cv": 5.413156135842631e-16,
+        "min": 0.8640897521113353,
+        "max": 0.8640897521113363
+      },
+      "share_within_0.5pct": 0.9739747634069401,
+      "pentagon_cv_floor": 0.006618621857402337,
+      "ipq_hexagons": {
+        "n": 5060,
+        "mean": 0.9002399036029332,
+        "cv": 0.002648233383325612,
+        "min": 0.8955168904318834,
+        "max": 0.9064577493197251
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.8648984272563661,
+        "cv": 3.1442766286993725e-16,
+        "min": 0.8648984272563659,
+        "max": 0.8648984272563667
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 5072,
+        "mean": 0.003909119422153029,
+        "cv": 1.3529369598143979,
+        "min": 1.1843549995610893e-14,
+        "max": 0.03492020808703913
+      }
+    },
+    {
+      "aperture": 13,
+      "level": 3,
+      "count": 65912,
+      "count_formula_ok": true,
+      "native_area_failures": 0,
+      "native_degree_hist": {
+        "5": 12,
+        "6": 65900
+      },
+      "voronoi_degree_hist": {
+        "5": 12,
+        "6": 65900
+      },
+      "neighbor_mismatches": 0,
+      "max_area_discrepancy_sr": 4.4811431041541505e-15,
+      "max_rel_area_discrepancy": 2.3503319116814404e-11,
+      "independent_closure_sr": -2.211564265053312e-12,
+      "native_closure_sr": 0.0,
+      "reference": {
+        "left_count": 65912,
+        "right_count": 65912,
+        "bidirectional_max_chord": 5.978733960281817e-16,
+        "match_2e-12": true,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 1101,
+        "independent_count": 65912
+      },
+      "reference_mirror": {
+        "left_count": 65912,
+        "right_count": 65912,
+        "bidirectional_max_chord": 0.008439281838212027,
+        "match_2e-12": false,
+        "seam_residual": 5.551115123125783e-17,
+        "lattice_points_per_face": 1101,
+        "independent_count": 65912
+      },
+      "normalized_area": {
+        "n": 65912,
+        "mean": 1.0,
+        "cv": 0.0019756306462658446,
+        "min": 0.8690546560193011,
+        "max": 1.0087403521085732
+      },
+      "normalized_area_hexagons": {
+        "n": 65900,
+        "mean": 1.000023844372197,
+        "cv": 0.0008836921807525712,
+        "min": 0.9774694775762174,
+        "max": 1.0087403521085732
+      },
+      "normalized_area_pentagons": {
+        "n": 12,
+        "mean": 0.8690546560193018,
+        "cv": 5.136572012085364e-16,
+        "min": 0.8690546560193011,
+        "max": 0.8690546560193024
+      },
+      "share_within_0.5pct": 0.9979973297730307,
+      "pentagon_cv_floor": 0.0017670058062474782,
+      "ipq_hexagons": {
+        "n": 65900,
+        "mean": 0.8999141400047882,
+        "cv": 0.002845264009384993,
+        "min": 0.8945397827221513,
+        "max": 0.9061699555363566
+      },
+      "ipq_pentagons": {
+        "n": 12,
+        "mean": 0.864813399762934,
+        "cv": 1.435300467087926e-16,
+        "min": 0.8648133997629338,
+        "max": 0.8648133997629343
+      },
+      "centroid_offset_over_cap_radius": {
+        "n": 65912,
+        "mean": 0.0011947855917049147,
+        "cv": 1.7973971665812014,
+        "min": 4.2291129083154544e-13,
+        "max": 0.024596224002852822
+      }
+    }
+  ],
+  "site_persistence": [
+    {
+      "aperture": 3,
+      "fine_level": 1,
+      "max_chord_residual": 0.0
+    },
+    {
+      "aperture": 3,
+      "fine_level": 2,
+      "max_chord_residual": 0.0
+    },
+    {
+      "aperture": 3,
+      "fine_level": 3,
+      "max_chord_residual": 0.0
+    },
+    {
+      "aperture": 3,
+      "fine_level": 4,
+      "max_chord_residual": 0.0
+    },
+    {
+      "aperture": 3,
+      "fine_level": 5,
+      "max_chord_residual": 0.0
+    },
+    {
+      "aperture": 4,
+      "fine_level": 1,
+      "max_chord_residual": 0.0
+    },
+    {
+      "aperture": 4,
+      "fine_level": 2,
+      "max_chord_residual": 0.0
+    },
+    {
+      "aperture": 4,
+      "fine_level": 3,
+      "max_chord_residual": 0.0
+    },
+    {
+      "aperture": 4,
+      "fine_level": 4,
+      "max_chord_residual": 0.0
+    },
+    {
+      "aperture": 4,
+      "fine_level": 5,
+      "max_chord_residual": 0.0
+    },
+    {
+      "aperture": 4,
+      "fine_level": 6,
+      "max_chord_residual": 0.0
+    },
+    {
+      "aperture": 7,
+      "fine_level": 1,
+      "max_chord_residual": 0.0
+    },
+    {
+      "aperture": 7,
+      "fine_level": 2,
+      "max_chord_residual": 0.0
+    },
+    {
+      "aperture": 7,
+      "fine_level": 3,
+      "max_chord_residual": 0.0
+    },
+    {
+      "aperture": 13,
+      "fine_level": 1,
+      "max_chord_residual": 0.0
+    },
+    {
+      "aperture": 13,
+      "fine_level": 2,
+      "max_chord_residual": 0.0
+    },
+    {
+      "aperture": 13,
+      "fine_level": 3,
+      "max_chord_residual": 0.0
+    }
+  ],
+  "source_sha256": {
+    "src/analytic_base.rs": "8b03659645b036536265e6fa7847822f3e7766f1d27d0c22b4a2a18cb0475f81",
+    "src/hex_a3.rs": "ba579b8663d3cf622ca208d9dcaf8f662071e7155de8676b0a56d9a2d6c22b1e",
+    "src/hex_geometry.rs": "759e13a104e2d5ac039839e5b57119134eb81de6a9bfdacc5bd1a0489b6daefd",
+    "src/hex_slice_dice.rs": "3927e19817d3c31f8b69a26e8921021b00261f172cbe9d5dcfa2dd8759977d76",
+    "src/hex_metric.rs": "140b5b59d9381d3ca45fbcffd974a5127fb4dfc6d02239e2d6cd08dbb95df40f"
+  },
+  "script_sha256": {
+    "verify.py": "e13425eb6e6f38a631ecb382a2edacf84ecc3d9aa2ade1cbfca7fcf9e8b3ebcd",
+    "src/main.rs": "cecb2c5bf088ddb10ab3b7fad2c375e23857745b93b6689e25484f079c55820e"
+  },
+  "raw_sha256": {
+    "a13-l0.json": "16c5d7307a6b0d03f303a30cdd869a606571d51e971cb63ef56ea62984aa93ea",
+    "a13-l1.json": "3cbd0e798e7746500b5a1e2f5fe3e3ee563bcd57acf9ad13d80ded0a4f5573e2",
+    "a13-l2.json": "aadd37d7510c3da2c63ea38859890f22ef8f7fab24613bcae48302eb37c3a113",
+    "a13-l3.json": "13d6333058458062a2a380a7def13fe8168e2a1a6ec2c5211ff6e36b518dd33a",
+    "a3-l0.json": "bb71cf4d37110efe71a242f98959de506715dd0d77ce2b9de123e82587be3a08",
+    "a3-l1.json": "aaf52af07893b196023355af2ad93647177dee2a5d793fb57c3042f4d40ca231",
+    "a3-l2.json": "8fcd9b699a076dff1daef7c65c7372d81d6c60370f49e112c1b62159584c41e9",
+    "a3-l3.json": "37cadb6d77e648f86f4cbc4c7acea1cf6ef83bbfca1beea3f6becc3fc61187a7",
+    "a3-l4.json": "6ad54b45303b873116ac9146fa8e165a85903c7ea34aba64fd9cba5b80bdd0e1",
+    "a3-l5.json": "27e96170f91a776f64db6980dca3ed8ffdd68164a57125294fd6cfee75100644",
+    "a4-l0.json": "a718f73d7d3a48d108c88f199c3b6e7128ee32e945735bc1a348c2bd6b9a98ca",
+    "a4-l1.json": "d1cb01981c4d51deca86740f6278cf9f619a03ce6a3a264be60a9987c5ddb4f1",
+    "a4-l2.json": "fb8a068dee6833979cf1bb844fc9ae5b99d15202424bc8bc527106d049730bc2",
+    "a4-l3.json": "e307ab3ae88fe80cbd5e4e5199add4c434c31dd9442fa9bc9bd10799d18fae2b",
+    "a4-l4.json": "63421a12097697dbf7000cc4346f2688a697aaa1c51efe78306c7019247536e1",
+    "a4-l5.json": "e96d670fc544946aeb736033d4d818ed5afd5a0666c08712e44027c6e847402f",
+    "a4-l6.json": "cf19c53f54d45e708aba8ab2ac6dbb97ccced34e1d311676368b7e928d8190ed",
+    "a7-l0.json": "d80f762009daf67cc41c602e20b28c496307346398ac4f390a4905035222ecfe",
+    "a7-l1.json": "7c63642d7c758220bed45311364764aa17a247b5e792e1605b184897fe31848b",
+    "a7-l2.json": "3fca722421aec7de75ddfd25b9163c1b7344d65b792a732c3f74b300d8d4a73a",
+    "a7-l3.json": "0bac3380c411e72e08b63eb66a778755351a325926d919d5dc09b5aafc954027"
+  }
+}

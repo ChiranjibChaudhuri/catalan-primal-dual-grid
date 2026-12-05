@@ -1,0 +1,122 @@
+{
+  "schema": "geometric-consumer-verification-v1",
+  "recorded_utc": "2026-10-30T09:22:06.268261+00:00",
+  "reference_commit": "7b39b8c2131088859f466b3ca9a9cfcbdd6653f2",
+  "source_git_blobs_reverified": 10,
+  "test_results": {
+    "rust_all_features": {
+      "passed": 168,
+      "failed": 0,
+      "ignored": 1,
+      "ignored_scope": "explicit larger release-mode stress"
+    },
+    "rust_exporter_tests": 2,
+    "gpu_full_package_suite": {
+      "tests": 64,
+      "result": "OK",
+      "device": "actual CUDA; includes host tests"
+    },
+    "subsequent_host_bounds_regression": {
+      "tests": 1,
+      "result": "OK",
+      "reason": "u32 custom FP64 reciprocal index limit"
+    },
+    "report_regression": {
+      "tests": 1,
+      "result": "OK",
+      "reason": "native geometry error excludes official H3 polygons"
+    }
+  },
+  "model_cases": 16,
+  "maximum_model_output_or_gradient_absolute_error": 1.9073486328125e-06,
+  "application": {
+    "completed_fits": 9,
+    "failed_attempts_retained": 3,
+    "artifact_audit": "../paper-study-v1/application-diagnostics/artifact-audit.json",
+    "claim": "controlled executable demonstration; nearest-source baseline wins"
+  },
+  "paper": {
+    "manuscript_pages": 13,
+    "appendix_pages": 15,
+    "figures": 4,
+    "visual_qa": "../../paper/hex-dggs/checklists/pdf-qa.json"
+  },
+  "review": {
+    "critical_or_important_unresolved": 0,
+    "scope": "stated conditional proof, finite-domain implementation and working-manuscript claims; independent AI review, not external peer review"
+  },
+  "limitations": [
+    "global root-atlas homeomorphism assumed; no all-level native spherical Delaunay or f64 proof",
+    "private-source oracle regeneration/authentication requires repository access",
+    "no full consumer model/provider/PyTorch-autograd bridge or automatic checkpoint adoption",
+    "configuration-v1 procedural base portability remains open",
+    "large timing-session variation retained; no production-latency or speedup claim"
+  ],
+  "verified_geometry_manifest_files": 82,
+  "source_sha256": {
+    "src/analytic_base.rs": "aea4cc7dfbc0a47c6c34445d66ca76f4fb4045e054354415c377af7d782b8476",
+    "src/bim.rs": "aaae4a55f7414523cdb61d78a7bf17722951c2c4b36af0a0bb07aa9f38bbb6cb",
+    "src/bin/mbd.rs": "7baa2728227a15343c6ad390dc3cc4c84c54fee857baceec46eb93dfe4902a0d",
+    "src/dggs.rs": "e3baccb120cdd7d5d203b3b456f7b0883d2c615b1a189140948449bc0ee19815",
+    "src/geographic.rs": "b3edd59d31583fd54a83065aa1736c9deae70317054a1f93cab7b6b7b0f3e837",
+    "src/hex_a3.rs": "728a56a7209bc8da7204574ffb78976375a216201b20044264ada215b41a1423",
+    "src/hex_geometry.rs": "f0d8bcd9cc5d4c945a52c11cb2afc4e8bf4973eaaad15f98e9fab97e94841e22",
+    "src/hex_metric.rs": "addb6c8d4ac90b4142165d33c2c15f66763f646108acd419c1c8cf8d1fcf3297",
+    "src/lib.rs": "daa7666124af944098b0ebbc08bc8715620c3b11ee3d2e80c3667dc70e92f931",
+    "src/lookup.rs": "d10db7d55efe5bc734e187da1f8b834e780181edb648b68143d89a1575c162c5",
+    "src/mesh.rs": "5856e06014739f24458b3626bc759932b28bd808ee6c8fa6cde7e7a2488c2cc2",
+    "src/native/capabilities.rs": "bbd028f8cc37b80fffed1626f8f7f159e8745d936358d3e5a2a234b30e8851ca",
+    "src/native/data.rs": "c3a861cf4a64e350e7099a3bc5e830bb8e16fd6a1c27c5f5d56d072f8aa4b270",
+    "src/native/export.rs": "a5adf9635ac2f43194616570c701369a795e3c71c41ca1c68f3ccf2a26544fbc",
+    "src/native/geometric_stencil.rs": "e8f514d976ac3f078a1df42cdd986aa1e418171ffc43dfecda4e0375365bd926",
+    "src/native/graph.rs": "2fd06c9629297feeab33dd287a3184a4e50765746d3c9415509b09b8d817b01c",
+    "src/native/hierarchy.rs": "d7932007aae44f162121934251af7cd56c51c4aa71bca0f2c278815e7daaf587",
+    "src/native/identity.rs": "25bd639fc8ee532f5f64f8d0eb3b4ed67e6368f4b64f8c9a070598aa614e86a1",
+    "src/native/interop.rs": "0b77335f0ae87bd74ee1539d6b82004a4bd5e0e879dce1fed2a905dfc0ed7114",
+    "src/native/metrics.rs": "1b590617d692564060549f25a365bd8f61de7b357902e0c2b20aea515339c4b4",
+    "src/native/mod.rs": "6623cce76ba8e92c8b3153b32b039ff2ee621c6827f7e85cc3d98ed254257a7b",
+    "src/native/query.rs": "422e6ce2e7411198af7c1d011b69f2b59218c3df0f304c2d32d683de0b01813d",
+    "src/native/scale.rs": "674621f2b64f5f75d1a564afde67e4fe69aca048c626a443fc47f3f5b7149d8c",
+    "src/native/sets.rs": "6ffe1ff1094839881706bd3ba476165113ef7385d9ffb8ba1c44812bff77cb26",
+    "src/native/stencil.rs": "cbe95245a04c3ccdd97ae19492bc1c8dfd91d90d5a0015c68c7c1e8412548e67",
+    "src/native/validation.rs": "4aa0fbf98a4ca2b6bf30397c502d9625672d92eee93bed482b7ba329c455ab81",
+    "src/polyhedra.rs": "b14fbe217300fa59fc495395a37cbba580a340f0bd624af24c3975101940e798",
+    "src/projection.rs": "41db0eef9aad5d327211449aa9432608959897fa8bd44f521164225651d71871",
+    "src/spherical.rs": "57c8b57158c88afb40a618c7a3b6ddbce59bafdf37d28fccc6d9e96db9a9c63a",
+    "src/topology.rs": "2386ed6e52a5422a17c5d096dc79a7a3673616bf7db63a8d42e12920407b1c45",
+    "gpu/catalan_dggs_gpu/__init__.py": "8e33324e58e4d167377a61ed15297fa28e89e972916af40a507c3711d8b3b16a",
+    "gpu/catalan_dggs_gpu/benchmark.py": "30fdcff2317851f37aa9783cde6bf566a4086c2f2cf4d8c45dc9795962cea54a",
+    "gpu/catalan_dggs_gpu/conv.py": "c85bf1e0461749be5ea516eb32042260b84d2f93ff3898d5d90db0a426bcca46",
+    "gpu/catalan_dggs_gpu/execution.py": "0e9d21642f513440a207923094202ea3ea8242544d285529c1778e1d132a3266",
+    "gpu/catalan_dggs_gpu/geometric.py": "9d95418145c7a074fad783e281a55975606037c894274f760faa6172790c4f24",
+    "gpu/catalan_dggs_gpu/model_ops.py": "b01bb01cce18bf6026afe94c172b8c8b35efaa4540c6c0455694e45ea7259f6a",
+    "gpu/catalan_dggs_gpu/multiscale.py": "b61dd66ccf7dc5919ff951c3fb2977a7362f825bdf65d869bd50c19d22752544",
+    "gpu/catalan_dggs_gpu/operator_benchmark.py": "87bb50966192634514410edb7437e8e317e365019ac3f050d0e5533c6536fbdf",
+    "gpu/catalan_dggs_gpu/operators.py": "823472bc17c8cadf3061afb46303a04c777250ce1a98253595d00c4efa390ecb",
+    "gpu/catalan_dggs_gpu/ordered_topology.py": "bb62357855c733d769f39a1dae976bf6b04ddf5ab53ddf206f258ceb41dfa146",
+    "gpu/catalan_dggs_gpu/reference.py": "4286eb468c09f27108c3f0fa65ec4b3225f9e06a6dcc98d6a7fce09e60b36f9c",
+    "gpu/catalan_dggs_gpu/reference_operators.py": "6b905e68305e34f4230fb95a1e36dd1e945f94d1743baaa032390234f5f8bb7f",
+    "gpu/catalan_dggs_gpu/stencil.py": "0807848a0e98f40f7407f78aaaab8b358a3b4e64f79ba6111249de4a1cf4147c",
+    "gpu/catalan_dggs_gpu/topology.py": "6dbd4678d11760f3a1d8303317b661e5fb7800dc9316faa5b6d65bdfceea44a7",
+    "gpu/catalan_dggs_gpu/weighted.py": "76636a5c0b8c0080a3ef802ce95ac96dddbe0bd22017648be6602ee0ebf04b7c",
+    "gpu/tests/test_convolution.py": "890c215f6b2b9c8ecbae915f5b9dae4266da766bf8ed2c8cdd81941caf7ba75e",
+    "gpu/tests/test_geometric.py": "1e574d37c16c30621e65da5dcf70a89f2aebd015689f5d1af4286ced88f2a7cf",
+    "gpu/tests/test_model_ops.py": "4ec5cc023444188714158224b8e8981709ad51d5e9ccd31f93bf48a8c103d263",
+    "gpu/tests/test_multiscale.py": "7dce85cddaa05ca9b39bdbd1ea76ae04f41e67b8a3a7b0177cdc16467c02ffd4",
+    "gpu/tests/test_operators.py": "67dd8e623061970ea942bf6a77b4ebdd9ec81c55c36bd0a05e8bbdbe88e97378",
+    "gpu/tests/test_stencil.py": "df95881211062e920f14abc4ad35050645fe11734647f44827233c215bb0d8e3",
+    "gpu/tests/test_topology.py": "7abbb6372a2a659fc7369b67093ff6d2d0f7dd1e42c67ef68af4e772198fb50f"
+  },
+  "log_sha256": {
+    "paper-rust-final-current.txt": "64b374a659a6680075021533395186ac79b50dc789a80a5649b8c65083b8e272",
+    "gpu-final-suite.txt": "ac872b3594a1c2108c804c50bc488c5fa764705e1170918587b66a1dff8be11c",
+    "geometric-native-final.txt": "37e58c38a51212bf7787b3858759b65704dbb90c23b11cd39d6a239ea091ac56",
+    "paper-exporters-final.txt": "12caf18a05e3ce9ebbe802dba286fa333ce5891723dc49b091d067fcf01ea536",
+    "fp64-count-guard-final.txt": "f5d4aad68f3bcb2ad8d57b9e98d35290113a07ad9dd135e71bf90d9da99e8c7f",
+    "ordered-factory-red.txt": "2c4262f283b666ac4cd9c0104e762b97140071d5641adbdde75276a29b98965d",
+    "ordered-factory-green.txt": "71d4aeca518715866dcf48efe6d4263dd34c13de5026695219c81f79c561443d",
+    "report-green.txt": "3074037d53224a145d30f260cacff0f02528e40368bbceb1a54bd4581325a867",
+    "geometric-f64-red.txt": "131f01a0a3d8addeaf06bd1c6028f2b33342e0324cab84b238a4a54d1ab4b905",
+    "geometric-fp64-debug.txt": "d6848bd668b8d9f497344ac5c1e03be65b816d0f00d2f8507baf22e6712c50c4"
+  }
+}

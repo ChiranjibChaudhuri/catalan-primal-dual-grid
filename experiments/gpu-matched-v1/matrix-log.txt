@@ -1,0 +1,12 @@
+{"key": "whole-l2-mean-c16-torch-s1", "status": 0, "seconds": 8.399309635162354}
+{"key": "whole-l2-neighbor-c16-tinygrad-s1", "status": 0, "seconds": 12.204415798187256}
+{"key": "whole-l2-neighbor-c16-torch-s1", "status": 0, "seconds": 9.504570722579956}
+{"key": "whole-l2-composition-c16-tinygrad-s1", "status": 0, "seconds": 33.796164989471436}
+{"key": "whole-l2-composition-c16-torch-s1", "status": 0, "seconds": 16.715933084487915}
+{"key": "whole-l2-laplacian-c16-tinygrad-s1", "status": 0, "seconds": 18.595139741897583}
+{"key": "whole-l2-laplacian-c16-torch-s1", "status": 0, "seconds": 22.230947494506836}
+{"key": "whole-l2-laplacian64-c16-tinygrad-s1", "status": 0, "seconds": 32.66853737831116}
+{"key": "whole-l2-laplacian64-c16-torch-s1", "status": 0, "seconds": 30.816763877868652}
+{"key": "whole-l3-mean-c16-tinygrad-s1", "status": 0, "seconds": 49.37128734588623}
+{"key": "whole-l3-mean-c16-torch-s1", "status": 0, "seconds": 42.032270669937134}
+{"key": "whole-l3-neighbor-c16-tinygrad-s1", "status": 0, "seconds": 76.85399389266968}

@@ -1,0 +1,13 @@
+test_elementary_enclosures_contain_exact_values (__main__.TheoryV2Checks.test_elementary_enclosures_contain_exact_values) ... ok
+test_exact_area_antiderivative_at_u_max (__main__.TheoryV2Checks.test_exact_area_antiderivative_at_u_max) ... ok
+test_full_certificate_tightness_and_recomputation_nesting (__main__.TheoryV2Checks.test_full_certificate_tightness_and_recomputation_nesting) ... ok
+test_straddling_intervals_under_low_ambient_precision (__main__.TheoryV2Checks.test_straddling_intervals_under_low_ambient_precision) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 51.192s
+
+OK
+
+real	0m51.468s
+user	0m0.031s
+sys	0m0.015s

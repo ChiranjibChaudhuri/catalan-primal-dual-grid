@@ -1,0 +1,3 @@
+{"aperture":4,"configuration_id":"5d5eddf278cd77f8b4a7a3465bc7861328b1790d28e8b1fc89db88f2f2219278","geometry":"Some(SliceDice)","kind":"configuration"}
+{"case":"ivea-pentagon","kind":"bounded_disk","radius":3,"seed_lat_lon":[58.39714590743127,-168.79999999999993],"visited_cap":256}
+{"actual_mean_area_m2":1013409.3407807273,"case":"ivea-pentagon","configuration":"5d5eddf278cd77f8b4a7a3465bc7861328b1790d28e8b1fc89db88f2f2219278","count":37,"kind":"correctness","level":12,"pentagons":0,"sha256":"91ffb8f406f65dee0ef4c3aa520c0910913a8e91d8f8c5cfe14e7d767f408b58"}

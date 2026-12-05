@@ -1,0 +1,26 @@
+[
+  {
+    "name": "fig1_defect_scaling",
+    "width_mm": 183,
+    "caption": "All twelve pentagons at every level on the paper R4 base. Legacy interpolation contracts relative pentagon area for apertures 3/7/13; intrinsic transport removes that exponential contraction. Dotted curves are planar asymptotic predictions from the measured level-zero ratio, not fitted curves. Gray shading is the conditional intrinsic asymptotic regular-star band; finite-level ratios need not lie inside it. Each marker averages all twelve symmetric pentagons.",
+    "pdf_sha256": "cdad15a1950025ead80d1279ccf0c13b3a6e5315093f01128d3b8e077ea3f506"
+  },
+  {
+    "name": "fig2_complete_area_tails",
+    "width_mm": 183,
+    "caption": "Complete empirical tail functions of absolute relative area error on the R4 base, including pentagons. Every raw cell value contributes at each threshold; no cells are sampled or discarded. Zero tails cannot appear on a logarithmic axis. Counts are identical between policies within each panel, and differ between aperture families. These finite populations do not certify all deeper levels.",
+    "pdf_sha256": "195fd44f965098601dd7fec2a6ae4e26fe71cf46e1cbc756632832bcce732db5"
+  },
+  {
+    "name": "fig3_population_and_sample_cv",
+    "width_mm": 183,
+    "caption": "Filled markers and solid segments are complete-population CVs on R4. Open markers are pooled CVs for 6,000 sampled IDs (three independent fixed seeds \u00d7 2,000 IDs with replacement); bars give the range of the three per-seed CVs, not confidence intervals. Policies use exactly the same sampled IDs. Sample points are not connected and do not establish a full-population convergence trend. All requested sample queries succeeded.",
+    "pdf_sha256": "ef804428f1929ed271a818c7615f14d72e098912d3e326af0d3cce9d081ef11c"
+  },
+  {
+    "name": "fig4_defect_geometry",
+    "width_mm": 183,
+    "caption": "Actual spherical Voronoi polygons around one original pentagon, shown in a local gnomonic view, for the coarser P base at aperture 3, level 2. P marks the pentagon and its measured relative area. This geographic window is for geometric interpretation; all quantitative distributions use complete populations or explicitly declared samples. Colors use one shared scale, and the polygons are generated independently from the exported sites by SciPy.",
+    "pdf_sha256": "dce236f503cebff935e162ae8afe06893fa3da3d9fcd4c444f382daef1b56264"
+  }
+]

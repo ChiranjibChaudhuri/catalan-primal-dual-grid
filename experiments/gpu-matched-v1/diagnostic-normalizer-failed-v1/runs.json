@@ -1,0 +1,51 @@
+[
+  {
+    "case": "patch128-l4",
+    "op": "laplacian",
+    "channels": 64,
+    "engine": "torch",
+    "returncode": 0
+  },
+  {
+    "case": "whole-l3",
+    "op": "composition",
+    "channels": 16,
+    "engine": "tinygrad",
+    "returncode": 1
+  },
+  {
+    "case": "whole-l3",
+    "op": "composition",
+    "channels": 64,
+    "engine": "tinygrad",
+    "returncode": 1
+  },
+  {
+    "case": "whole-l3",
+    "op": "composition",
+    "channels": 64,
+    "engine": "torch",
+    "returncode": 1
+  },
+  {
+    "case": "whole-l3",
+    "op": "neighbor",
+    "channels": 64,
+    "engine": "tinygrad",
+    "returncode": 1
+  },
+  {
+    "case": "whole-l4",
+    "op": "laplacian",
+    "channels": 16,
+    "engine": "tinygrad",
+    "returncode": 0
+  },
+  {
+    "case": "whole-l4",
+    "op": "laplacian",
+    "channels": 16,
+    "engine": "torch",
+    "returncode": 0
+  }
+]
