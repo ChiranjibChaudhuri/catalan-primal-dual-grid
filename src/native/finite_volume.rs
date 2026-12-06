@@ -229,7 +229,7 @@ impl FiniteVolumeStencil {
     }
 
     /// Export the immutable factory geometry, bound to its grid configuration.
-    /// Active slot k follows topology.indices[i][k+1]; pentagon padding is zero.
+    /// Active slot k follows topology.indices\[i\]\[k+1\]; pentagon padding is zero.
     pub fn to_document(&self, grid: &NativeGrid) -> Result<Value> {
         if self.configuration != grid.configuration_id() {
             return Err(NativeError::Parameter(

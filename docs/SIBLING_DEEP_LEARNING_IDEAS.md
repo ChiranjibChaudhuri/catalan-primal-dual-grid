@@ -6,6 +6,9 @@ not an external novelty or literature review. Sibling repositories remain
 untouched. Adaptations below are independently implemented mathematical ideas,
 without a source/runtime dependency or copied implementation.
 
+Paths such as `terracube-geode/...` name files in sibling projects that are not part of
+this repository and are given only as provenance of the idea.
+
 | Local implementation | Idea | Catalan DGGS disposition |
 | --- | --- | --- |
 | terracube-geode/examples/torch_dl/geode_torch.py: MeshConv, sparse_basis | Export fixed geometric bases once; apply learned channel mixing on GPU | v0.5 HexConv already implements isotropic and local-slot counterparts using gather/GEMM; this stage extends sparse topology across levels |

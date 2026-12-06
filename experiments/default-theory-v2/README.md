@@ -1,8 +1,7 @@
 # Theory v2 exact-real distortion, all-level Delaunay, and mask certificates
 
 Companion evidence bundle extending `experiments/default-theory-v1/` without
-modifying any frozen v1 or manuscript files under `paper/` or
-`experiments/default-theory-v1/`.
+modifying any frozen v1 files under `experiments/default-theory-v1/`.
 
 ## Reproduction
 

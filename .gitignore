@@ -13,3 +13,4 @@ dist/
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+out/

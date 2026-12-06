@@ -1,5 +1,5 @@
 //! Binary exports and bulk point-to-zone lookups for the real-data case
-//! studies of the paper (default aperture-4 Catalan grid, WGS84 authalic).
+//! studies (default aperture-4 Catalan grid, WGS84 authalic).
 //!
 //! Usage:
 //!   case_study_export grid OUTDIR LMIN LMAX VERTMAX

@@ -52,7 +52,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-OUT = ROOT / "output/pdf/figures"
+OUT = ROOT / "out/figures/paper-study-v1"
 STYLE = {"intrinsic": (CATEGORICAL[0], "o", "-"),
          "legacy": (CATEGORICAL[3], "s", "--"), "h3": (CATEGORICAL[5], "^", ":")}
 LABEL = {"intrinsic": "Catalan intrinsic", "legacy": "Catalan legacy", "h3": "H3 sites"}

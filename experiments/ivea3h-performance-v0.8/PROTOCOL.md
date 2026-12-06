@@ -9,7 +9,7 @@ Different grid geometry means equivalent operations, not equal polygons.
 
 * Native: release Rust, separate experiment crate, in-process `Instant`.
   Paper base k=0, aperture 3, interpolating geometry, WGS84 authalic surface.
-* Comparator: installed DGGAL IVEA3H in TerraCube isolated environment,
+* Comparator: installed DGGAL IVEA3H in a separate isolated environment,
   Python 3.11 / DGGAL 0.0.6. Global 0.0.4 is older and excluded. Python
   CFFI wrappers and object allocations are included and explicitly labeled.
   Native Rust and Python binding times are not pure kernel comparisons.

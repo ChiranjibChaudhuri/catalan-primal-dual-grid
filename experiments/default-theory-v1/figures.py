@@ -58,7 +58,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-OUT = ROOT/"output/pdf/figures/default-v1"
+OUT = ROOT/"out/figures/default-v1"
 
 
 def digest(path):

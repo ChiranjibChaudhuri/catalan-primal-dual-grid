@@ -2,11 +2,13 @@
 import json
 import os
 import subprocess
+import sys
 import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-INTERPRETER = Path("C:/Users/<user>/Documents/Chiranjib/TerraCube_DGGS/ivea3h_venv/Scripts/python.exe")
+# Interpreter of a separate environment with dggal 0.0.6 installed (set DGGAL_PYTHON).
+INTERPRETER = Path(os.environ.get("DGGAL_PYTHON", sys.executable))
 start = time.perf_counter_ns()
 with (HERE / "raw/dggal-supplement.jsonl").open("w", encoding="utf-8") as out, (HERE / "raw/dggal-supplement.stderr").open("w", encoding="utf-8") as err:
     process = subprocess.Popen([str(INTERPRETER), str(HERE / "dggal_benchmark.py"), "supplement"], stdout=out, stderr=err)

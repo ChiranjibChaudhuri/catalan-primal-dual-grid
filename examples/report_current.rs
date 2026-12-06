@@ -76,7 +76,7 @@ fn main() {
     let path = std::env::args()
         .nth(1)
         .map(PathBuf::from)
-        .unwrap_or_else(|| PathBuf::from("report/current/data/snapshot.json"));
+        .unwrap_or_else(|| PathBuf::from("out/report-current/snapshot.json"));
     let mut bases = Vec::new();
     let mut metrics = Vec::new();
     for k in 0..=4u8 {

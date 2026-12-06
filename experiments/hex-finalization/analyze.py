@@ -33,7 +33,9 @@ def main():
     lineage={name:read(name+'-lineage-defects.json') for name in ['legacy','balanced','intrinsic']}
     assert all(x['errors']==0 for x in lineage['intrinsic']['populations'])
     assert sum(x['errors'] for x in lineage['balanced']['populations'])>0
-    base=json.loads((ROOT/'report/current/data/snapshot.json').read_text())['bases'][-1]['geometry']
+    snap=ROOT/'out/report-current/snapshot.json'
+    if not snap.exists():raise SystemExit('missing '+str(snap)+'; create it with: cargo run --release --example report_current')
+    base=json.loads(snap.read_text())['bases'][-1]['geometry']
     points=np.array(base['vertices']);faces=np.array(base['faces']);neighbors=set(faces[np.any(faces==0,axis=1)].ravel())-{0}
     p=points[0];q=points[min(neighbors)];r0=float(np.arctan2(np.linalg.norm(np.cross(p,q)),p@q));F=len(faces)
     B=float(5*F*np.tan(np.pi/5)*np.sin(r0)**2/(32*np.pi));q5=float(4*np.cos(np.pi/5)**2/3)

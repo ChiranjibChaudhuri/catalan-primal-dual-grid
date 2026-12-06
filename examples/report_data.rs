@@ -53,7 +53,7 @@ fn csv(root: &Path, name: &str, header: &str) -> Result<BufWriter<File>, Box<dyn
 fn main() -> Result<(), Box<dyn Error>> {
     let arg = std::env::args()
         .nth(1)
-        .unwrap_or_else(|| "report/data/raw".to_string());
+        .unwrap_or_else(|| "out/report-data/raw".to_string());
     let root = Path::new(&arg);
     fs::create_dir_all(root)?;
     let mut areas_csv = csv(

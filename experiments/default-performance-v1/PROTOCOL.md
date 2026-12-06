@@ -15,7 +15,7 @@ A secondary direct slice-and-dice aperture-3 level-5 control has exactly
 The two systems do not have identical polygons or cell orientation.
 
 Native in-process Instant timings exclude startup; DGGAL uses the existing
-TerraCube isolated Python 3.11 environment. Its public wrappers and direct
+separate isolated Python 3.11 environment (path given by `DGGAL_PYTHON`). Its public wrappers and direct
 CFFI reused buffers are separate measurements. Direct CFFI retains Python
 loop/call overhead. Ratios describe observed API batches on this host,
 not pure geometry kernels, GPU performance or universal speed.

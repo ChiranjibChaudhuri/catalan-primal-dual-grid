@@ -7,7 +7,7 @@ every timing group, including min/max and errors. `raw/` retains every
 sample, warmup, error and source/runtime manifest.
 
 All measurements are CPU and in-process. Native is optimized Rust; IVEA is
-installed DGGAL 0.0.6 in the existing TerraCube Python 3.11 environment.
+installed DGGAL 0.0.6 in the separate isolated Python 3.11 environment.
 Direct CFFI buffers and the public wrapper are recorded separately. No
 DGGAL dependency was added to the native package. Construction timings
 create fresh grid objects after runtime/module setup; process import and
@@ -36,11 +36,8 @@ and after measurement, and rejects source changes during compilation.
 query cache is enabled by `HexQuery::new`; no benchmark-only production
 toggle or runtime dependency exists.
 
-The comparator's existing interpreter is:
-
-```text
-C:/Users/<user>/Documents/Chiranjib/TerraCube_DGGS/ivea3h_venv/Scripts/python.exe
-```
+The comparator is a Python 3.11 interpreter with dggal 0.0.6 installed (set
+`DGGAL_PYTHON` to it for `run_dggal_bounded.py`).
 
 Run `dggal_benchmark.py quiet` with it for the bounded low-level subset.
 `run_dggal_bounded.py` runs the safe radius-three supplemental BFS with a
