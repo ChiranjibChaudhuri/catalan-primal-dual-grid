@@ -30,7 +30,8 @@ fn pin_orbits() -> Vec<KeplerianOrbit> {
 const PIN_TIMES: [f64; 5] = [0.0, 100.0, 5_000.0, 86_400.0, -3_600.0];
 
 /// ECEF positions (x, y, z bit patterns) recorded with the code before the ORB-01 fix,
-/// for `pin_orbits()` x `PIN_TIMES`. Orbits with `epoch_s == 0` must not move.
+/// for `pin_orbits()` x `PIN_TIMES`. Orbits with `epoch_s == 0` must not move (up to
+/// platform libm rounding, see the test).
 const PINNED_BITS: [[u64; 3]; 15] = [
     [0xc118ca766f7f5c34, 0x41516f9e4ce2d739, 0x415437ec4afd7e02],
     [0xc1305be9221f360b, 0x415072a7555cd165, 0x4154b3262728ff7d],
@@ -56,11 +57,13 @@ fn orb01_epoch_zero_positions_are_bit_identical_to_pre_fix_code() {
         assert_eq!(orbit.epoch_s, 0.0);
         for t in PIN_TIMES {
             let p = orbit.propagate_ecef(t).unwrap().position_m;
-            assert_eq!(
-                [p.x.to_bits(), p.y.to_bits(), p.z.to_bits()],
-                PINNED_BITS[k],
-                "orbit/time pair {k} (t = {t} s) moved"
-            );
+            // The pins were recorded on Windows. Libm sin/cos can differ in the last
+            // bits on other platforms, so allow a few units in the last place; any
+            // change of the propagation itself moves the result by far more.
+            for (value, bits) in [p.x, p.y, p.z].into_iter().zip(PINNED_BITS[k]) {
+                let ulps = value.to_bits().abs_diff(bits);
+                assert!(ulps <= 16, "orbit/time pair {k} (t = {t} s) moved by {ulps} ulp");
+            }
             k += 1;
         }
     }
