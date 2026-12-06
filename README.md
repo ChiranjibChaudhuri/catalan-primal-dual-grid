@@ -1,14 +1,25 @@
 # Catalan primal–dual grid
 
-A predominantly hexagonal discrete global grid on the sphere built on the
-pentakis dodecahedron (a Catalan solid): spherical Voronoi zones of mapped
-lattice sites with certified level-independent area bounds, conservative
-transfer between non-nested levels, and optional GPU operators. Native Rust
-core, command-line tool and Python/tinygrad operator package.
+A software package for a predominantly hexagonal discrete global grid system
+(DGGS) on the sphere. The grid is built on the pentakis dodecahedron (a
+Catalan solid), refined with aperture 3, 4, 7 or 13, and mapped onto the
+sphere; its zones are the spherical Voronoi cells of the mapped lattice sites
+(the dual of the mapped triangulation), with exactly twelve pentagons and
+certified level-independent area bounds. The package provides conservative
+transfer between non-nested levels and optional GPU operators.
 
-**Status:** Research software accompanying a manuscript submitted to Computer
-Aided Geometric Design (preprint: arXiv, link to be added). Interfaces and
-identifiers may still change before an archived release.
+It consists of a native Rust core library, the `mbd` command-line tool, a C-ABI
+FFI crate, an optional Python/tinygrad operator package, examples, tests,
+documentation and the experiments behind the published numbers.
+
+**Status:** Research software. Interfaces and identifiers may still change
+before an archived release. The construction and its theory are described in
+the paper "A Catalan primal–dual grid on the sphere: Voronoi zones with
+certified level-independent area bounds" (Chaudhuri; preprint on arXiv, link
+to be added; submitted to *Computer Aided Geometric Design*). The numbers,
+tables and figures of that paper are reproduced by
+[`reproducibility/primal-dual-grid/`](reproducibility/primal-dual-grid); see
+[Reproducing the CAGD paper results](#reproducing-the-cagd-paper-results).
 
 <p align="center">
   <img src="docs/figures/hero_levels.png" width="100%"
@@ -50,181 +61,63 @@ differs from direct quantization by a minimum net redistribution of
 The construction extends the triangular mesh-based DGGS of Wecker, Hall and
 Samavati (2024), whose slice-and-dice base this repository also reproduces.
 
-## Key properties
+## Features
 
-Proved in the accompanying analysis (exact real arithmetic, unit sphere), with
-constants certified by outward-rounded interval arithmetic
-(`reproducibility/primal-dual-grid/data/analysis/recert/`):
-
-- **Intrinsic triangulation.** For a ∈ {3, 4, 7, 13} every level is a
-  simplicial, conforming triangulation with twelve degree-five vertices and
-  N<sub>L</sub> = 30·a<sup>L</sup> + 2 sites.
-- **Level-independent area bounds.** For any bi-Lipschitz realization, the
-  normalized true nearest-site cell areas N<sub>L</sub>·|cell|/4π are bounded
-  above and below independently of level. For the slice-and-dice map the
-  certified constants give 0.705025 ≤ normalized area ≤ 1.646074 for every
-  aperture and level, including the pentagons. These are worst-case bounds,
-  much wider than the measured spread.
-- **Vanishing area CV.** CV<sub>L</sub> → 0 as L → ∞ for every aperture. For
-  aperture 4 the twelve pentagons set a floor: liminf 2<sup>L</sup>·CV<sub>L</sub>
-  ≥ 0.0693, and the pentagon area tends to about 0.890.
-- **Delaunay at every level (aperture 4).** The site triangulation is strictly
-  spherical Delaunay at every level, so the zones are its dual nearest-site
-  cells (the primal–dual pair).
-- **Conservative transfer.** Restriction and prolongation weights are
-  exact spherical overlap areas between non-nested levels. They are
-  non-negative, preserve constants and conserve totals.
-
-Measured (finite domains; protocols are in the experiment and reproducibility folders):
-
-- Native polygons coincide with the independent Voronoi reference on 21
-  complete configurations (A4 levels 0–6, A3 levels 0–5, A7 and A13 levels
-  0–3; 258,192 zones). At aperture 4, level 8 (1,966,082 zones) the
-  nearest-site residual of every zone is at most 1.9e-10 (rounding level).
-- Area CV of native aperture-4 polygons halves per level: 0.46% at L4,
-  0.029% at L8 (max/min area ratio 1.128), against 13.3% (max/min 2.39) for
-  H3 resolution 5.
-
-Limitations:
-
-- **Not equal-area.** Equal-area designs such as ISEA and HEALPix make a
-  different trade-off. No optimality claim is made.
-- **Non-nested.** Zone boundaries do not nest across levels. Hierarchy
-  transfer uses overlap weights, which differ from direct re-quantization.
-- **Slower lookup.** Point lookup (12–181 µs per point, one thread, L2–L8) is
-  much slower than IVEA3H and H3. Against IVEA3H the native implementation is
-  faster only for zone centres. Those were the original measurements. Since
-  then the lookup path has been optimized without changing any result
-  (`examples/lookup_benchmark.rs`: about 1.4 to 2.4 times faster per point),
-  and bulk lookups run on several threads; lookup remains slower than H3.
-- **Spherical model.** WGS84 coordinates are handled through the authalic
-  sphere. This preserves area but not distances or angles, so a zone is not
-  the ellipsoidal Voronoi cell of its site. Ellipsoidal distances and
-  azimuths are available separately (`geodesic`, `mbd geodesic`). The
-  floating-point implementation is not formally proved.
-
-## Figures
-
-<p align="center">
-  <img src="docs/figures/construction.png" width="85%"
-       alt="Refined primal triangulation and dual at level 2; triangle-area range of slice-and-dice versus gnomonic projection">
-</p>
-
-*Construction. Left: refined primal triangulation T<sub>2</sub> and its
-spherical circumcentric dual H<sub>2</sub>. Right: slice-and-dice versus naive
-central projection, comparing the spherical areas of geodesic triangles at
-level 4 and the max/min ratio across levels.*
-
-<p align="center">
-  <img src="docs/figures/geometric_quality.png" width="100%"
-       alt="Cell-area departure maps at aperture 4 level 4, and area CV against level for four apertures">
-</p>
-
-*Area quality. Left: departure of cell area from the mean at A4 L4
-(CV 0.46%; 99.06% of cells within ±0.5%). The deficits form star patterns
-around the pentagons and along the seed-triangle edges. Right: population
-area CV against level for apertures 3, 4, 7 and 13.*
-
-<p align="center">
-  <img src="docs/figures/case_studies.png" width="100%"
-       alt="Relief, population and earthquake fields on level-5 globes and level-8 maps of central Japan">
-</p>
-
-*Three open datasets on the same zones. Columns: ETOPO 2022 zone-mean
-elevation, GHS-POP 2020 population density, and USGS M≥4.5 events in 2024.
-Top: level 5 (30,722 zones). Bottom: level 8 over central Japan
-(10,358 zones), with Natural Earth coastline.*
-
-<p align="center">
-  <img src="docs/figures/h3_comparison.png" width="100%"
-       alt="Rhine–Meuse delta population on Catalan level 8 and H3 resolution 5; histogram of normalized cell areas">
-</p>
-
-*Comparison with H3 (h3-py 4.4.2). Left: population density over the
-Rhine–Meuse delta on Catalan L8 (617 zones) and on H3 resolution 5. Right:
-normalized cell areas. Catalan L8 native polygons have a CV of 0.029%
-(all 1,966,082 zones); H3 resolution 5 has 13.3%.*
-
-<table>
-  <tr>
-    <td width="38%" valign="top">
-      <img src="docs/figures/architecture.png" width="100%"
-           alt="System architecture from construction to GIS and deep-learning outputs">
-    </td>
-    <td width="62%" valign="top">
-      <img src="docs/figures/gpu_operators.png" width="100%"
-           alt="Hexagon and pentagon convolution stencils and a multiscale restriction/prolongation hierarchy">
-      <p><em>Left: architecture, from construction through the Rust core,
-      interfaces and stencils to GIS and deep-learning outputs (29 CLI
-      commands; 58 DGGAL reference methods mapped). Right: 7-tap hexagon and
-      6-tap pentagon stencils in native neighbour-slot order, and L4 → L3 → L2
-      restriction and prolongation used by the multiscale GPU operators.</em></p>
-    </td>
-  </tr>
-</table>
-
-## Selected results
-
-Numbers are from the evaluation that accompanies this software; the
-CAGD-paper subset is regenerated from [`reproducibility/primal-dual-grid/`](reproducibility/primal-dual-grid).
-Timings are for one machine and are expected to reproduce in order of
-magnitude and ordering, not in exact medians.
-
-| Quantity | Catalan DGGS (A4) | Reference |
-|---|---|---|
-| Zones at level L | 30·4<sup>L</sup> + 2 (12 pentagons) | — |
-| Level 8: zones, mean area | 1,966,082; 259.4 km² | H3 r5: 2,016,842; 252.9 km² |
-| Area CV, native polygons | L4 0.46%; L8 0.029% | H3 r5 13.3% |
-| Max/min area ratio | L8 1.128 | H3 r5 2.388 |
-| Native polygon vs independent Voronoi reference | 17,848 / 17,848 zones (14 configurations) | — |
-| Relative mass error of transfers (population) | ≤ 9.7 × 10<sup>−16</sup> | — |
-| Minimum net redistribution vs direct quantization, adjacent levels | 8.79–10.98% (overlap restriction, area ratio ≈ 4) | H3 logical parent 2.56–3.34% (area ratio ≈ 7) |
-| Point lookup per point | 12–181 µs (native, L2–L8, 1 thread) | H3 via Python 1.9–3.3 µs |
-| IVEA3H time / native time | centres 2.44; polygons 0.75; neighbours 0.24; lookups 0.03 | DGGAL IVEA3H |
-| Wecker et al. base, 15,360 triangles | area CV 0.663269%, range 0.93272–1.03364 | matches published values |
-| GPU: PyTorch CUDA graph vs tinygrad TinyJit | PyTorch faster in 106 of 110 paired rows (median PyTorch/tinygrad time ratio 0.218) | gpu-matched-v1 |
-
-## Repository layout
-
-| Path | Contents |
-|---|---|
-| [`src/`](src) | Rust crate `catalan_dggs`: meshes, slice-and-dice map, hexagonal duals, native grid API, lookup, export, plus `amr` (2:1 red-green conforming primal-Delaunay / dual-Voronoi AMR), `spatiotemporal` (CFL-coupled 128-bit 4D indexing), `dec` (mimetic DEC, spherical HHD, and TRiSK shallow-water solver), `smooth_map` ($I_h$-symmetric $C^1$-smooth analytic map), `codec` (conservation-guaranteed spherical wavelet Zarr-V3 shard codec), `remap` (universal spherical polygon-overlay conservative remapper), `orbital` (4D LEO satellite swath & 3D+1D UAV corridor indexing), `native::region` (polygon, path and metric-disk covering), `native::bulk` (multi-threaded bulk queries), and `geodesic` (WGS84 geodesics) |
-| [`crates/catalan-dggs-ffi/`](crates/catalan-dggs-ffi) | Zero-external-dependency C-ABI `cdylib` exposing bulk zero-copy lookup, spatiotemporal encoding, and conservative remapping |
-| [`src/bin/`](src/bin) | `mbd` command-line tool |
-| [`examples/`](examples) | Executable examples and exporters (`inspect`, `case_study_export`, `lookup_site_count`, …) |
-| [`tests/`](tests) | Integration and property tests |
-| [`gpu/`](gpu/README.md) | Optional Python package `catalan_dggs_gpu` (tinygrad operators, plus host/PyTorch `multigrid`, `torch_ops`, `amr`, `dec`, `optimal_transport`, `attention`, `codec`, `interop`, and `privacy` modules) |
-| [`experiments/`](experiments) | Versioned evidence bundles (theory certificates, CPU/GPU benchmarks, equivalence studies); [`experiments/proofs/`](experiments/proofs) holds the shared interval-arithmetic and exact-mask utilities used by the certificates |
-| [`reproducibility/primal-dual-grid/`](reproducibility/primal-dual-grid) | Scripts, recorded results and rendered figures for the CAGD paper (re-certification, complete-population validation, cross-grid comparison, figures, tables) |
-| [`docs/`](docs) | Design, mathematics, API, validation and literature notes |
-| [`scripts/`](scripts) | Validation and mutation-testing scripts |
-
-The Cargo package is `catalan-dggs`; Rust imports use `catalan_dggs`. The
-original v1 fingerprint domain separator and the `urn:samavati-mbd:1:` data
-namespace are kept so that existing zone IDs and scalar data documents remain
-valid. The name credits the original MBD authors.
+- **Grid construction.** Aperture 3, 4, 7 and 13 primal lattices on the
+  pentakis dodecahedron; vertex-oriented slice-and-dice map (and an
+  I<sub>h</sub>-symmetric C<sup>1</sup>-smooth variant); hexagon/pentagon
+  Voronoi zones; exact integer indexing and stable text IDs.
+- **Native grid API** (`catalan_dggs::native`). Point to zone lookup, zone
+  centres, polygons, neighbours with reciprocal slots, areas and metrics,
+  hierarchy relations, compaction, GeoJSON export, polygon/path/disk covering
+  and multi-threaded bulk queries.
+- **Conservative transfer.** Exact spherical overlap-area weights between
+  non-nested levels; universal polygon-overlay remapping from latitude–longitude
+  rasters (`remap`).
+- **Further modules.** Conforming adaptive refinement (`amr`), mimetic discrete
+  exterior calculus and a shallow-water solver (`dec`), a conservation-guaranteed
+  wavelet shard codec (`codec`), space-time and satellite-swath indexing
+  (`spatiotemporal`, `orbital`) and WGS84 geodesics (`geodesic`).
+- **`mbd` command-line tool.** Zone lookup, GeoJSON export, regions, hierarchy,
+  stencils, validation, remapping and more (`mbd --help` lists all commands).
+- **C-ABI FFI crate** ([`crates/catalan-dggs-ffi/`](crates/catalan-dggs-ffi)).
+  Bulk zero-copy lookup, spatiotemporal encoding and conservative remapping.
+- **Optional GPU operators** (Python package `catalan_dggs_gpu`). Hexagon and
+  pentagon convolution stencils, multiscale restriction/prolongation, finite-volume
+  operators and PyTorch interoperability on tinygrad/CUDA.
+- **Validation material.** Interval-arithmetic certificates, an independent
+  Voronoi reference, comparisons with H3, ISEA3H, IVEA3H and rHEALPix, and
+  recorded benchmark bundles under [`experiments/`](experiments/).
 
 ## Installation
 
 Requirements: Rust 1.85 or later (the paper used 1.98.0; `Cargo.lock` is
-committed). Python is needed only for the GPU package and the reproducibility scripts.
+committed). Python 3.11 or later is needed only for the GPU package and the
+reproducibility scripts.
 
 ```text
+git clone https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid
+cd catalan-primal-dual-grid
 cargo build --release --locked --bin mbd
 cargo run --release --bin mbd -- --help
 ```
 
-There is no DGGAL runtime dependency. Optional GPU package, in an isolated
-environment (pins tinygrad 0.14.0 and NumPy 2.2.6; PyTorch is an optional
-extra used only for interoperability and reference benchmarks):
+The crate is used as a library by path or git dependency (it is not published
+on crates.io). There is no DGGAL runtime dependency.
+
+Optional GPU package, in an isolated environment (pins tinygrad 0.14.0 and
+NumPy 2.2.6; PyTorch is an optional extra used only for interoperability and
+reference benchmarks):
 
 ```text
 python -m venv target/tinygrad-venv
-target/tinygrad-venv/Scripts/python -m pip install -e gpu
+target/tinygrad-venv/Scripts/python -m pip install -e gpu     # Windows
+target/tinygrad-venv/bin/python -m pip install -e gpu         # Linux, macOS
 ```
 
-CUDA is the default tinygrad device; no GPU driver is installed by the
-package. See [`gpu/README.md`](gpu/README.md).
+The tinygrad operators default to the CUDA device; no GPU driver is installed
+by the package. The Python package reads grid topology from the `mbd` binary,
+so build it first. See [`gpu/README.md`](gpu/README.md).
 
 ## Quick start
 
@@ -251,7 +144,7 @@ mbd cover region.geojson 8 --mode center      # polygon -> cells (also intersect
 mbd trace route.geojson 8                     # line -> cells in path order
 mbd buffer 48.85,2.35 100000 8                # cells within 100 km of a point
 mbd geodesic 45.5,-73.6 48.85,2.35            # WGS84 distance and azimuths
-mbd remap-latlon field.json 6 --nlon 360 --nlat 180
+mbd remap-latlon field.json 5 --nlon 360 --nlat 180
 mbd codec-encode field.json -o field.shard --level 5 --coarse-level 2 --tolerance 1e-3
 mbd dec-complex 3 -o dec.json                 # also amr-mesh, st-encode, st-decode, swath
 ```
@@ -352,6 +245,25 @@ Bulk calls read the thread count from `CATALAN_NUM_THREADS`, or from
 `native::bulk::set_default_threads`; batches under 2,048 items stay on the
 calling thread.
 
+### Python
+
+The Python package builds on the topology exported by `mbd` (here a 1,922-zone
+level-3 grid) and runs on any tinygrad device; the CPU device is used below, and
+the tested path is CUDA.
+
+```python
+from catalan_dggs_gpu import Stencil, HexConv
+from tinygrad import Tensor
+
+s = Stencil.from_native("target/release/mbd", 3)   # target/release/mbd.exe on Windows
+x = Tensor.randn(1, s.input_count, 4, device="CPU")
+conv = HexConv(s, 4, 8, mode="isotropic", dtype="float32", device="CPU")
+y = conv(x)                                         # shape (1, 1922, 8)
+```
+
+See [`gpu/README.md`](gpu/README.md) for training, inference replay,
+hierarchy operators, finite-volume operators and the extended modules.
+
 ### Numerical conventions
 
 - Index combinatorics and rational encoding are exact. Spherical coordinates,
@@ -361,6 +273,212 @@ calling thread.
 - Resolutions 0–30 are supported, subject to checked u64 domain sizes. Fine
   levels support bounded, budgeted queries, not whole-globe materialization.
   Requests that exceed the limits fail with an error.
+
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| [`src/`](src/) | Rust crate `catalan_dggs`: meshes, slice-and-dice map, hexagonal duals, native grid API, lookup, export, plus `amr` (2:1 red-green conforming primal-Delaunay / dual-Voronoi AMR), `spatiotemporal` (CFL-coupled 128-bit 4D indexing), `dec` (mimetic DEC, spherical HHD, and TRiSK shallow-water solver), `smooth_map` ($I_h$-symmetric $C^1$-smooth analytic map), `codec` (conservation-guaranteed spherical wavelet Zarr-V3 shard codec), `remap` (universal spherical polygon-overlay conservative remapper), `orbital` (4D LEO satellite swath & 3D+1D UAV corridor indexing), `native::region` (polygon, path and metric-disk covering), `native::bulk` (multi-threaded bulk queries), and `geodesic` (WGS84 geodesics) |
+| [`crates/catalan-dggs-ffi/`](crates/catalan-dggs-ffi) | Zero-external-dependency C-ABI `cdylib` exposing bulk zero-copy lookup, spatiotemporal encoding, and conservative remapping |
+| [`src/bin/`](src/bin) | `mbd` command-line tool |
+| [`examples/`](examples/) | Executable examples and exporters (`inspect`, `case_study_export`, `lookup_site_count`, …) |
+| [`tests/`](tests/) | Integration and property tests |
+| [`gpu/`](gpu/README.md) | Optional Python package `catalan_dggs_gpu` (tinygrad operators, plus host/PyTorch `multigrid`, `torch_ops`, `amr`, `dec`, `optimal_transport`, `attention`, `codec`, `interop`, and `privacy` modules) |
+| [`experiments/`](experiments/) | Versioned evidence bundles (theory certificates, CPU/GPU benchmarks, equivalence studies); [`experiments/proofs/`](experiments/proofs) holds the shared interval-arithmetic and exact-mask utilities used by the certificates |
+| [`reproducibility/primal-dual-grid/`](reproducibility/primal-dual-grid) | Scripts, recorded results and rendered figures that reproduce the CAGD paper (re-certification, complete-population validation, cross-grid comparison, figures, tables) |
+| [`docs/`](docs/) | Design, mathematics, API, validation and literature notes |
+| [`.github/workflows/`](.github/workflows) | Continuous integration (Rust build and tests on Linux and Windows, Python import check) |
+| [`scripts/`](scripts/) | Validation and mutation-testing scripts |
+
+The Cargo package is `catalan-dggs`; Rust imports use `catalan_dggs`. The
+original v1 fingerprint domain separator and the `urn:samavati-mbd:1:` data
+namespace are kept so that existing zone IDs and scalar data documents remain
+valid. The name credits the original MBD authors.
+
+## Key properties
+
+Proved in the accompanying analysis (exact real arithmetic, unit sphere), with
+constants certified by outward-rounded interval arithmetic
+(`reproducibility/primal-dual-grid/data/analysis/recert/`):
+
+- **Intrinsic triangulation.** For a ∈ {3, 4, 7, 13} every level is a
+  simplicial, conforming triangulation with twelve degree-five vertices and
+  N<sub>L</sub> = 30·a<sup>L</sup> + 2 sites.
+- **Level-independent area bounds.** For any bi-Lipschitz realization, the
+  normalized true nearest-site cell areas N<sub>L</sub>·|cell|/4π are bounded
+  above and below independently of level. For the slice-and-dice map the
+  certified constants give 0.705025 ≤ normalized area ≤ 1.646074 for every
+  aperture and level, including the pentagons. These are worst-case bounds,
+  much wider than the measured spread.
+- **Vanishing area CV.** CV<sub>L</sub> → 0 as L → ∞ for every aperture. For
+  aperture 4 the twelve pentagons set a floor: liminf 2<sup>L</sup>·CV<sub>L</sub>
+  ≥ 0.0693, and the pentagon area tends to about 0.890.
+- **Delaunay at every level (aperture 4).** The site triangulation is strictly
+  spherical Delaunay at every level, so the zones are its dual nearest-site
+  cells (the primal–dual pair).
+- **Conservative transfer.** Restriction and prolongation weights are
+  exact spherical overlap areas between non-nested levels. They are
+  non-negative, preserve constants and conserve totals.
+
+Measured (finite domains; protocols are in the experiment and reproducibility folders):
+
+- Native polygons coincide with the independent Voronoi reference on 21
+  complete configurations (A4 levels 0–6, A3 levels 0–5, A7 and A13 levels
+  0–3; 258,192 zones). At aperture 4, level 8 (1,966,082 zones) the
+  nearest-site residual of every zone is at most 1.9e-10 (rounding level).
+- Area CV of native aperture-4 polygons halves per level: 0.46% at L4,
+  0.029% at L8 (max/min area ratio 1.128), against 13.3% (max/min 2.39) for
+  H3 resolution 5.
+
+Limitations:
+
+- **Not equal-area.** Equal-area designs such as ISEA and HEALPix make a
+  different trade-off. No optimality claim is made.
+- **Non-nested.** Zone boundaries do not nest across levels. Hierarchy
+  transfer uses overlap weights, which differ from direct re-quantization.
+- **Slower lookup.** Point lookup (12–181 µs per point, one thread, L2–L8) is
+  much slower than IVEA3H and H3. Against IVEA3H the native implementation is
+  faster only for zone centres. Those were the original measurements. Since
+  then the lookup path has been optimized without changing any result
+  (`examples/lookup_benchmark.rs`: about 1.4 to 2.4 times faster per point),
+  and bulk lookups run on several threads; lookup remains slower than H3.
+- **Spherical model.** WGS84 coordinates are handled through the authalic
+  sphere. This preserves area but not distances or angles, so a zone is not
+  the ellipsoidal Voronoi cell of its site. Ellipsoidal distances and
+  azimuths are available separately (`geodesic`, `mbd geodesic`). The
+  floating-point implementation is not formally proved.
+
+## Selected results
+
+Numbers are from the evaluation that accompanies this software; the
+CAGD-paper subset is regenerated from [`reproducibility/primal-dual-grid/`](reproducibility/primal-dual-grid).
+Timings are for one machine and are expected to reproduce in order of
+magnitude and ordering, not in exact medians.
+
+| Quantity | Catalan DGGS (A4) | Reference |
+|---|---|---|
+| Zones at level L | 30·4<sup>L</sup> + 2 (12 pentagons) | — |
+| Level 8: zones, mean area | 1,966,082; 259.4 km² | H3 r5: 2,016,842; 252.9 km² |
+| Area CV, native polygons | L4 0.46%; L8 0.029% | H3 r5 13.3% |
+| Max/min area ratio | L8 1.128 | H3 r5 2.388 |
+| Native polygon vs independent Voronoi reference | 17,848 / 17,848 zones (14 configurations) | — |
+| Relative mass error of transfers (population) | ≤ 9.7 × 10<sup>−16</sup> | — |
+| Minimum net redistribution vs direct quantization, adjacent levels | 8.79–10.98% (overlap restriction, area ratio ≈ 4) | H3 logical parent 2.56–3.34% (area ratio ≈ 7) |
+| Point lookup per point | 12–181 µs (native, L2–L8, 1 thread) | H3 via Python 1.9–3.3 µs |
+| IVEA3H time / native time | centres 2.44; polygons 0.75; neighbours 0.24; lookups 0.03 | DGGAL IVEA3H |
+| Wecker et al. base, 15,360 triangles | area CV 0.663269%, range 0.93272–1.03364 | matches published values |
+| GPU: PyTorch CUDA graph vs tinygrad TinyJit | PyTorch faster in 106 of 110 paired rows (median PyTorch/tinygrad time ratio 0.218) | gpu-matched-v1 |
+
+## Figures
+
+<p align="center">
+  <img src="docs/figures/construction.png" width="85%"
+       alt="Refined primal triangulation and dual at level 2; triangle-area range of slice-and-dice versus gnomonic projection">
+</p>
+
+*Construction. Left: refined primal triangulation T<sub>2</sub> and its
+spherical circumcentric dual H<sub>2</sub>. Right: slice-and-dice versus naive
+central projection, comparing the spherical areas of geodesic triangles at
+level 4 and the max/min ratio across levels.*
+
+<p align="center">
+  <img src="docs/figures/geometric_quality.png" width="100%"
+       alt="Cell-area departure maps at aperture 4 level 4, and area CV against level for four apertures">
+</p>
+
+*Area quality. Left: departure of cell area from the mean at A4 L4
+(CV 0.46%; 99.06% of cells within ±0.5%). The deficits form star patterns
+around the pentagons and along the seed-triangle edges. Right: population
+area CV against level for apertures 3, 4, 7 and 13.*
+
+<p align="center">
+  <img src="docs/figures/case_studies.png" width="100%"
+       alt="Relief, population and earthquake fields on level-5 globes and level-8 maps of central Japan">
+</p>
+
+*Three open datasets on the same zones. Columns: ETOPO 2022 zone-mean
+elevation, GHS-POP 2020 population density, and USGS M≥4.5 events in 2024.
+Top: level 5 (30,722 zones). Bottom: level 8 over central Japan
+(10,358 zones), with Natural Earth coastline.*
+
+<p align="center">
+  <img src="docs/figures/h3_comparison.png" width="100%"
+       alt="Rhine–Meuse delta population on Catalan level 8 and H3 resolution 5; histogram of normalized cell areas">
+</p>
+
+*Comparison with H3 (h3-py 4.4.2). Left: population density over the
+Rhine–Meuse delta on Catalan L8 (617 zones) and on H3 resolution 5. Right:
+normalized cell areas. Catalan L8 native polygons have a CV of 0.029%
+(all 1,966,082 zones); H3 resolution 5 has 13.3%.*
+
+<table>
+  <tr>
+    <td width="38%" valign="top">
+      <img src="docs/figures/architecture.png" width="100%"
+           alt="System architecture from construction to GIS and deep-learning outputs">
+    </td>
+    <td width="62%" valign="top">
+      <img src="docs/figures/gpu_operators.png" width="100%"
+           alt="Hexagon and pentagon convolution stencils and a multiscale restriction/prolongation hierarchy">
+      <p><em>Left: architecture, from construction through the Rust core,
+      interfaces and stencils to GIS and deep-learning outputs (the figure
+      shows the original 29 CLI commands; `mbd --help` lists the current 42;
+      58 DGGAL reference methods mapped). Right: 7-tap hexagon and
+      6-tap pentagon stencils in native neighbour-slot order, and L4 → L3 → L2
+      restriction and prolongation used by the multiscale GPU operators.</em></p>
+    </td>
+  </tr>
+</table>
+
+## Testing
+
+Full release test suite:
+
+```text
+cargo test --release --locked
+```
+
+The complete maintenance set:
+
+```text
+cargo fmt --check
+cargo clippy --all-targets -- -D warnings
+cargo test --all-targets
+cargo test --doc
+cargo test --release --all-targets -- --include-ignored
+python scripts/mutation_check.py
+```
+
+The separately marked stress test constructs 65,612 dual cells over 131,220
+triangles and checks every cell centre, the total area and a
+higher-resolution MBD base. The mutation script introduces selected faults,
+checks that the tests detect them and restores the source in a `finally`
+block. Run it with no other builds or edits in progress. The GPU package
+tests run on actual CUDA:
+`target/tinygrad-venv/Scripts/python -m unittest discover -s gpu/tests`.
+See [docs/TESTING.md](docs/TESTING.md).
+
+## Further documentation
+
+| Topic | Document |
+|---|---|
+| Default primal–dual grid | [docs/PRIMAL_DUAL_DEFAULT.md](docs/PRIMAL_DUAL_DEFAULT.md) |
+| Native API, CLI, resource limits | [docs/NATIVE_API.md](docs/NATIVE_API.md), [docs/NATIVE_ANALYSIS.md](docs/NATIVE_ANALYSIS.md) |
+| Mathematics and design | [docs/MATHEMATICS.md](docs/MATHEMATICS.md), [docs/DESIGN.md](docs/DESIGN.md), [docs/ANALYTIC_MULTIPLE_APERTURES.md](docs/ANALYTIC_MULTIPLE_APERTURES.md) |
+| Stable identifiers | [docs/STABLE_IDS.md](docs/STABLE_IDS.md) |
+| DGGAL capability mapping (58 methods) | [docs/DGGAL_PARITY_0_4.md](docs/DGGAL_PARITY_0_4.md) |
+| Geometric hierarchy transfer, finite volumes | [docs/GEOMETRIC_HIERARCHY.md](docs/GEOMETRIC_HIERARCHY.md), [docs/FINITE_VOLUME.md](docs/FINITE_VOLUME.md) |
+| GPU operators, embedding provider | [docs/GPU_HIERARCHY_OPERATORS.md](docs/GPU_HIERARCHY_OPERATORS.md), [docs/OPTIONAL_GPU_OPERATORS.md](docs/OPTIONAL_GPU_OPERATORS.md), [docs/EMBEDDING_PROVIDER.md](docs/EMBEDDING_PROVIDER.md) |
+| Wecker–Hall–Samavati reproduction | [docs/PAPER_REPRODUCTION.md](docs/PAPER_REPRODUCTION.md), [docs/QUALITY_ASSESSMENT.md](docs/QUALITY_ASSESSMENT.md) |
+| Historical intrinsic hexagonal reference | [docs/HEX_INTRINSIC.md](docs/HEX_INTRINSIC.md), [docs/HEX_A3.md](docs/HEX_A3.md), [experiments/hex-finalization](experiments/hex-finalization/README.md) |
+| Literature review | [docs/LITERATURE_REVIEW.md](docs/LITERATURE_REVIEW.md) |
+
+Earlier evidence bundles (for example
+[IVEA3H v0.8](experiments/ivea3h-performance-v0.8/SUMMARY.md),
+[model equivalence v0.7](experiments/model-equivalence-v0.7/NOTES.md),
+[hierarchy GPU v0.6](experiments/hierarchy-gpu-v0.6/README.md) and
+[native capabilities v0.3](experiments/native-capabilities-v0.3/README.md))
+are kept unchanged.
 
 ## Reproducing the CAGD paper results
 
@@ -435,7 +553,7 @@ python figures/scripts/fig5_compare.py
 ```
 
 Other theory certificates and evidence bundles have their commands in their
-own `README.md` or `PROTOCOL.md` under [`experiments/`](experiments), for
+own `README.md` or `PROTOCOL.md` under [`experiments/`](experiments/), for
 example the $C^1$-smooth map certificate
 (`python -B experiments/default-theory-v3/certify_smooth_catalan.py`), the CPU
 comparison with DGGAL IVEA3H
@@ -451,7 +569,9 @@ overlap stencils (`stencil OUTDIR L`) and bulk point-to-zone lookups
 ## Datasets
 
 The illustrative case-study figures in [`docs/figures/`](docs/figures) use the
-following open datasets. The raw data are not redistributed.
+following open datasets. The raw data are not redistributed, and the scripts
+that fetch, aggregate and plot them are not part of this repository (only the
+exporter `examples/case_study_export.rs` is).
 
 | Dataset | Version | Licence |
 |---|---|---|
@@ -460,61 +580,19 @@ following open datasets. The raw data are not redistributed.
 | USGS ANSS ComCat, M ≥ 4.5, 2024 (6,397 events) | FDSN event service 2.8.2 | US Government work, public domain |
 | Natural Earth admin-0 countries 1:50m, coastline 1:10m | v5.1.1 / v5.0.0-pre9 | Public domain |
 
-## Testing
-
-```text
-cargo fmt --check
-cargo clippy --all-targets -- -D warnings
-cargo test --all-targets
-cargo test --doc
-cargo test --release --all-targets -- --include-ignored
-python scripts/mutation_check.py
-```
-
-The separately marked stress test constructs 65,612 dual cells over 131,220
-triangles and checks every cell centre, the total area and a
-higher-resolution MBD base. The mutation script introduces selected faults,
-checks that the tests detect them and restores the source in a `finally`
-block. Run it with no other builds or edits in progress. The GPU package
-tests run on actual CUDA:
-`target/tinygrad-venv/Scripts/python -m unittest discover -s gpu/tests`.
-See [docs/TESTING.md](docs/TESTING.md).
-
-## Further documentation
-
-| Topic | Document |
-|---|---|
-| Default primal–dual grid | [docs/PRIMAL_DUAL_DEFAULT.md](docs/PRIMAL_DUAL_DEFAULT.md) |
-| Native API, CLI, resource limits | [docs/NATIVE_API.md](docs/NATIVE_API.md), [docs/NATIVE_ANALYSIS.md](docs/NATIVE_ANALYSIS.md) |
-| Mathematics and design | [docs/MATHEMATICS.md](docs/MATHEMATICS.md), [docs/DESIGN.md](docs/DESIGN.md), [docs/ANALYTIC_MULTIPLE_APERTURES.md](docs/ANALYTIC_MULTIPLE_APERTURES.md) |
-| Stable identifiers | [docs/STABLE_IDS.md](docs/STABLE_IDS.md) |
-| DGGAL capability mapping (58 methods) | [docs/DGGAL_PARITY_0_4.md](docs/DGGAL_PARITY_0_4.md) |
-| Geometric hierarchy transfer, finite volumes | [docs/GEOMETRIC_HIERARCHY.md](docs/GEOMETRIC_HIERARCHY.md), [docs/FINITE_VOLUME.md](docs/FINITE_VOLUME.md) |
-| GPU operators, embedding provider | [docs/GPU_HIERARCHY_OPERATORS.md](docs/GPU_HIERARCHY_OPERATORS.md), [docs/OPTIONAL_GPU_OPERATORS.md](docs/OPTIONAL_GPU_OPERATORS.md), [docs/EMBEDDING_PROVIDER.md](docs/EMBEDDING_PROVIDER.md) |
-| Wecker–Hall–Samavati reproduction | [docs/PAPER_REPRODUCTION.md](docs/PAPER_REPRODUCTION.md), [docs/QUALITY_ASSESSMENT.md](docs/QUALITY_ASSESSMENT.md) |
-| Historical intrinsic hexagonal reference | [docs/HEX_INTRINSIC.md](docs/HEX_INTRINSIC.md), [docs/HEX_A3.md](docs/HEX_A3.md), [experiments/hex-finalization](experiments/hex-finalization/README.md) |
-| Literature review | [docs/LITERATURE_REVIEW.md](docs/LITERATURE_REVIEW.md) |
-
-Earlier evidence bundles (for example
-[IVEA3H v0.8](experiments/ivea3h-performance-v0.8/SUMMARY.md),
-[model equivalence v0.7](experiments/model-equivalence-v0.7/NOTES.md),
-[hierarchy GPU v0.6](experiments/hierarchy-gpu-v0.6/README.md) and
-[native capabilities v0.3](experiments/native-capabilities-v0.3/README.md))
-are kept unchanged.
-
 ## Citation
 
-A citation entry will be added together with the arXiv preprint link. Until
-then, please cite this repository. This work builds on the following prior
-work:
+If you use this software, please cite it via [`CITATION.cff`](CITATION.cff)
+(GitHub's "Cite this repository" button) and, once available, the paper cited
+there (arXiv link to be added). This work builds on the following prior work:
 
 - L. Wecker, J. Hall and F. F. Samavati (2024). Constructing efficient
   mesh-based global grid systems with reduced distortions. *ISPRS
   International Journal of Geo-Information* 13(11), 373.
-  https://doi.org/10.3390/ijgi13110373
+  <https://doi.org/10.3390/ijgi13110373>
 - D. van Leeuwen and D. Strebe (2006). A "slice-and-dice" approach to area
   equivalence in polyhedral map projections. *Cartography and Geographic
-  Information Science* 33(4), 269–286. https://doi.org/10.1559/152304006779500687
+  Information Science* 33(4), 269–286. <https://doi.org/10.1559/152304006779500687>
 
 Further background, including the hexagonal prior art behind the
 multi-aperture extensions, is in [docs/LITERATURE_REVIEW.md](docs/LITERATURE_REVIEW.md)
@@ -522,5 +600,5 @@ and [docs/HEX_A3.md](docs/HEX_A3.md).
 
 ## License
 
-The code is released under the [MIT License](LICENSE). The datasets keep their own
+The code is released under the [MIT License](./LICENSE). The datasets keep their own
 licences (see [Datasets](#datasets)).

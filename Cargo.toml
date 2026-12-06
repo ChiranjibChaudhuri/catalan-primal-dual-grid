@@ -3,8 +3,15 @@ name = "catalan-dggs"
 version = "0.5.0"
 edition = "2024"
 rust-version = "1.85"
-description = "Catalan-derived analytical mesh DGGS with native triangular and multi-aperture hexagonal grids"
+description = "Catalan primal-dual discrete global grid system on the sphere: pentakis-dodecahedron-based Voronoi zones with level-independent area bounds, apertures 3/4/7/13, conservative transfer and mbd CLI"
+authors = ["Chiranjib Chaudhuri"]
 license = "MIT"
+repository = "https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid"
+homepage = "https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid"
+readme = "README.md"
+keywords = ["dggs", "geospatial", "sphere", "voronoi", "hexagonal-grid"]
+categories = ["science::geo", "mathematics", "command-line-utilities"]
+include = ["/src/**", "/tests/**", "/examples/**", "/docs/dggal-method-map.json", "/README.md", "/LICENSE", "/CHANGELOG.md", "/CITATION.cff", "/Cargo.toml", "/Cargo.lock"]
 
 [features]
 # Rejected research comparator, excluded from the supported geometry choices.

@@ -21,13 +21,13 @@ hexagon/pentagon adjacency. It supports FP32/FP16 channel mixing, depthwise
 operators, ordinary tinygrad autograd and fixed-shape inference replay.
 The Rust core exports integer topology and retains its existing geometry/IDs.
 
-The current development branch also includes exact heterogeneous hierarchy
+The package also includes exact heterogeneous hierarchy
 topology, cross-level convolution, mean/sum/max pooling, graph Laplacian and
 diffusion, multihop polynomial convolution, and redundant coarse/detail
 reconstruction. See [the hierarchy/operator guide](../docs/GPU_HIERARCHY_OPERATORS.md)
 and [sibling deep-learning ideas](../docs/SIBLING_DEEP_LEARNING_IDEAS.md).
 
-The current branch adds [geometric hierarchy transfer](../docs/GEOMETRIC_HIERARCHY.md):
+The package also provides [geometric hierarchy transfer](../docs/GEOMETRIC_HIERARCHY.md):
 fixed complete intersection-area weights, safe cell/per-variable visibility,
 FP64 physical aggregation, and ordered child/parent kernels. The exact-erf
 GELU neighbor/child filters and parameter-free entire-prefix mixture are
