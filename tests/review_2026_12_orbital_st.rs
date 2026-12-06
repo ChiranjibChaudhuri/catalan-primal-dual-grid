@@ -62,7 +62,10 @@ fn orb01_epoch_zero_positions_are_bit_identical_to_pre_fix_code() {
             // change of the propagation itself moves the result by far more.
             for (value, bits) in [p.x, p.y, p.z].into_iter().zip(PINNED_BITS[k]) {
                 let ulps = value.to_bits().abs_diff(bits);
-                assert!(ulps <= 16, "orbit/time pair {k} (t = {t} s) moved by {ulps} ulp");
+                assert!(
+                    ulps <= 16,
+                    "orbit/time pair {k} (t = {t} s) moved by {ulps} ulp"
+                );
             }
             k += 1;
         }
