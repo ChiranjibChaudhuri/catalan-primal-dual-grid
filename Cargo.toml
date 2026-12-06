@@ -4,7 +4,7 @@ version = "0.5.0"
 edition = "2024"
 rust-version = "1.85"
 description = "Catalan-derived analytical mesh DGGS with native triangular and multi-aperture hexagonal grids"
-license = "MIT OR Apache-2.0"
+license = "MIT"
 
 [features]
 # Rejected research comparator, excluded from the supported geometry choices.

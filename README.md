@@ -522,5 +522,5 @@ and [docs/HEX_A3.md](docs/HEX_A3.md).
 
 ## License
 
-License: to be added before public release. The datasets keep their own
+The code is released under the [MIT License](LICENSE). The datasets keep their own
 licences (see [Datasets](#datasets)).
