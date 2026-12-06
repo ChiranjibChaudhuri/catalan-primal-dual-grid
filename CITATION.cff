@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below and, once available, the accompanying paper."
+title: "Catalan primal–dual grid"
+type: software
+version: 0.5.0
+date-released: 2026-12-06
+license: MIT
+repository-code: "https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid"
+url: "https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid"
+abstract: >-
+  Software for a Catalan primal–dual discrete global grid system on the sphere:
+  a pentakis-dodecahedron-based grid with apertures 3, 4, 7 and 13, spherical
+  Voronoi zones, twelve pentagons, level-independent area bounds and
+  conservative transfer between non-nested levels. Includes a Rust core
+  library, the mbd command-line tool, a C-ABI FFI crate and an optional
+  Python/tinygrad GPU operator package.
+keywords:
+  - discrete global grid system
+  - DGGS
+  - pentakis dodecahedron
+  - spherical Voronoi diagram
+  - conservative remapping
+authors:
+  - family-names: Chaudhuri
+    given-names: Chiranjib
+    affiliation: "Geosapiens Inc."
+    orcid: "https://orcid.org/0000-0001-8231-7666"
+preferred-citation:
+  type: unpublished
+  title: "A Catalan primal–dual grid on the sphere: Voronoi zones with certified level-independent area bounds"
+  authors:
+    - family-names: Chaudhuri
+      given-names: Chiranjib
+      affiliation: "Geosapiens Inc."
+      orcid: "https://orcid.org/0000-0001-8231-7666"
+  year: 2026
+  notes: "Manuscript submitted to Computer Aided Geometric Design; arXiv link to be added."

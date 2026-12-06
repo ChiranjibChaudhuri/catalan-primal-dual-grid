@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  rust:
+    name: Rust (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Build
+        run: cargo build --release --locked
+      - name: Test
+        run: cargo test --release --locked
+
+  python-import:
+    name: Python package import
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build mbd
+        run: cargo build --release --locked --bin mbd
+      - name: Install and smoke-test catalan-dggs-gpu (CPU only)
+        run: |
+          python -m pip install -e gpu
+          python -c "import catalan_dggs_gpu"
+          python - <<'PY'
+          from catalan_dggs_gpu import Stencil
+          s = Stencil.from_native("target/release/mbd", 3)
+          assert s.input_count == 1922, s.input_count
+          PY
