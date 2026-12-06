@@ -4,7 +4,7 @@
   "sha256": "7611945279a06c5fade83ce2fd46af1f0148f2af2d884dc768df77d6357e1bfe",
   "exception": "RuntimeError('module load failed with status code 218: CUDA_ERROR_INVALID_PTX')",
   "utc": "2026-10-30T08:39:36.511980+00:00",
-  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\paper-study-cache\\capture_training_cuda.py\", line 22, in capture_init\n    return original_init(self, dev, obj, *args, **kwargs)\n  File \"C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\tinygrad-venv\\Lib\\site-packages\\tinygrad\\runtime\\ops_cuda.py\", line 47, in __init__\n    raise RuntimeError(f\"module load failed with status code {status}: {cuda.enum_cudaError_enum.get(status)}\")\nRuntimeError: module load failed with status code 218: CUDA_ERROR_INVALID_PTX\n",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\paper-study-cache\\capture_training_cuda.py\", line 22, in capture_init\n    return original_init(self, dev, obj, *args, **kwargs)\n  File \"C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\tinygrad-venv\\Lib\\site-packages\\tinygrad\\runtime\\ops_cuda.py\", line 47, in __init__\n    raise RuntimeError(f\"module load failed with status code {status}: {cuda.enum_cudaError_enum.get(status)}\")\nRuntimeError: module load failed with status code 218: CUDA_ERROR_INVALID_PTX\n",
   "driver_retry_status": 218,
   "driver_jit_error_log": ""
 }

@@ -1,4 +1,4 @@
-   Compiling catalan-dggs v0.2.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+   Compiling catalan-dggs v0.2.0 (C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
     Finished `test` profile [unoptimized + debuginfo] target(s) in 3.27s
    Doc-tests catalan_dggs
 

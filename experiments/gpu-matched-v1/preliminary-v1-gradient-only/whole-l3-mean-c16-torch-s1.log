@@ -1,5 +1,5 @@
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l3-mean-c16-torch-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l3-mean-c16-torch-s1.json",
   "passed": true,
   "failure": null,
   "timings": {

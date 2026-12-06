@@ -1,4 +1,4 @@
-   Compiling catalan-dggs v0.5.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+   Compiling catalan-dggs v0.5.0 (C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
     Finished `release` profile [optimized] target(s) in 21.86s
      Running tests\stress.rs (target\release\deps\stress-3485667d11fd4c7b.exe)
 

@@ -635,43 +635,43 @@ E
 ERROR: test_fp64_gpu_physical_values_masks_and_shared_gradient (test_geometric.GeometricCudaTests.test_fp64_gpu_physical_values_masks_and_shared_gradient)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_geometric.py", line 69, in test_fp64_gpu_physical_values_masks_and_shared_gradient
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_geometric.py", line 69, in test_fp64_gpu_physical_values_masks_and_shared_gradient
     np.testing.assert_array_equal(y.numpy(),[[[1e15+.5,8],[1e15-.5,6]]])
                                   ~~~~~~~^^
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\tensor.py", line 767, in _wrapper
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\tensor.py", line 767, in _wrapper
     ret = fn(*args, **kwargs)
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\tensor.py", line 532, in numpy
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\tensor.py", line 532, in numpy
     return self._buffer().numpy().reshape(self.shape)
            ~~~~~~~~~~~~^^
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\tensor.py", line 764, in _wrapper
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\tensor.py", line 764, in _wrapper
     if TRACEMETA < 1 or _METADATA.get() is not None: return fn(*args, **kwargs)
                                                             ~~^^^^^^^^^^^^^^^^^
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\tensor.py", line 473, in _buffer
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\tensor.py", line 473, in _buffer
     return cast(Buffer, x.realize().uop.buffer).ensure_allocated()
                         ~~~~~~~~~^^
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\tensor.py", line 764, in _wrapper
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\tensor.py", line 764, in _wrapper
     if TRACEMETA < 1 or _METADATA.get() is not None: return fn(*args, **kwargs)
                                                             ~~^^^^^^^^^^^^^^^^^
   File "C:\ProgramData\anaconda3\Lib\contextlib.py", line 85, in inner
     return func(*args, **kwds)
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\tensor.py", line 424, in realize
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\tensor.py", line 424, in realize
     run_linear(*Tensor.linear_with_vars(*to_realize), update_stats=do_update_stats)
     ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\engine\realize.py", line 319, in run_linear
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\engine\realize.py", line 319, in run_linear
     for call in linear.src: track_stats(ctx, call, perf_counter_us(), pm_exec.rewrite(call, ctx))
                                                                       ~~~~~~~~~~~~~~~^^^^^^^^^^^
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\uop\ops.py", line 1478, in rewrite
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\uop\ops.py", line 1478, in rewrite
     if (ret:=match(uop, ctx)) is not None and ret is not uop: return ret
              ~~~~~^^^^^^^^^^
   File "<string>", line 3, in compiled_match
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\engine\realize.py", line 186, in exec_kernel
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\engine\realize.py", line 186, in exec_kernel
     rt = get_runtime(device, ast, cache=ctx.cache)
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\engine\realize.py", line 128, in get_runtime
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\engine\realize.py", line 128, in get_runtime
     runtime = Device[device].runtime(ast.to_elf())
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\device.py", line 366, in runtime
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\device.py", line 366, in runtime
     def runtime(self, obj:TinyELF) -> Program[Self]: return unwrap(self.runtime_t)(self, obj)
                                                             ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\runtime\ops_cuda.py", line 47, in __init__
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\tinygrad\runtime\ops_cuda.py", line 47, in __init__
     raise RuntimeError(f"module load failed with status code {status}: {cuda.enum_cudaError_enum.get(status)}")
 RuntimeError: module load failed with status code 218: CUDA_ERROR_INVALID_PTX
 

@@ -1,11 +1,11 @@
-C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\edge_messages.py:31: RuntimeWarning: overflow encountered in cast
+C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\edge_messages.py:31: RuntimeWarning: overflow encountered in cast
   self._edge_features=Tensor(features.astype(np.float32),device=self.device).is_param_(False).realize()
 FF
 ======================================================================
 FAIL: test_static_features_cannot_overflow_float32_storage (gpu.tests.test_edge_messages.EdgeMessageTests.test_static_features_cannot_overflow_float32_storage)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_edge_messages.py", line 21, in test_static_features_cannot_overflow_float32_storage
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_edge_messages.py", line 21, in test_static_features_cannot_overflow_float32_storage
     with self.assertRaises(ValueError):
          ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
 AssertionError: ValueError not raised
@@ -14,17 +14,17 @@ AssertionError: ValueError not raised
 FAIL: test_zero_and_tiny_point_directions_have_zero_support_and_derivatives (gpu.tests.test_soft_assignment.SoftAssignmentTests.test_zero_and_tiny_point_directions_have_zero_support_and_derivatives)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_soft_assignment.py", line 19, in test_zero_and_tiny_point_directions_have_zero_support_and_derivatives
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_soft_assignment.py", line 19, in test_zero_and_tiny_point_directions_have_zero_support_and_derivatives
     np.testing.assert_array_equal(layer.weights(p).numpy(),0)
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\Chiranjib Chaudhuri\AppData\Roaming\Python\Python313\site-packages\numpy\testing\_private\utils.py", line 1054, in assert_array_equal
+  File "C:\Users\<user>\AppData\Roaming\Python\Python313\site-packages\numpy\testing\_private\utils.py", line 1054, in assert_array_equal
     assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
                          verbose=verbose, header='Arrays are not equal',
                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
                          strict=strict)
                          ^^^^^^^^^^^^^^
-  File "C:\Users\Chiranjib Chaudhuri\AppData\Roaming\Python\Python313\site-packages\numpy\testing\_private\utils.py", line 919, in assert_array_compare
+  File "C:\Users\<user>\AppData\Roaming\Python\Python313\site-packages\numpy\testing\_private\utils.py", line 919, in assert_array_compare
     raise AssertionError(msg)
 AssertionError: 
 Arrays are not equal

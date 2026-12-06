@@ -4,7 +4,7 @@ test_feature_adjoint_lowering_avoids_quadratic_reduction (test_convolution.Convo
 FAIL: test_feature_adjoint_lowering_avoids_quadratic_reduction (test_convolution.ConvolutionTests.test_feature_adjoint_lowering_avoids_quadratic_reduction)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 244, in test_feature_adjoint_lowering_avoids_quadratic_reduction
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 244, in test_feature_adjoint_lowering_avoids_quadratic_reduction
     self.assertLess(GlobalCounters.global_ops,s.input_count*3*400)
     ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 AssertionError: 23203168 not less than 8750400

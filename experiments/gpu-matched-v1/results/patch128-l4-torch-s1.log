@@ -1,5 +1,5 @@
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-mean-c16-torch-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-mean-c16-torch-s1.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -230,7 +230,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-neighbor-c16-torch-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-neighbor-c16-torch-s1.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -573,7 +573,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-composition-c16-torch-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-composition-c16-torch-s1.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -916,7 +916,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-laplacian-c16-torch-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-laplacian-c16-torch-s1.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -1147,7 +1147,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-laplacian64-c16-torch-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-laplacian64-c16-torch-s1.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -1378,7 +1378,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-mean-c64-torch-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-mean-c64-torch-s1.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -1609,7 +1609,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-neighbor-c64-torch-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-neighbor-c64-torch-s1.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -1952,7 +1952,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-composition-c64-torch-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-composition-c64-torch-s1.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -2295,8 +2295,8 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-laplacian-c64-torch-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-laplacian-c64-torch-s1.json",
   "passed": false,
-  "failure": "Traceback (most recent call last):\n  File \"C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\benchmark.py\", line 278, in run\n    if args.engine=='torch':report.update(run_torch(p,m,d,arrays,args))\n                                          ~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\benchmark.py\", line 313, in run_torch\n    for i,g in enumerate(vjp()[1:]):checks[f'case{case}'].append(compare(g.detach().cpu().numpy(),d[f'g{case}_{i}'],double=args.op=='laplacian64'))\n                                                                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\benchmark.py\", line 217, in compare\n    np.testing.assert_allclose(a,expected,atol=atol,rtol=rtol,equal_nan=False)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Chiranjib Chaudhuri\\AppData\\Roaming\\Python\\Python313\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1711, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                         verbose=verbose, header=header, equal_nan=equal_nan,\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                         strict=strict)\n                         ^^^^^^^^^^^^^^\n  File \"C:\\Users\\Chiranjib Chaudhuri\\AppData\\Roaming\\Python\\Python313\\site-packages\\numpy\\testing\\_private\\utils.py\", line 919, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=3e-05, atol=3e-05\n\nMismatched elements: 1 / 14912 (0.00671%)\nMax absolute difference among violations: 0.00012207\nMax relative difference among violations: 0.00017539\n ACTUAL: array([[[    0.      ,     0.      ,     0.      , ...,     0.      ,\n             0.      ,     0.      ],\n        [  465.47092 ,  -389.5987  ,   866.5514  , ...,   410.5928  ,...\n DESIRED: array([[[    0.      ,     0.      ,     0.      , ...,     0.      ,\n             0.      ,     0.      ],\n        [  465.47092 ,  -389.5987  ,   866.5514  , ...,   410.5928  ,...\n",
+  "failure": "Traceback (most recent call last):\n  File \"C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\benchmark.py\", line 278, in run\n    if args.engine=='torch':report.update(run_torch(p,m,d,arrays,args))\n                                          ~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\benchmark.py\", line 313, in run_torch\n    for i,g in enumerate(vjp()[1:]):checks[f'case{case}'].append(compare(g.detach().cpu().numpy(),d[f'g{case}_{i}'],double=args.op=='laplacian64'))\n                                                                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\benchmark.py\", line 217, in compare\n    np.testing.assert_allclose(a,expected,atol=atol,rtol=rtol,equal_nan=False)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\<user>\\AppData\\Roaming\\Python\\Python313\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1711, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                         verbose=verbose, header=header, equal_nan=equal_nan,\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                         strict=strict)\n                         ^^^^^^^^^^^^^^\n  File \"C:\\Users\\<user>\\AppData\\Roaming\\Python\\Python313\\site-packages\\numpy\\testing\\_private\\utils.py\", line 919, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=3e-05, atol=3e-05\n\nMismatched elements: 1 / 14912 (0.00671%)\nMax absolute difference among violations: 0.00012207\nMax relative difference among violations: 0.00017539\n ACTUAL: array([[[    0.      ,     0.      ,     0.      , ...,     0.      ,\n             0.      ,     0.      ],\n        [  465.47092 ,  -389.5987  ,   866.5514  , ...,   410.5928  ,...\n DESIRED: array([[[    0.      ,     0.      ,     0.      , ...,     0.      ,\n             0.      ,     0.      ],\n        [  465.47092 ,  -389.5987  ,   866.5514  , ...,   410.5928  ,...\n",
   "timings": null
 }

@@ -1,2 +1,2 @@
-    Checking catalan-dggs v0.4.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+    Checking catalan-dggs v0.4.0 (C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
     Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.60s

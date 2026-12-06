@@ -3,7 +3,7 @@ FFFFFFF
 FAIL: test_cross_document_physical_areas_overlaps_and_neighbor_order_must_agree (gpu.tests.test_provider.ProviderPatchTests.test_cross_document_physical_areas_overlaps_and_neighbor_order_must_agree) (case='same-cell-masses')
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_provider.py", line 70, in test_cross_document_physical_areas_overlaps_and_neighbor_order_must_agree
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_provider.py", line 70, in test_cross_document_physical_areas_overlaps_and_neighbor_order_must_agree
     with self.subTest(case='same-cell-masses'),self.assertRaises(ValueError):ProviderPatch.from_document(scaled)
                                                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
 AssertionError: ValueError not raised
@@ -12,7 +12,7 @@ AssertionError: ValueError not raised
 FAIL: test_cross_document_physical_areas_overlaps_and_neighbor_order_must_agree (gpu.tests.test_provider.ProviderPatchTests.test_cross_document_physical_areas_overlaps_and_neighbor_order_must_agree) (case='reciprocal-overlap')
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_provider.py", line 73, in test_cross_document_physical_areas_overlaps_and_neighbor_order_must_agree
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_provider.py", line 73, in test_cross_document_physical_areas_overlaps_and_neighbor_order_must_agree
     with self.subTest(case='reciprocal-overlap'),self.assertRaises(ValueError):ProviderPatch.from_document(asymmetric)
                                                  ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
 AssertionError: ValueError not raised
@@ -21,7 +21,7 @@ AssertionError: ValueError not raised
 FAIL: test_cross_document_physical_areas_overlaps_and_neighbor_order_must_agree (gpu.tests.test_provider.ProviderPatchTests.test_cross_document_physical_areas_overlaps_and_neighbor_order_must_agree) (case='neighbor-order')
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_provider.py", line 75, in test_cross_document_physical_areas_overlaps_and_neighbor_order_must_agree
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_provider.py", line 75, in test_cross_document_physical_areas_overlaps_and_neighbor_order_must_agree
     with self.subTest(case='neighbor-order'),self.assertRaises(ValueError):ProviderPatch.from_document(unordered)
                                              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
 AssertionError: ValueError not raised
@@ -30,13 +30,13 @@ AssertionError: ValueError not raised
 FAIL: test_cross_document_physical_areas_overlaps_and_neighbor_order_must_agree (gpu.tests.test_provider.ProviderPatchTests.test_cross_document_physical_areas_overlaps_and_neighbor_order_must_agree)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_provider.py", line 78, in test_cross_document_physical_areas_overlaps_and_neighbor_order_must_agree
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_provider.py", line 78, in test_cross_document_physical_areas_overlaps_and_neighbor_order_must_agree
     native_call.assert_not_called()
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
   File "C:\ProgramData\anaconda3\Lib\unittest\mock.py", line 940, in assert_not_called
     raise AssertionError(msg)
 AssertionError: Expected 'run' to not have been called. Called 1 times.
-Calls: [call(['C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\debug\\mbd.exe', '--snapshot', 'C:\\tmp\\catalan-provider-7z5dlbx0\\configuration.json', 'stencil', '1'], capture_output=True, timeout=120),
+Calls: [call(['C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\debug\\mbd.exe', '--snapshot', 'C:\\tmp\\catalan-provider-7z5dlbx0\\configuration.json', 'stencil', '1'], capture_output=True, timeout=120),
  call().returncode.__bool__(),
  call().stderr.decode('utf-8', errors='replace'),
  call().stderr.decode().strip(),
@@ -46,7 +46,7 @@ Calls: [call(['C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\c
 FAIL: test_grouped_configuration_and_levels_obey_native_index_domain (gpu.tests.test_provider.ProviderPatchTests.test_grouped_configuration_and_levels_obey_native_index_domain) (case='grouped-configuration-overflow')
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_provider.py", line 96, in test_grouped_configuration_and_levels_obey_native_index_domain
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_provider.py", line 96, in test_grouped_configuration_and_levels_obey_native_index_domain
     with self.subTest(case='grouped-configuration-overflow'),self.assertRaises(ValueError):snapshot_identity(impossible)
                                                              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
 AssertionError: ValueError not raised
@@ -55,7 +55,7 @@ AssertionError: ValueError not raised
 FAIL: test_grouped_configuration_and_levels_obey_native_index_domain (gpu.tests.test_provider.ProviderPatchTests.test_grouped_configuration_and_levels_obey_native_index_domain) (family={'kind': 'hex-power', 'aperture': 3, 'steps': 2})
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_provider.py", line 112, in test_grouped_configuration_and_levels_obey_native_index_domain
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_provider.py", line 112, in test_grouped_configuration_and_levels_obey_native_index_domain
     with self.subTest(family=doc['snapshot']['family']),self.assertRaises(ValueError):ProviderPatch.from_document(doc)
                                                         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
 AssertionError: ValueError not raised
@@ -64,7 +64,7 @@ AssertionError: ValueError not raised
 FAIL: test_grouped_configuration_and_levels_obey_native_index_domain (gpu.tests.test_provider.ProviderPatchTests.test_grouped_configuration_and_levels_obey_native_index_domain) (family={'kind': 'hexagon13'})
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_provider.py", line 112, in test_grouped_configuration_and_levels_obey_native_index_domain
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_provider.py", line 112, in test_grouped_configuration_and_levels_obey_native_index_domain
     with self.subTest(family=doc['snapshot']['family']),self.assertRaises(ValueError):ProviderPatch.from_document(doc)
                                                         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
 AssertionError: ValueError not raised

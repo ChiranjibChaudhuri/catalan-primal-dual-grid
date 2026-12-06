@@ -4,9 +4,9 @@ test_vjp_bundle_retains_forward_and_every_derivative (__main__.ReferenceTests.te
 ERROR: test_vjp_bundle_retains_forward_and_every_derivative (__main__.ReferenceTests.test_vjp_bundle_retains_forward_and_every_derivative)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\gpu-matched-v1\test_reference.py", line 17, in test_vjp_bundle_retains_forward_and_every_derivative
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\gpu-matched-v1\test_reference.py", line 17, in test_vjp_bundle_retains_forward_and_every_derivative
     from benchmark import torch_vjp_bundle,tinygrad_vjp_bundle
-ImportError: cannot import name 'torch_vjp_bundle' from 'benchmark' (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\gpu-matched-v1\benchmark.py)
+ImportError: cannot import name 'torch_vjp_bundle' from 'benchmark' (C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\gpu-matched-v1\benchmark.py)
 
 ----------------------------------------------------------------------
 Ran 1 test in 3.618s

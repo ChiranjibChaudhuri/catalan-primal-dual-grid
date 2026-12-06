@@ -1,5 +1,5 @@
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l4-mean-c16-tinygrad-s2.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l4-mean-c16-tinygrad-s2.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -118,7 +118,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l4-neighbor-c16-tinygrad-s2.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l4-neighbor-c16-tinygrad-s2.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -293,7 +293,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l4-composition-c16-tinygrad-s2.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l4-composition-c16-tinygrad-s2.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -468,13 +468,13 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l4-laplacian-c16-tinygrad-s2.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l4-laplacian-c16-tinygrad-s2.json",
   "passed": false,
-  "failure": "Traceback (most recent call last):\n  File \"C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\benchmark.py\", line 279, in run\n    else:report.update(run_tinygrad(p,m,d,arrays,args))\n                       ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\benchmark.py\", line 383, in run_tinygrad\n    load(case);checks[f'case{case}']=[compare(forward(x,v,up).numpy(),d[f'y{case}'],double=args.op=='laplacian64')]\n                                      ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\benchmark.py\", line 217, in compare\n    np.testing.assert_allclose(a,expected,atol=atol,rtol=rtol,equal_nan=False)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Chiranjib Chaudhuri\\AppData\\Roaming\\Python\\Python313\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1711, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                         verbose=verbose, header=header, equal_nan=equal_nan,\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                         strict=strict)\n                         ^^^^^^^^^^^^^^\n  File \"C:\\Users\\Chiranjib Chaudhuri\\AppData\\Roaming\\Python\\Python313\\site-packages\\numpy\\testing\\_private\\utils.py\", line 919, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=3e-05, atol=3e-05\n\nMismatched elements: 6 / 122912 (0.00488%)\nMax absolute difference among violations: 8.749962e-05\nMax relative difference among violations: 0.00078471\n ACTUAL: array([[[   24.198559, -1299.6962  ,  1746.4867  , ...,   420.14026 ,\n          -783.7125  , -1678.6266  ],\n        [ 2615.0684  ,  2079.1558  ,  1167.5568  , ..., -2653.4026  ,...\n DESIRED: array([[[   24.198563, -1299.6962  ,  1746.4863  , ...,   420.14026 ,\n          -783.7125  , -1678.6265  ],\n        [ 2615.068   ,  2079.1558  ,  1167.5568  , ..., -2653.4028  ,...\n",
+  "failure": "Traceback (most recent call last):\n  File \"C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\benchmark.py\", line 279, in run\n    else:report.update(run_tinygrad(p,m,d,arrays,args))\n                       ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\benchmark.py\", line 383, in run_tinygrad\n    load(case);checks[f'case{case}']=[compare(forward(x,v,up).numpy(),d[f'y{case}'],double=args.op=='laplacian64')]\n                                      ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\benchmark.py\", line 217, in compare\n    np.testing.assert_allclose(a,expected,atol=atol,rtol=rtol,equal_nan=False)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\<user>\\AppData\\Roaming\\Python\\Python313\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1711, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                         verbose=verbose, header=header, equal_nan=equal_nan,\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                         strict=strict)\n                         ^^^^^^^^^^^^^^\n  File \"C:\\Users\\<user>\\AppData\\Roaming\\Python\\Python313\\site-packages\\numpy\\testing\\_private\\utils.py\", line 919, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=3e-05, atol=3e-05\n\nMismatched elements: 6 / 122912 (0.00488%)\nMax absolute difference among violations: 8.749962e-05\nMax relative difference among violations: 0.00078471\n ACTUAL: array([[[   24.198559, -1299.6962  ,  1746.4867  , ...,   420.14026 ,\n          -783.7125  , -1678.6266  ],\n        [ 2615.0684  ,  2079.1558  ,  1167.5568  , ..., -2653.4026  ,...\n DESIRED: array([[[   24.198563, -1299.6962  ,  1746.4863  , ...,   420.14026 ,\n          -783.7125  , -1678.6265  ],\n        [ 2615.068   ,  2079.1558  ,  1167.5568  , ..., -2653.4028  ,...\n",
   "timings": null
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l4-laplacian64-c16-tinygrad-s2.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l4-laplacian64-c16-tinygrad-s2.json",
   "passed": true,
   "failure": null,
   "timings": {

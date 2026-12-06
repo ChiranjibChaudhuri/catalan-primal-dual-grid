@@ -1,18 +1,18 @@
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\gpu-matched-v1\diagnose_gradients.py", line 153, in <module>
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\gpu-matched-v1\diagnose_gradients.py", line 153, in <module>
     if __name__=='__main__':main()
                             ~~~~^^
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\gpu-matched-v1\diagnose_gradients.py", line 143, in main
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\gpu-matched-v1\diagnose_gradients.py", line 143, in main
     np.testing.assert_allclose(explicit,wanted,atol=2e-10,rtol=2e-10)
     ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\Chiranjib Chaudhuri\AppData\Roaming\Python\Python313\site-packages\numpy\testing\_private\utils.py", line 1711, in assert_allclose
+  File "C:\Users\<user>\AppData\Roaming\Python\Python313\site-packages\numpy\testing\_private\utils.py", line 1711, in assert_allclose
     assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
                          verbose=verbose, header=header, equal_nan=equal_nan,
                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
                          strict=strict)
                          ^^^^^^^^^^^^^^
-  File "C:\Users\Chiranjib Chaudhuri\AppData\Roaming\Python\Python313\site-packages\numpy\testing\_private\utils.py", line 919, in assert_array_compare
+  File "C:\Users\<user>\AppData\Roaming\Python\Python313\site-packages\numpy\testing\_private\utils.py", line 919, in assert_array_compare
     raise AssertionError(msg)
 AssertionError: 
 Not equal to tolerance rtol=2e-10, atol=2e-10

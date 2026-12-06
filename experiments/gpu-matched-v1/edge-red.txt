@@ -3,7 +3,7 @@ EF
 ERROR: test_all_hidden_sum_and_changing_compiled_replay (test_edge_messages.EdgeMessageTests.test_all_hidden_sum_and_changing_compiled_replay)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_edge_messages.py", line 65, in test_all_hidden_sum_and_changing_compiled_replay
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_edge_messages.py", line 65, in test_all_hidden_sum_and_changing_compiled_replay
     from catalan_dggs_gpu.edge_messages import EdgeMessageMLP
 ModuleNotFoundError: No module named 'catalan_dggs_gpu.edge_messages'
 
@@ -11,7 +11,7 @@ ModuleNotFoundError: No module named 'catalan_dggs_gpu.edge_messages'
 FAIL: test_masked_nonlinear_shared_message_gradients_match_finite_differences (test_edge_messages.EdgeMessageTests.test_masked_nonlinear_shared_message_gradients_match_finite_differences)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_edge_messages.py", line 20, in test_masked_nonlinear_shared_message_gradients_match_finite_differences
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_edge_messages.py", line 20, in test_masked_nonlinear_shared_message_gradients_match_finite_differences
     self.assertIsNotNone(importlib.util.find_spec('catalan_dggs_gpu.edge_messages'),'edge-message implementation required')
     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 AssertionError: unexpectedly None : edge-message implementation required

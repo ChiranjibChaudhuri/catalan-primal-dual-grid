@@ -585,7 +585,7 @@
     "test_application.py": "bdf7e1b1ee3b05fe2381b14cf782264ce6fd14b3402d5303edf2e7438025c335"
   },
   "diagnostic_artifact_sha256": {
-    "captured-module-load-failure.json": "bec120d8f608ea1fc32280974406307f600aa3c9c3a38615aab5d2464dfa6237",
+    "captured-module-load-failure.json": "5933ea1c8a025c2de3bc9860ac3f711e1fbf8c1af0c9cedb3aa58bc4f255575c",
     "fresh-context-replay.json": "a0b51439f3f230c6805ae9242e5e5818c3cb952c73abc4589ef96aa992f929bb",
     "memory-failure-module.ptx": "7611945279a06c5fade83ce2fd46af1f0148f2af2d884dc768df77d6357e1bfe",
     "replay_failed_module.py": "4282125335a68a48148f6b1bce930bf5021b3e6c2e40cdd69df328de66e7b1a8",

@@ -1,4 +1,4 @@
-   Compiling catalan-dggs v0.2.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+   Compiling catalan-dggs v0.2.0 (C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
     Finished `release` profile [optimized] target(s) in 7.52s
      Running `target\release\examples\hex_research_experiment.exe experiments/hex-finalization`
 legacy-k0-a3-w0 n=32 cv=0.0290324 min=0.9625193 max=1.0224884 invalid=0

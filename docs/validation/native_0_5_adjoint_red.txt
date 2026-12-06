@@ -4,7 +4,7 @@ test_reverse_references_cover_active_slots_once_with_bounded_fan_in (test_stenci
 ERROR: test_reverse_references_cover_active_slots_once_with_bounded_fan_in (test_stencil.StencilTests.test_reverse_references_cover_active_slots_once_with_bounded_fan_in)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_stencil.py", line 101, in test_reverse_references_cover_active_slots_once_with_bounded_fan_in
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_stencil.py", line 101, in test_reverse_references_cover_active_slots_once_with_bounded_fan_in
     self.assertEqual(s.reverse_indices.shape,(s.input_count,7))
                      ^^^^^^^^^^^^^^^^^
 AttributeError: 'Stencil' object has no attribute 'reverse_indices'

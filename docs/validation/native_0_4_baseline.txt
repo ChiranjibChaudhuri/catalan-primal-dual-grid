@@ -1,4 +1,4 @@
-   Compiling catalan-dggs v0.3.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+   Compiling catalan-dggs v0.3.0 (C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
     Finished `test` profile [unoptimized + debuginfo] target(s) in 9.42s
      Running unittests src\lib.rs (target\debug\deps\catalan_dggs-9ca23a97197c27fd.exe)
 

@@ -5,10 +5,10 @@
     {
       "module": "test_convolution.py",
       "command": [
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
         "-m",
         "pytest",
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_convolution.py",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_convolution.py",
         "-q"
       ],
       "returncode": 0,
@@ -22,10 +22,10 @@
     {
       "module": "test_edge_messages.py",
       "command": [
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
         "-m",
         "pytest",
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_edge_messages.py",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_edge_messages.py",
         "-q"
       ],
       "returncode": 0,
@@ -39,10 +39,10 @@
     {
       "module": "test_finite_volume.py",
       "command": [
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
         "-m",
         "pytest",
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_finite_volume.py",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_finite_volume.py",
         "-q"
       ],
       "returncode": 0,
@@ -56,10 +56,10 @@
     {
       "module": "test_gauge.py",
       "command": [
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
         "-m",
         "pytest",
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_gauge.py",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_gauge.py",
         "-q"
       ],
       "returncode": 0,
@@ -73,10 +73,10 @@
     {
       "module": "test_geometric.py",
       "command": [
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
         "-m",
         "pytest",
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_geometric.py",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_geometric.py",
         "-q"
       ],
       "returncode": 0,
@@ -90,10 +90,10 @@
     {
       "module": "test_model_ops.py",
       "command": [
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
         "-m",
         "pytest",
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_model_ops.py",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_model_ops.py",
         "-q"
       ],
       "returncode": 0,
@@ -107,10 +107,10 @@
     {
       "module": "test_multiscale.py",
       "command": [
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
         "-m",
         "pytest",
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_multiscale.py",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_multiscale.py",
         "-q"
       ],
       "returncode": 0,
@@ -124,10 +124,10 @@
     {
       "module": "test_operators.py",
       "command": [
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
         "-m",
         "pytest",
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_operators.py",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_operators.py",
         "-q"
       ],
       "returncode": 0,
@@ -141,10 +141,10 @@
     {
       "module": "test_primal_provider.py",
       "command": [
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
         "-m",
         "pytest",
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_primal_provider.py",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_primal_provider.py",
         "-q"
       ],
       "returncode": 0,
@@ -158,10 +158,10 @@
     {
       "module": "test_provider.py",
       "command": [
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
         "-m",
         "pytest",
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_provider.py",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_provider.py",
         "-q"
       ],
       "returncode": 0,
@@ -175,10 +175,10 @@
     {
       "module": "test_soft_assignment.py",
       "command": [
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
         "-m",
         "pytest",
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_soft_assignment.py",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_soft_assignment.py",
         "-q"
       ],
       "returncode": 0,
@@ -192,10 +192,10 @@
     {
       "module": "test_stencil.py",
       "command": [
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
         "-m",
         "pytest",
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_stencil.py",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_stencil.py",
         "-q"
       ],
       "returncode": 0,
@@ -209,10 +209,10 @@
     {
       "module": "test_support.py",
       "command": [
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
         "-m",
         "pytest",
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_support.py",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_support.py",
         "-q"
       ],
       "returncode": 0,
@@ -226,10 +226,10 @@
     {
       "module": "test_topology.py",
       "command": [
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
         "-m",
         "pytest",
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_topology.py",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_topology.py",
         "-q"
       ],
       "returncode": 0,
@@ -243,10 +243,10 @@
     {
       "module": "test_torch_bridge.py",
       "command": [
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
         "-m",
         "pytest",
-        "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_torch_bridge.py",
+        "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\gpu\\tests\\test_torch_bridge.py",
         "-q"
       ],
       "returncode": 0,

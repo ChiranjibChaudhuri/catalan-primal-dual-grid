@@ -3,10 +3,10 @@ E
 ERROR: test_actual_native_transport_cache_validation_and_regauge (gpu.tests.test_gauge.GaugeTests.test_actual_native_transport_cache_validation_and_regauge)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_gauge.py", line 41, in test_actual_native_transport_cache_validation_and_regauge
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_gauge.py", line 41, in test_actual_native_transport_cache_validation_and_regauge
     with self.assertRaises(ValueError):TransportTopology.load(path,max_cache_bytes=64)
                                        ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\transport.py", line 134, in load
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\transport.py", line 134, in load
     return cls.from_document(doc,**limits)
            ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
 TypeError: TransportTopology.from_document() got an unexpected keyword argument 'max_cache_bytes'

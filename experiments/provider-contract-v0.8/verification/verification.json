@@ -121,13 +121,13 @@
     "tests/support_metadata.rs": "d5fdafc8a41863f0d395c44457f73dafa896c4b0f26e2299f94655b8afe6ba4d"
   },
   "logSha256": {
-    "native-all-features.txt": "34e09e862d5bf045cbb4297814477836370400562d4224ad27f17400e43cc0f5",
-    "clippy-all-features.txt": "961be871e196bee2bb34647743fb86fd360bfda411edbafec110258b8f67a4e5",
+    "native-all-features.txt": "5767461a75472bb5d43a444a340d7bedbeb918bc543d6f7bf20fa4e75df8daaa",
+    "clippy-all-features.txt": "5b146e4913a1fc456a2ad85eff8c8eb01c64cae099c88b696c7d7b4667221028",
     "format.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "release-stress.txt": "28a13b5b6f4a76b032f40690ea0fa94455f00a721fd306666a3172cfbbab8fe2",
+    "release-stress.txt": "6af50348368b4c4451d1e2c81e42b7fd0ceda7c1ce8e36c08c3b7b29be723701",
     "cuda-suite.txt": "a67a2d376e00a6449d7259f78452e62ddcdd098cf761f44060a1adc5b062d60b",
-    "gpu-integration-red.txt": "ccb174accc69d3de144f2f107a5576a961a55c7adf6acc00d9693d40438b4914",
-    "provider-review-red.txt": "32d31a0ea9735eaf016f9a35d40ee4412efa4ad8ea7bc0d183b43139ed6d7b55",
+    "gpu-integration-red.txt": "d8ad4527ac587e1395eb9f8f5a74bf4369184af8e1714cd38ed898b9d712bce6",
+    "provider-review-red.txt": "629a12469831e84f902ae0900ec2b456aa4e915a4570ec8b8418414a4a13e982",
     "provider-review-green.txt": "a4ec709fd581475554d2296b127354bf4ee9bde54cbf55e79701c418ef80d0f9",
     "convolution-fixture-green.txt": "1886449bd7b0532095707951698f75281b7b166bc118e10de8596cecc0378d7d",
     "identity-replay.txt": "57c150ce91aeb0e6f4e752ed20f50b56e64ea18c0e0d7e2f1516e1bc4d4c3ce3"

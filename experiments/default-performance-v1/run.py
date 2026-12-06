@@ -11,7 +11,7 @@ from pathlib import Path
 
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
-DGGAL=Path("C:/Users/Chiranjib Chaudhuri/Documents/Chiranjib/TerraCube_DGGS/ivea3h_venv/Scripts/python.exe")
+DGGAL=Path("C:/Users/<user>/Documents/Chiranjib/TerraCube_DGGS/ivea3h_venv/Scripts/python.exe")
 TARGET=ROOT/"target/default-perf-check"
 
 def sha(path): return hashlib.sha256(path.read_bytes()).hexdigest()

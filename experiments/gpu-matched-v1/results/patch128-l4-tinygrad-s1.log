@@ -1,5 +1,5 @@
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-mean-c16-tinygrad-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-mean-c16-tinygrad-s1.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -118,7 +118,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-neighbor-c16-tinygrad-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-neighbor-c16-tinygrad-s1.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -293,7 +293,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-composition-c16-tinygrad-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-composition-c16-tinygrad-s1.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -468,7 +468,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-laplacian-c16-tinygrad-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-laplacian-c16-tinygrad-s1.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -587,7 +587,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-laplacian64-c16-tinygrad-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-laplacian64-c16-tinygrad-s1.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -706,7 +706,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-mean-c64-tinygrad-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-mean-c64-tinygrad-s1.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -825,7 +825,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-neighbor-c64-tinygrad-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-neighbor-c64-tinygrad-s1.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -1000,7 +1000,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-composition-c64-tinygrad-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-composition-c64-tinygrad-s1.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -1175,7 +1175,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-laplacian-c64-tinygrad-s1.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\patch128-l4-laplacian-c64-tinygrad-s1.json",
   "passed": true,
   "failure": null,
   "timings": {

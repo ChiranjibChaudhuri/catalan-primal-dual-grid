@@ -38,7 +38,7 @@
     Checking rand_chacha v0.3.1
     Checking rand v0.8.8
     Checking proptest v1.6.0
-    Checking catalan-dggs v0.5.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+    Checking catalan-dggs v0.5.0 (C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
 error: very complex type used. Consider factoring parts into `type` definitions
    --> tests\support_metadata.rs:176:20
     |

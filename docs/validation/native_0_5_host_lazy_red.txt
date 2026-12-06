@@ -9,7 +9,7 @@ test_stencil_import_does_not_import_gpu_runtime (test_stencil.StencilTests.test_
 FAIL: test_stencil_import_does_not_import_gpu_runtime (test_stencil.StencilTests.test_stencil_import_does_not_import_gpu_runtime)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_stencil.py", line 97, in test_stencil_import_does_not_import_gpu_runtime
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_stencil.py", line 97, in test_stencil_import_does_not_import_gpu_runtime
     self.assertEqual(result.returncode,0,result.stderr.decode(errors="replace"))
     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 AssertionError: 1 != 0 : Traceback (most recent call last):

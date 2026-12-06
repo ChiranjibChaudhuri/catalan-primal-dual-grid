@@ -8,11 +8,11 @@
     "--locked",
     "--release",
     "--manifest-path",
-    "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\primal-dual-v0.9\\Cargo.toml",
+    "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\primal-dual-v0.9\\Cargo.toml",
     "--target-dir",
-    "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\primal-reference-check",
+    "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\primal-reference-check",
     "--",
-    "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\primal-dual-v0.9\\raw"
+    "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\primal-dual-v0.9\\raw"
   ],
   "source_sha256": {
     "src/analytic_base.rs": "4f9cdbc9ca7658a75eae35cd13ca1484450c191d49b8177f4e829a82d9035823",

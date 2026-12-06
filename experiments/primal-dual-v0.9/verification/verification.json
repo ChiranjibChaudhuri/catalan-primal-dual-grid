@@ -20,7 +20,7 @@
     "rendererTarget": "CUDA::sm_86"
   },
   "defaultSnapshotSha256": "65a4dcd0f4e21762ffde5b35a8cf4808539690eba4ca558ee16e066a54eee641",
-  "independentReferenceSha256": "dabbcb31d99ec7d417315c17087a34707d2ab7cb158beb69e68ca76a85483abc",
+  "independentReferenceSha256": "26df87750ff3d502ece91bcfbc373c5fbdb25ef5652ce63bb69cf4bef2927c73",
   "sourceSha256AtCapture": {
     "gpu/catalan_dggs_gpu/__init__.py": "01413a5e331dbc491436286b2a4603ba264cd6f9415baafbb6d023b410bb94fc",
     "gpu/catalan_dggs_gpu/benchmark.py": "30fdcff2317851f37aa9783cde6bf566a4086c2f2cf4d8c45dc9795962cea54a",
@@ -135,16 +135,16 @@
     "tests/support_metadata.rs": "d5fdafc8a41863f0d395c44457f73dafa896c4b0f26e2299f94655b8afe6ba4d"
   },
   "logSha256": {
-    "native-all-features.txt": "bb8d69e91e7c27b8ec0dabc760c8bb08ae189c26b37a7fa37f73546a7c411843",
-    "clippy-all-features.txt": "5ab0880828aa22ba3af8686f229c1f820f289187b50eaeb235f774158a11680f",
+    "native-all-features.txt": "a2674403d20ba5de98633b369eb2827554ae17838a74c99146492499980ad654",
+    "clippy-all-features.txt": "25d8e85220428d428ae8ba84b36f76b733b3101ca374793edb5f3b2198dd7724",
     "format.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "release-build.txt": "09dde3b0cdf3e372c8813ab7550083468da576821112d20e5fc753ac6292812e",
+    "release-build.txt": "1a2d98434dc5818be31a8a55764e7ac37627094050d0b2b4fa11efd6b17b348b",
     "release-smoke.txt": "4ffc07707bac6857d6ae90f9a076fceed3aebf76ec5259b53916bffddc6da128",
     "cuda-suite.txt": "4f6fc71251e4ef74abdd9d53155e14b5f53a94c1af5acae82f4a3f5b7d6007d3",
     "cuda-primal-review-check.txt": "1a031702d5a0f6ccf236b517d00222fc6c27cd16c02d74cbe9cba0890a80c0ef",
-    "independent-reference.txt": "19bcbac3d4a501d4d833889ed0c572207d51e9c153b5e1b7ec9009bab3989737",
-    "core-feature-red.txt": "5a0d3177f13faad161d60e76599a9b8cc6344e0c8dc2d706741cfbd80cf650e8",
-    "deep-seams.txt": "d177d18f8cdaa1e451e81fb431265e62d6acbddf5f1ab8840ee4d71c3ffe18da"
+    "independent-reference.txt": "10335b6168f2bf7b0289fc82d7c55f4ccec16da015cd5267fdecd28ae5310511",
+    "core-feature-red.txt": "21f03fa7b06df00b1c151eb6159777ace1ca8ffddd269bcda7ea8f6ca797536c",
+    "deep-seams.txt": "78ab8298b8f82e9517d1d30d64a2f7b43e079031b7dea1c49406a79345cf1c7e"
   },
   "scope": "Windows native/release plus actual CUDA and independent SciPy geometry; historical IDs preserved. No Linux or new-policy WASM execution, all-level Delaunay proof, monotone CV or optimality claim."
 }

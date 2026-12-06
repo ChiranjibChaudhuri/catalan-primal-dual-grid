@@ -4,9 +4,9 @@ test_numpy_reference_matches_independent_loop_definition_and_row_selection (test
 ERROR: test_numpy_reference_matches_independent_loop_definition_and_row_selection (test_convolution.ConvolutionTests.test_numpy_reference_matches_independent_loop_definition_and_row_selection)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 65, in test_numpy_reference_matches_independent_loop_definition_and_row_selection
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 65, in test_numpy_reference_matches_independent_loop_definition_and_row_selection
     actual = reference_forward(self.stencil,x,w,b,mode=mode,depthwise=depthwise,output_rows=[0,12,31])
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\reference.py", line 3, in reference_forward
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\reference.py", line 3, in reference_forward
     raise NotImplementedError("NumPy reference not implemented")
 NotImplementedError: NumPy reference not implemented
 

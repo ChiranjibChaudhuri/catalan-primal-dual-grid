@@ -1,11 +1,11 @@
 {
   "version": "0.0.6",
-  "executable": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\TerraCube_DGGS\\ivea3h_venv\\Scripts\\python.exe",
-  "package_path": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\TerraCube_DGGS\\ivea3h_venv\\Lib\\site-packages\\dggal",
+  "executable": "C:\\Users\\<user>\\Documents\\Chiranjib\\TerraCube_DGGS\\ivea3h_venv\\Scripts\\python.exe",
+  "package_path": "C:\\Users\\<user>\\Documents\\Chiranjib\\TerraCube_DGGS\\ivea3h_venv\\Lib\\site-packages\\dggal",
   "files": {
-    "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\TerraCube_DGGS\\ivea3h_venv\\Lib\\site-packages\\dggal\\dggal.py": "024c486c78f6106e0cb7c458b51243d13550706a8bc63ae1f6bab62b7e90d34b",
-    "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\TerraCube_DGGS\\ivea3h_venv\\Lib\\site-packages\\dggal\\__init__.py": "ad301cf7d0854d89bc906fe0c901fbb91d59057acd5644572a6f9afee12d21ff",
-    "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\TerraCube_DGGS\\ivea3h_venv\\Lib\\site-packages\\dggal\\bin\\dggal.dll": "056d7165b1dca9e6d0dbb55419585905b4047bc4a627647fe56c6874fae62a80",
-    "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\TerraCube_DGGS\\ivea3h_venv\\Lib\\site-packages\\_pydggal.cp311-win_amd64.pyd": "b887529161afaee64b14c18ebe6c90bdd0ca92b8119724979939c5f464097382"
+    "C:\\Users\\<user>\\Documents\\Chiranjib\\TerraCube_DGGS\\ivea3h_venv\\Lib\\site-packages\\dggal\\dggal.py": "024c486c78f6106e0cb7c458b51243d13550706a8bc63ae1f6bab62b7e90d34b",
+    "C:\\Users\\<user>\\Documents\\Chiranjib\\TerraCube_DGGS\\ivea3h_venv\\Lib\\site-packages\\dggal\\__init__.py": "ad301cf7d0854d89bc906fe0c901fbb91d59057acd5644572a6f9afee12d21ff",
+    "C:\\Users\\<user>\\Documents\\Chiranjib\\TerraCube_DGGS\\ivea3h_venv\\Lib\\site-packages\\dggal\\bin\\dggal.dll": "056d7165b1dca9e6d0dbb55419585905b4047bc4a627647fe56c6874fae62a80",
+    "C:\\Users\\<user>\\Documents\\Chiranjib\\TerraCube_DGGS\\ivea3h_venv\\Lib\\site-packages\\_pydggal.cp311-win_amd64.pyd": "b887529161afaee64b14c18ebe6c90bdd0ca92b8119724979939c5f464097382"
   }
 }

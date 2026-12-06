@@ -6,7 +6,7 @@ import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-INTERPRETER = Path("C:/Users/Chiranjib Chaudhuri/Documents/Chiranjib/TerraCube_DGGS/ivea3h_venv/Scripts/python.exe")
+INTERPRETER = Path("C:/Users/<user>/Documents/Chiranjib/TerraCube_DGGS/ivea3h_venv/Scripts/python.exe")
 start = time.perf_counter_ns()
 with (HERE / "raw/dggal-supplement.jsonl").open("w", encoding="utf-8") as out, (HERE / "raw/dggal-supplement.stderr").open("w", encoding="utf-8") as err:
     process = subprocess.Popen([str(INTERPRETER), str(HERE / "dggal_benchmark.py"), "supplement"], stdout=out, stderr=err)

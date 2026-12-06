@@ -63,11 +63,11 @@
     },
     "bridge_cpu": {
       "summary": "7 passed in 50.35s",
-      "sha256": "688a2b24d2436acc353ef69cce3e53e4fa99925412d1abc40280562143a30ac0"
+      "sha256": "20477e678db85e6ec0b260902315682983aedcca2d7380be782c9720bbbeef23"
     },
     "provider_current_release_binary": {
       "summary": "7 passed in 16.13s",
-      "sha256": "b60a310d2f4f844dece7debed7c84f7a41809df36f99a89a6879f97734fcd183"
+      "sha256": "dee16fd64019ae16a784472856fad09f0c5505df6d208c1b5f86fdc7e3f0c8b3"
     },
     "native_all_features": {
       "passed": 226,
@@ -92,20 +92,20 @@
   "executed_timing_binary_sha256": "0629bb40b0ce376773d0b2653962cf3a3ac6d5154f8dd724c791b3cb0bf6ae25",
   "binary_scope": "timing SHA identifies the historical executed build; after the all-features stress/default-feature build switch, the current release binary is separately checked by the seven provider/model tests; binary rebuild bit identity is not assumed",
   "artifact_hashes": {
-    "bridge-cpu.txt": "688a2b24d2436acc353ef69cce3e53e4fa99925412d1abc40280562143a30ac0",
-    "bridge-cuda-initial-worker.txt": "3b144e2a69b74c1e06f1054d6ada456731720e75af7348e819179d5a51964828",
-    "bridge-original-backward-context-red.txt": "370811b2c72cdc799218e9a2e9601f58467fd792e588b8e8896f132fe3c9d8f8",
-    "bridge-original-thread-cache-red.txt": "f05794d1c7b2ea4f4bf0f0ab8c7c369bae80c0c4f8823ae8ab562d611aa6d60f",
-    "bridge-original-vjp-red.txt": "89f6a177fcc4b5be8e83e2486915115df29c31f1c7f7bf3e034d071999f7f64d",
-    "clippy.txt": "38030857dfc83233e5c9ff751c2a6496d4f031fe0e1422aefb8c12235de2f08f",
+    "bridge-cpu.txt": "20477e678db85e6ec0b260902315682983aedcca2d7380be782c9720bbbeef23",
+    "bridge-cuda-initial-worker.txt": "77975b7af52fefee99ff77d7ceedcf9095de2269996c3ce5fb788caea9d1940c",
+    "bridge-original-backward-context-red.txt": "a3ac5807286cc13ae30eb3b398bd8c09ed254ff11a2a65dba4ec8c18d5d62fe6",
+    "bridge-original-thread-cache-red.txt": "de6d7fa052476b684c186402bc0b1122873876148bf78d8972a5978199998bd5",
+    "bridge-original-vjp-red.txt": "d93edb65ffe6eb1e7bb03df9812746ae9cdbb0117124fc62ac89c2425772bd2e",
+    "clippy.txt": "37fafe4013773787b206117eb5f84ade1da3db58ec7d1ec41657f20b76f58cde",
     "collect.py": "38d0ccb7cc1302f72fed5ed35b3edf762d018ed3e3c12d8b3b997efcbc56b337",
-    "consumer-current-release-binary.txt": "b60a310d2f4f844dece7debed7c84f7a41809df36f99a89a6879f97734fcd183",
+    "consumer-current-release-binary.txt": "dee16fd64019ae16a784472856fad09f0c5505df6d208c1b5f86fdc7e3f0c8b3",
     "consumer-model-cuda-initial.json": "f1588d5198a32e41c8bb72c51629f12562f409333770b4b4eda19aa51d288a99",
     "consumer-model-cuda.json": "cbd3e600bdf0a610310459b8aa5d2359fa312866c4e150b49c7801e2b40a3861",
-    "consumer-targeted-initial-worker.txt": "a59c5823f8a996c1de705ad0299c1f62ce347ee463c31f5bedd0d74ce8ad7054",
+    "consumer-targeted-initial-worker.txt": "0c83d7d998faa79ef697fc6873d4890622472189b44838195eda4bae60793d17",
     "fmt.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "native-all-features.txt": "2c1e1c7d1027a72c9744e9b4f596aa5275ea4dd160e4e000a5fbebc0df182463",
-    "native-explicit-stress.txt": "af1bdb4a1b66c0f1b822e31ce71e0af672794d9ba9ebe230d094aa8bd45ec90d",
+    "native-all-features.txt": "7c3ed5ceab79def9745b56f898d2e7bb6afbe94e65b3f22153b9daf0f78bfdd0",
+    "native-explicit-stress.txt": "73c2426e2a366133859b97704e7d7c610eaac9b8e43b1a297cceb32995e78eed",
     "README.md": "39fb4971d8fd25e90cac92b252a04b31c6e034f6fbd2b2128933de1e9affccbf",
     "verify-consumer-initial.py": "34e476621197c30139e4e1f7882b1be19bacd99f2c07379f1da29276fc08a226",
     "verify-consumer-timed.py": "e9affa5e8739c632cf9b825f85e35bdb6417d5b0dbea4a8a84dd52019c1db4fe"

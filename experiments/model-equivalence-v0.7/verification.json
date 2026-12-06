@@ -108,15 +108,15 @@
     "gpu/tests/test_topology.py": "7abbb6372a2a659fc7369b67093ff6d2d0f7dd1e42c67ef68af4e772198fb50f"
   },
   "log_sha256": {
-    "paper-rust-final-current.txt": "64b374a659a6680075021533395186ac79b50dc789a80a5649b8c65083b8e272",
+    "paper-rust-final-current.txt": "8a448574f05d2abd6cfec67a169984a4bf7b924ec5bf6de3b92f6131d070686e",
     "gpu-final-suite.txt": "ac872b3594a1c2108c804c50bc488c5fa764705e1170918587b66a1dff8be11c",
-    "geometric-native-final.txt": "37e58c38a51212bf7787b3858759b65704dbb90c23b11cd39d6a239ea091ac56",
-    "paper-exporters-final.txt": "12caf18a05e3ce9ebbe802dba286fa333ce5891723dc49b091d067fcf01ea536",
+    "geometric-native-final.txt": "01b64978ab7a4dd8256bc3a8e131aca9132822bdc1ae1b0452a475a15c71bef7",
+    "paper-exporters-final.txt": "9ffa1f409467ed13fa5d4593895bc1581def6a5a5c24310baca3ccff8debc65a",
     "fp64-count-guard-final.txt": "f5d4aad68f3bcb2ad8d57b9e98d35290113a07ad9dd135e71bf90d9da99e8c7f",
-    "ordered-factory-red.txt": "2c4262f283b666ac4cd9c0104e762b97140071d5641adbdde75276a29b98965d",
+    "ordered-factory-red.txt": "1e5794e0618e61972b8838878a279293a1c6d991d92216fbb990c1ed2e53b551",
     "ordered-factory-green.txt": "71d4aeca518715866dcf48efe6d4263dd34c13de5026695219c81f79c561443d",
     "report-green.txt": "3074037d53224a145d30f260cacff0f02528e40368bbceb1a54bd4581325a867",
-    "geometric-f64-red.txt": "131f01a0a3d8addeaf06bd1c6028f2b33342e0324cab84b238a4a54d1ab4b905",
-    "geometric-fp64-debug.txt": "d6848bd668b8d9f497344ac5c1e03be65b816d0f00d2f8507baf22e6712c50c4"
+    "geometric-f64-red.txt": "d32e15bba2920d7fc642c06b326072cac70bd2012dc97fb1e17f8bfa0fa0a201",
+    "geometric-fp64-debug.txt": "1bd9ddfd4894980724509c19789db69b5a05e7420ef7efb74b96a262d871d497"
   }
 }

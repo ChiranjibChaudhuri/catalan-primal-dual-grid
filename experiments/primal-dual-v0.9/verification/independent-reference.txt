@@ -12,4 +12,4 @@ a4 L4: N=7682 failures=0 oracle-neighbor-mismatches=0 CV=0.00463054385
 a7 L0: N=32 failures=0 oracle-neighbor-mismatches=0 CV=0.0290324199
 a7 L1: N=212 failures=0 oracle-neighbor-mismatches=0 CV=0.0321404433
 a7 L2: N=1472 failures=0 oracle-neighbor-mismatches=0 CV=0.0129232577
-C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\primal-dual-v0.9\reference-results.json
+C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\primal-dual-v0.9\reference-results.json

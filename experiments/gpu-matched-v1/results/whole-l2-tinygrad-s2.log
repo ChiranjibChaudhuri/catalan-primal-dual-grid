@@ -1,5 +1,5 @@
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l2-mean-c16-tinygrad-s2.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l2-mean-c16-tinygrad-s2.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -118,7 +118,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l2-neighbor-c16-tinygrad-s2.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l2-neighbor-c16-tinygrad-s2.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -293,7 +293,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l2-composition-c16-tinygrad-s2.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l2-composition-c16-tinygrad-s2.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -468,7 +468,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l2-laplacian-c16-tinygrad-s2.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l2-laplacian-c16-tinygrad-s2.json",
   "passed": true,
   "failure": null,
   "timings": {
@@ -587,7 +587,7 @@
   }
 }
 {
-  "output": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l2-laplacian64-c16-tinygrad-s2.json",
+  "output": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\experiments\\gpu-matched-v1\\results\\whole-l2-laplacian64-c16-tinygrad-s2.json",
   "passed": true,
   "failure": null,
   "timings": {

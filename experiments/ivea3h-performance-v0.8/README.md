@@ -39,7 +39,7 @@ toggle or runtime dependency exists.
 The comparator's existing interpreter is:
 
 ```text
-C:/Users/Chiranjib Chaudhuri/Documents/Chiranjib/TerraCube_DGGS/ivea3h_venv/Scripts/python.exe
+C:/Users/<user>/Documents/Chiranjib/TerraCube_DGGS/ivea3h_venv/Scripts/python.exe
 ```
 
 Run `dggal_benchmark.py quiet` with it for the bounded low-level subset.

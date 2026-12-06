@@ -1,4 +1,4 @@
-   Compiling catalan-dggs v0.5.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+   Compiling catalan-dggs v0.5.0 (C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
 error[E0432]: unresolved import `catalan_dggs::native::HierarchyRelation`
  --> tests\hierarchy_stencil.rs:4:22
   |

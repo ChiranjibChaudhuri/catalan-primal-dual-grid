@@ -1,4 +1,4 @@
-   Compiling catalan-dggs v0.2.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+   Compiling catalan-dggs v0.2.0 (C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
     Finished `release` profile [optimized] target(s) in 1.20s
      Running `target\release\examples\hex_research_benchmark.exe`
 Three Interpolating w=2 area_us=6.81

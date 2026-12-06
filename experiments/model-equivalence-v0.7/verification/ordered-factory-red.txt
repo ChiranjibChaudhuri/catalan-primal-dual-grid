@@ -3,19 +3,19 @@ F
 FAIL: test_ordered_factories_always_apply_center_cyclic_permutation (test_model_ops.ConsumerModelTests.test_ordered_factories_always_apply_center_cyclic_permutation)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_model_ops.py", line 75, in test_ordered_factories_always_apply_center_cyclic_permutation
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_model_ops.py", line 75, in test_ordered_factories_always_apply_center_cyclic_permutation
     np.testing.assert_array_equal(direct.csr_indices,expected.csr_indices)
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\numpy\_utils\__init__.py", line 86, in wrapper
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\numpy\_utils\__init__.py", line 86, in wrapper
     return fun(*args, **kwargs)
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\numpy\testing\_private\utils.py", line 1057, in assert_array_equal
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\numpy\testing\_private\utils.py", line 1057, in assert_array_equal
     assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
                          verbose=verbose, header='Arrays are not equal',
                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
                          strict=strict)
                          ^^^^^^^^^^^^^^
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\numpy\testing\_private\utils.py", line 921, in assert_array_compare
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\target\tinygrad-venv\Lib\site-packages\numpy\testing\_private\utils.py", line 921, in assert_array_compare
     raise AssertionError(msg)
 AssertionError: 
 Arrays are not equal

@@ -146,7 +146,7 @@ running 0 tests
 
 test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
 
-   Compiling samavati-mbd v0.1.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\samavati-mbd)
+   Compiling samavati-mbd v0.1.0 (C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\samavati-mbd)
     Finished `test` profile [unoptimized + debuginfo] target(s) in 4.37s
      Running unittests src\lib.rs (target\debug\deps\samavati_mbd-5a75d3b6dd6e0bf7.exe)
      Running unittests src\bin\mbd.rs (target\debug\deps\mbd-6b5aa2839fcd6ac4.exe)

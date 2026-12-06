@@ -25,6 +25,6 @@
    Compiling syn v2.0.119
    Compiling sha2 v0.10.9
    Compiling thiserror-impl v2.0.12
-   Compiling catalan-dggs v0.5.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
-   Compiling default-performance-runner v0.1.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\default-performance-v1\native-runner)
+   Compiling catalan-dggs v0.5.0 (C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+   Compiling default-performance-runner v0.1.0 (C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\default-performance-v1\native-runner)
     Finished `release` profile [optimized] target(s) in 34.88s

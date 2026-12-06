@@ -6,7 +6,7 @@ ImportError: Failed to import test module: test_gauge
 Traceback (most recent call last):
   File "C:\ProgramData\anaconda3\Lib\unittest\loader.py", line 137, in loadTestsFromName
     module = __import__(module_name)
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_gauge.py", line 10, in <module>
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_gauge.py", line 10, in <module>
     from tinygrad import Tensor,TinyJit
 ModuleNotFoundError: No module named 'tinygrad'
 

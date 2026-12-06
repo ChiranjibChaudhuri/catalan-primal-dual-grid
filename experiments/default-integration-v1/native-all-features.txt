@@ -1,4 +1,4 @@
-   Compiling catalan-dggs v0.5.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+   Compiling catalan-dggs v0.5.0 (C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
     Finished `release` profile [optimized] target(s) in 36.20s
      Running unittests src\lib.rs (target\release\deps\catalan_dggs-0749857e04c7919f.exe)
 

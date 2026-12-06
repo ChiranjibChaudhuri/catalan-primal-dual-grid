@@ -3,7 +3,7 @@ E
 ERROR: test_operator_benchmark_validates_the_actual_timed_replay (test_operators.OperatorTests.test_operator_benchmark_validates_the_actual_timed_replay)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_operators.py", line 208, in test_operator_benchmark_validates_the_actual_timed_replay
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_operators.py", line 208, in test_operator_benchmark_validates_the_actual_timed_replay
     from catalan_dggs_gpu.operator_benchmark import run_case
 ModuleNotFoundError: No module named 'catalan_dggs_gpu.operator_benchmark'
 

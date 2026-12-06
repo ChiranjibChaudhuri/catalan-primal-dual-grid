@@ -99,15 +99,15 @@ test_pickle_free_cache_round_trip_and_dtype_rejection (test_topology.TopologyTes
 ERROR: test_patch_adjoint_preserves_unused_input_zeros_and_mixed_precision_gradients (test_convolution.ConvolutionTests.test_patch_adjoint_preserves_unused_input_zeros_and_mixed_precision_gradients)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 162, in test_patch_adjoint_preserves_unused_input_zeros_and_mixed_precision_gradients
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_convolution.py", line 162, in test_patch_adjoint_preserves_unused_input_zeros_and_mixed_precision_gradients
     s=Stencil.from_document(document)  # includes unused inputs deliberately
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\stencil.py", line 115, in from_document
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\stencil.py", line 115, in from_document
     result.support = None if document.get("support") is None else SupportMetadata.from_document(document["support"],result)
                                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\support.py", line 100, in from_document
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\support.py", line 100, in from_document
     output_ids, family = _ids(document["outputIds"], outputs, ol, topology.configuration, family)
                          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\support.py", line 44, in _ids
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\support.py", line 44, in _ids
     raise ValueError("support ID count does not match ranks")
 ValueError: support ID count does not match ranks
 

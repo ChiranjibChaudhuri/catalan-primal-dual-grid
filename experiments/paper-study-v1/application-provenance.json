@@ -2,7 +2,7 @@
   "schema": "paper-study-application-v1",
   "protocol_sha256": "ca20e669fabbafce5d7b162ac0cbeacdc4272cd36cacdce69637b80eaf9f2907",
   "prepared_utc": "2026-10-30T07:52:53.140841+00:00",
-  "source_manifest_sha256": "088d7977ea9e148d5509d168607e99a6231b3ccb6dd719b753f26753c74afd93",
+  "source_manifest_sha256": "7ebacafd5229408514ef47f423c69af4d1d676e572c0db2fb5ccaa4fb870225f",
   "variable": "2m_temperature",
   "units": "K",
   "source_array_dimensions": [

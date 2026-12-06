@@ -24,8 +24,8 @@
    Compiling digest v0.10.7
    Compiling sha2 v0.10.9
    Compiling thiserror-impl v2.0.12
-   Compiling catalan-dggs v0.2.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
-   Compiling hex-independent-release-review v0.1.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\hex-finalization\review)
+   Compiling catalan-dggs v0.2.0 (C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+   Compiling hex-independent-release-review v0.1.0 (C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\experiments\hex-finalization\review)
     Finished `release` profile [optimized] target(s) in 24.84s
      Running `experiments\hex-finalization\review\target\release\hex-independent-release-review.exe`
 PASS k=0 a=Three max=30 elapsed=393.0932ms

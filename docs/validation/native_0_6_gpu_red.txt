@@ -9,9 +9,9 @@ Traceback (most recent call last):
   File "C:\ProgramData\anaconda3\Lib\unittest\loader.py", line 339, in _get_module_from_name
     __import__(name)
     ~~~~~~~~~~^^^^^^
-  File "C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_operators.py", line 8, in <module>
+  File "C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\tests\test_operators.py", line 8, in <module>
     from catalan_dggs_gpu import SparseTopology, Stencil, TopologyReduce, CrossLevelConv, HexGraphOperator
-ImportError: cannot import name 'TopologyReduce' from 'catalan_dggs_gpu' (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\__init__.py)
+ImportError: cannot import name 'TopologyReduce' from 'catalan_dggs_gpu' (C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs\gpu\catalan_dggs_gpu\__init__.py)
 
 
 ----------------------------------------------------------------------

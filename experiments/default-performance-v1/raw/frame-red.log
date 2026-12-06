@@ -24,7 +24,7 @@
    Compiling rand_chacha v0.3.1
    Compiling rand v0.8.8
    Compiling proptest v1.6.0
-   Compiling catalan-dggs v0.5.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+   Compiling catalan-dggs v0.5.0 (C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
 error[E0433]: cannot find type `SliceDiceFrame` in this scope
    --> src\analytic_base.rs:356:17
     |

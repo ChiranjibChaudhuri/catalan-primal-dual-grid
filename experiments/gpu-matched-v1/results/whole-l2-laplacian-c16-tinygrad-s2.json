@@ -2,7 +2,7 @@
   "environment": {
     "utc": "2026-10-30T21:32:35.918609+00:00",
     "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
-    "executable": "C:\\Users\\Chiranjib Chaudhuri\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
+    "executable": "C:\\Users\\<user>\\Documents\\Chiranjib\\MBD_DGGS\\catalan-dggs\\target\\gpu-matched-venv\\Scripts\\python.exe",
     "platform": "Windows-11-10.0.26300-SP0",
     "numpy": "2.3.5",
     "torch": "2.10.0+cu128",

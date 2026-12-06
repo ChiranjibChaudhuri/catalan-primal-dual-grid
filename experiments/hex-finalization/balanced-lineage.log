@@ -1,4 +1,4 @@
-   Compiling catalan-dggs v0.2.0 (C:\Users\Chiranjib Chaudhuri\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
+   Compiling catalan-dggs v0.2.0 (C:\Users\<user>\Documents\Chiranjib\MBD_DGGS\catalan-dggs)
     Finished `release` profile [optimized] target(s) in 1.36s
      Running `target\release\examples\hex_defect_experiment.exe 4 experiments/hex-finalization/balanced-lineage-defects.json balanced`
 k=4 aperture=3 level=0 pent=0.890699766 neighborhood_min=0.890699766 errors=0
