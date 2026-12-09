@@ -95,6 +95,16 @@ Requirements: Rust 1.85 or later (the paper used 1.98.0; `Cargo.lock` is
 committed). Python 3.11 or later is needed only for the GPU package and the
 reproducibility scripts.
 
+From the package registries:
+
+```text
+cargo install catalan-dggs            # installs the mbd command-line tool
+cargo add catalan-dggs                # use the Rust library in a project
+pip install catalan-dggs-gpu          # optional GPU package (Python 3.11+)
+```
+
+From source:
+
 ```text
 git clone https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid
 cd catalan-primal-dual-grid
@@ -102,12 +112,12 @@ cargo build --release --locked --bin mbd
 cargo run --release --bin mbd -- --help
 ```
 
-The crate is used as a library by path or git dependency (it is not published
-on crates.io). There is no DGGAL runtime dependency.
+There is no DGGAL runtime dependency. The C-ABI library
+(`crates/catalan-dggs-ffi`) is built from source only.
 
-Optional GPU package, in an isolated environment (pins tinygrad 0.14.0 and
-NumPy 2.2.6; PyTorch is an optional extra used only for interoperability and
-reference benchmarks):
+The optional GPU package pins tinygrad 0.14.0 and NumPy 2.2.6; PyTorch is an
+optional extra used only for interoperability and reference benchmarks. For an
+editable install from a clone, in an isolated environment:
 
 ```text
 python -m venv target/tinygrad-venv

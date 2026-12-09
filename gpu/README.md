@@ -5,15 +5,15 @@ tinygrad and NumPy; PyTorch is only an optional interoperability extra and
 a benchmark/reference implementation. It is not needed for ordinary GPU
 operators, autograd or inference replay.
 
-Native CLI exports now use the [single-level Catalan primal/dual default](../docs/PRIMAL_DUAL_DEFAULT.md).
+Native CLI exports now use the [single-level Catalan primal/dual default](https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid/blob/main/docs/PRIMAL_DUAL_DEFAULT.md).
 Snapshot-backed caches retain their exact policy. Explicit historical grid
 arguments remain available for reproducing old experiments.
 
 For the current embedding integration use the
-[provider handoff guide](../docs/EMBEDDING_PROVIDER.md) and
+[provider handoff guide](https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid/blob/main/docs/EMBEDDING_PROVIDER.md) and
 [`examples/provider_patch.py`](examples/provider_patch.py). It assembles complete
 fine/coarse dependency domains and exposes precision-preserving `FeatureGather`.
-[Finite-volume operators](../docs/FINITE_VOLUME.md) add geometry-derived gradient,
+[Finite-volume operators](https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid/blob/main/docs/FINITE_VOLUME.md) add geometry-derived gradient,
 divergence, Laplacian and bounded diffusion with FP32/FP64 sparse adjoints.
 
 Optional version-0.5 package for scalar features on this grid's actual
@@ -24,18 +24,25 @@ The Rust core exports integer topology and retains its existing geometry/IDs.
 The package also includes exact heterogeneous hierarchy
 topology, cross-level convolution, mean/sum/max pooling, graph Laplacian and
 diffusion, multihop polynomial convolution, and redundant coarse/detail
-reconstruction. See [the hierarchy/operator guide](../docs/GPU_HIERARCHY_OPERATORS.md)
-and [sibling deep-learning ideas](../docs/SIBLING_DEEP_LEARNING_IDEAS.md).
+reconstruction. See [the hierarchy/operator guide](https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid/blob/main/docs/GPU_HIERARCHY_OPERATORS.md)
+and [sibling deep-learning ideas](https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid/blob/main/docs/SIBLING_DEEP_LEARNING_IDEAS.md).
 
-The package also provides [geometric hierarchy transfer](../docs/GEOMETRIC_HIERARCHY.md):
+The package also provides [geometric hierarchy transfer](https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid/blob/main/docs/GEOMETRIC_HIERARCHY.md):
 fixed complete intersection-area weights, safe cell/per-variable visibility,
 FP64 physical aggregation, and ordered child/parent kernels. The exact-erf
 GELU neighbor/child filters and parameter-free entire-prefix mixture are
 checked against the pinned embedding repository's actual PyTorch operations.
-See [equivalence evidence](../experiments/model-equivalence-v0.7/NOTES.md)
+See [equivalence evidence](https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid/blob/main/experiments/model-equivalence-v0.7/NOTES.md)
 for formulas, gradient errors, exceptional-topology extensions and limitations.
 
-Install from the crate root into an isolated environment:
+Install the `mbd` tool and the package from the registries:
+
+```text
+cargo install catalan-dggs        # puts mbd on PATH (pass shutil.which("mbd") below)
+pip install catalan-dggs-gpu      # extras: [torch], [privacy], [all]
+```
+
+Or from a clone of the repository, into an isolated environment:
 
 ```powershell
 cargo build --locked --release --bin mbd
@@ -121,14 +128,14 @@ Benchmarks synchronize GPU work and time warmed JIT execution with uploaded
 inputs. Topology, host transfers and compilation are reported separately;
 NumPy oracle checks run outside timed regions. Measurements include Python
 dispatch plus synchronization, not isolated CUDA event/kernel-only timings.
-The [technical contract](../docs/GPU_HEX_CONVOLUTION.md),
-[work ledger](../docs/PROGRESS_0_5.md) and
-[verification record](../experiments/gpu-convolution-v0.5/README.md) document
+The [technical contract](https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid/blob/main/docs/GPU_HEX_CONVOLUTION.md),
+[work ledger](https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid/blob/main/docs/PROGRESS_0_5.md) and
+[verification record](https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid/blob/main/experiments/gpu-convolution-v0.5/README.md) document
 mathematics, resource limits, executed tests and measured performance.
 
 Additional shared edge messages, bounded differentiable point scatter, tangent
 vector transport, and the optional Torch autograd adapter are described in
-[optional operators](../docs/OPTIONAL_GPU_OPERATORS.md). Public imports are
+[optional operators](https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid/blob/main/docs/OPTIONAL_GPU_OPERATORS.md). Public imports are
 lazy so loading a provider or transport cache does not initialize tinygrad,
 Torch or CUDA.
 
