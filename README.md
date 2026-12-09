@@ -95,7 +95,7 @@ Requirements: Rust 1.85 or later (the paper used 1.98.0; `Cargo.lock` is
 committed). Python 3.11 or later is needed only for the GPU package and the
 reproducibility scripts.
 
-From the package registries (the PyPI package is published; the crates.io release is pending, so build mbd from source as below until then):
+From the package registries:
 
 ```text
 cargo install catalan-dggs            # installs the mbd command-line tool

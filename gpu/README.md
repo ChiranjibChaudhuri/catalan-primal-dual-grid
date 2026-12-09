@@ -40,8 +40,7 @@ install that first. From the package registries:
 
 ```text
 pip install catalan-dggs-gpu      # extras: [torch], [privacy], [all]
-cargo install catalan-dggs        # puts mbd on PATH (crates.io release pending;
-                                  # until then build mbd from a clone as below)
+cargo install catalan-dggs        # puts mbd on PATH
 ```
 
 Pass the path of `mbd` (for example `shutil.which("mbd")`) where the examples
