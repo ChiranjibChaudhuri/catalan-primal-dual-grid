@@ -35,12 +35,17 @@ checked against the pinned embedding repository's actual PyTorch operations.
 See [equivalence evidence](https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid/blob/main/experiments/model-equivalence-v0.7/NOTES.md)
 for formulas, gradient errors, exceptional-topology extensions and limitations.
 
-Install the `mbd` tool and the package from the registries (publication pending; until then use the clone route below):
+The package reads grid topology from the `mbd` command-line tool, so build or
+install that first. From the package registries:
 
 ```text
-cargo install catalan-dggs        # puts mbd on PATH (pass shutil.which("mbd") below)
 pip install catalan-dggs-gpu      # extras: [torch], [privacy], [all]
+cargo install catalan-dggs        # puts mbd on PATH (crates.io release pending;
+                                  # until then build mbd from a clone as below)
 ```
+
+Pass the path of `mbd` (for example `shutil.which("mbd")`) where the examples
+below use `target/release/mbd.exe`.
 
 Or from a clone of the repository, into an isolated environment:
 
