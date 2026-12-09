@@ -35,7 +35,7 @@ checked against the pinned embedding repository's actual PyTorch operations.
 See [equivalence evidence](https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid/blob/main/experiments/model-equivalence-v0.7/NOTES.md)
 for formulas, gradient errors, exceptional-topology extensions and limitations.
 
-Install the `mbd` tool and the package from the registries:
+Install the `mbd` tool and the package from the registries (publication pending; until then use the clone route below):
 
 ```text
 cargo install catalan-dggs        # puts mbd on PATH (pass shutil.which("mbd") below)
