@@ -5,9 +5,12 @@ use super::*;
 /// level passes the strict local Delaunay test of `HexQuery::face_geometry`
 /// in binary64. Established by the exhaustive check
 /// `hex_metric::verify_delaunay_level` (test `exhaustive_a4_slice_dice_delaunay`,
-/// run with `--ignored`); point lookup skips the per-query re-check up to this
-/// level. Raising it requires re-running that check at the new level.
-pub const VERIFIED_A4_SLICE_DICE_LEVEL: u8 = 13;
+/// run with `--ignored`, or `examples/verify_delaunay_levels.rs`); point lookup
+/// and boundaries skip the per-query re-check up to this level. Raising it
+/// requires re-running that check at the new level. Level 14 (1.6e10 faces)
+/// took 30 min on 18 threads; the smallest margin, 0.4679, is the same at
+/// every level from 10 to 14.
+pub const VERIFIED_A4_SLICE_DICE_LEVEL: u8 = 14;
 
 impl HexA3 {
     pub(crate) fn intrinsic_site(&self, vertex: u64, born: u8) -> Result<Vec3, HexError> {
@@ -185,12 +188,11 @@ impl HexA3 {
         Ok(Some(self.face_vertices(w, face)?))
     }
 
-    /// Lookup fast path for the aperture-4 slice-and-dice grid, for levels
-    /// whose triangulation has been verified Delaunay (so the cell of `point`
-    /// is the one of its nearest site and the lattice triangles are the
-    /// Delaunay triangles). It reaches the same answer as the greedy walk of
-    /// `HexQuery::point_to_cell` without its topology queries or site cache,
-    /// or returns `None`, and the caller then runs that walk.
+    /// Lookup fast path for the aperture-4 slice-and-dice grid. It reaches
+    /// the same answer as the greedy walk of `HexQuery::point_to_cell`
+    /// without its topology queries or site cache, or returns `None`, and the
+    /// caller then runs that walk. The answer comes with the sites it
+    /// evaluated, which `four_slice_dice_star` can reuse.
     ///
     /// Sites are evaluated from integer lattice coordinates in the base face:
     /// `U / 2^w` is the same exact dyadic barycentric vector as
@@ -203,13 +205,14 @@ impl HexA3 {
     /// the six neighbours of that corner is farther by more than the tie
     /// tolerance, where the walk stops at once and its tie search finds no
     /// other cell. Anything else (a closer neighbour, a near tie, a point
-    /// near a base edge or outside the chart) is left to the walk.
+    /// near a base edge or outside the chart) is left to the walk. The walk's
+    /// re-check of the Delaunay property around the answer is not done here.
     pub(crate) fn four_slice_dice_lookup(
         &self,
         base_face: u32,
         point: Vec3,
         w: u8,
-    ) -> Result<Option<u64>, HexError> {
+    ) -> Result<Option<(u64, LatticeSites)>, HexError> {
         if self.aperture != Aperture::Four || self.geometry != HexGeometry::SliceDice || w == 0 {
             return Ok(None);
         }
@@ -220,28 +223,25 @@ impl HexA3 {
         // in lattice units 2^-level.
         let mut face = u64::from(base_face);
         let mut corners: [[u64; 3]; 3] = [[1, 0, 0], [0, 1, 0], [0, 0, 1]];
-        let add = |a: [u64; 3], b: [u64; 3]| [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
         for _ in 0..w {
-            let [p0, p1, p2] = corners;
-            let (child, next, nc) = if bary[0] >= 0.5 {
-                let next = [2.0 * bary[0] - 1.0, 2.0 * bary[1], 2.0 * bary[2]];
-                (0u64, next, [add(p0, p0), add(p0, p1), add(p0, p2)])
+            let (child, next) = if bary[0] >= 0.5 {
+                (0, [2.0 * bary[0] - 1.0, 2.0 * bary[1], 2.0 * bary[2]])
             } else if bary[1] >= 0.5 {
-                let next = [2.0 * bary[0], 2.0 * bary[1] - 1.0, 2.0 * bary[2]];
-                (1u64, next, [add(p0, p1), add(p1, p1), add(p1, p2)])
+                (1, [2.0 * bary[0], 2.0 * bary[1] - 1.0, 2.0 * bary[2]])
             } else if bary[2] >= 0.5 {
-                let next = [2.0 * bary[0], 2.0 * bary[1], 2.0 * bary[2] - 1.0];
-                (2u64, next, [add(p0, p2), add(p1, p2), add(p2, p2)])
+                (2, [2.0 * bary[0], 2.0 * bary[1], 2.0 * bary[2] - 1.0])
             } else {
-                let next = [
-                    1.0 - 2.0 * bary[2],
-                    1.0 - 2.0 * bary[0],
-                    1.0 - 2.0 * bary[1],
-                ];
-                (3u64, next, [add(p0, p1), add(p1, p2), add(p0, p2)])
+                (
+                    3,
+                    [
+                        1.0 - 2.0 * bary[2],
+                        1.0 - 2.0 * bary[0],
+                        1.0 - 2.0 * bary[1],
+                    ],
+                )
             };
             face = (face << 2) | child;
-            corners = nc;
+            corners = four_child_corners(corners, child);
             let clamped = next.map(|x| x.max(0.0));
             let sum = clamped.iter().sum::<f64>();
             bary = if sum > 0.0 {
@@ -250,19 +250,15 @@ impl HexA3 {
                 [1.0 / 3.0; 3]
             };
         }
-        let scale = 0.5f64.powi(i32::from(w));
-        let site = |u: [u64; 3]| {
-            self.slice_dice_face_point(u64::from(base_face), u.map(|x| x as f64 * scale))
-        };
+        let mut sites = LatticeSites::new(u64::from(base_face), w);
         // The walk's start: the nearest corner, the first one on equality.
         let mut best = 0;
         let mut best_d = f64::INFINITY;
         let mut corner_d = [0.0; 3];
         for (k, &u) in corners.iter().enumerate() {
-            if u.contains(&0) {
+            let Some(s) = sites.get(self, u) else {
                 return Ok(None);
-            }
-            let Ok(s) = site(u) else { return Ok(None) };
+            };
             corner_d[k] = (point - s).length_squared();
             if corner_d[k] < best_d {
                 best_d = corner_d[k];
@@ -286,7 +282,9 @@ impl HexA3 {
                 let d = match corners.iter().position(|&k| k == u) {
                     Some(k) => corner_d[k],
                     None => {
-                        let Ok(s) = site(u) else { return Ok(None) };
+                        let Some(s) = sites.get(self, u) else {
+                            return Ok(None);
+                        };
                         (point - s).length_squared()
                     }
                 };
@@ -295,7 +293,99 @@ impl HexA3 {
                 }
             }
         }
-        Ok(Some(self.face_vertices(w, face)?[best]))
+        Ok(Some((self.face_vertices(w, face)?[best], sites)))
+    }
+
+    /// Boundary of an aperture-4 slice-and-dice cell from lattice
+    /// coordinates: the same ring, and with `check` the same strict local
+    /// Delaunay test and smallest margin, as `HexQuery::boundary_with_margin`,
+    /// bit for bit, or `None`, and the caller then runs that function.
+    ///
+    /// The fan faces and their vertex order come from the topology (`fan_ids`);
+    /// the corners of each face are found by descending its index, and the
+    /// vertex across edge `axis` of a face is the lattice reflection
+    /// `U[axis+1] + U[axis+2] - U[axis]`. Every lattice point used must be
+    /// strictly inside one base face (all coordinates at least 1), where its
+    /// site is bit-identical to `intrinsic_site`; each face then gives the
+    /// same circumcenter and the same comparisons as `face_geometry`. Without
+    /// `check` the six opposite sites are not evaluated and the margin is
+    /// infinite; that is only valid up to the verified level. A face that
+    /// would fail a check, or any point near a base edge, gives `None`.
+    pub(crate) fn four_slice_dice_star(
+        &self,
+        cell: HexCell,
+        check: bool,
+        sites: Option<LatticeSites>,
+    ) -> Result<Option<(Vec<Vec3>, f64)>, HexError> {
+        let w = cell.resolution;
+        if self.aperture != Aperture::Four || self.geometry != HexGeometry::SliceDice || w == 0 {
+            return Ok(None);
+        }
+        let Ok((fan, len)) = self.fan_ids(cell) else {
+            return Ok(None);
+        };
+        let (base, first) = four_face_lattice(w, fan[0].0);
+        let center_u = first[fan[0].1];
+        let mut sites = match sites {
+            Some(s) if s.base == base && s.level == w => s,
+            _ => LatticeSites::new(base, w),
+        };
+        let Some(center) = sites.get(self, center_u) else {
+            return Ok(None);
+        };
+        let mut ring = Vec::with_capacity(len);
+        let mut min_margin = f64::INFINITY;
+        for &(face, slot) in &fan[..len] {
+            let (b, corners) = four_face_lattice(w, face);
+            if b != base || corners[slot] != center_u {
+                return Ok(None);
+            }
+            let mut points = [Vec3::ZERO; 3];
+            for (p, &u) in points.iter_mut().zip(&corners) {
+                let Some(s) = sites.get(self, u) else {
+                    return Ok(None);
+                };
+                *p = s;
+            }
+            let Ok(c) = crate::hex_metric::circumcenter(points) else {
+                return Ok(None);
+            };
+            if check {
+                let radius = (c - points[0]).length_squared();
+                for axis in 0..3 {
+                    let (a, b, o) = (
+                        corners[(axis + 1) % 3],
+                        corners[(axis + 2) % 3],
+                        corners[axis],
+                    );
+                    let mut u = [0u64; 3];
+                    for k in 0..3 {
+                        // A coordinate of 0 would put the vertex on a base edge.
+                        if a[k] + b[k] <= o[k] {
+                            return Ok(None);
+                        }
+                        u[k] = a[k] + b[k] - o[k];
+                    }
+                    let Some(opposite) = sites.get(self, u) else {
+                        return Ok(None);
+                    };
+                    let other = (c - opposite).length_squared();
+                    if other - radius <= 256.0 * f64::EPSILON * (other + radius) {
+                        return Ok(None);
+                    }
+                    let margin = (other - radius) / (other + radius);
+                    if !margin.is_finite() {
+                        return Ok(None);
+                    }
+                    min_margin = min_margin.min(margin);
+                }
+            }
+            ring.push(c);
+        }
+        if crate::hex_metric::polygon_area(center, &ring) < 0.0 {
+            ring.reverse()
+        }
+        Ok(Some((ring, min_margin)))
     }
 
     fn descend_non_nested(
@@ -522,6 +612,71 @@ impl HexA3 {
 /// is exact too and both give the same bits; the result is the input of
 /// `fold_intrinsic` at level 0, which leaves exact non-negative coordinates
 /// summing to one unchanged.
+/// Children of an aperture-4 face in lattice coordinates, in the vertex order
+/// of `vertices_four` (`advance_vertices_four`).
+fn four_child_corners([p0, p1, p2]: [[u64; 3]; 3], child: u64) -> [[u64; 3]; 3] {
+    let add = |a: [u64; 3], b: [u64; 3]| [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
+    match child {
+        0 => [add(p0, p0), add(p0, p1), add(p0, p2)],
+        1 => [add(p0, p1), add(p1, p1), add(p1, p2)],
+        2 => [add(p0, p2), add(p1, p2), add(p2, p2)],
+        _ => [add(p0, p1), add(p1, p2), add(p0, p2)],
+    }
+}
+
+/// Base face and corner lattice coordinates (units 2^-w, in `face_vertices`
+/// order) of level-`w` face `f` of the aperture-4 grid.
+fn four_face_lattice(w: u8, f: u64) -> (u64, [[u64; 3]; 3]) {
+    let mut corners = [[1, 0, 0], [0, 1, 0], [0, 0, 1]];
+    for k in (0..u32::from(w)).rev() {
+        corners = four_child_corners(corners, (f >> (2 * k)) & 3);
+    }
+    (f >> (2 * u32::from(w)), corners)
+}
+
+/// Sites of the aperture-4 slice-and-dice grid at one level, evaluated from
+/// integer lattice coordinates strictly inside one base face and memoized
+/// for the few points of one star.
+pub(crate) struct LatticeSites {
+    base: u64,
+    level: u8,
+    scale: f64,
+    points: [([u64; 3], Vec3); 16],
+    len: usize,
+}
+
+impl LatticeSites {
+    fn new(base: u64, level: u8) -> Self {
+        Self {
+            base,
+            level,
+            scale: 0.5f64.powi(i32::from(level)),
+            points: [([0; 3], Vec3::ZERO); 16],
+            len: 0,
+        }
+    }
+
+    /// The site, or `None` on a base edge (a zero coordinate), outside the
+    /// chart or if not finite; the generic path then decides.
+    fn get(&mut self, grid: &HexA3, u: [u64; 3]) -> Option<Vec3> {
+        if u.contains(&0) {
+            return None;
+        }
+        if let Some(&(_, p)) = self.points[..self.len].iter().find(|(k, _)| *k == u) {
+            return Some(p);
+        }
+        let p = grid
+            .slice_dice_face_point(self.base, u.map(|x| x as f64 * self.scale))
+            .ok()
+            .filter(|p| p.is_finite())?;
+        if self.len < self.points.len() {
+            self.points[self.len] = (u, p);
+            self.len += 1;
+        }
+        Some(p)
+    }
+}
+
 pub(crate) fn four_dyadic_lift(mut face: u64, axis: usize, level: u8) -> (u64, [f64; 3]) {
     let mut c = [1u64; 3];
     c[axis] = 0;
@@ -890,12 +1045,12 @@ mod dyadic_lift_tests {
                 let p = crate::projection::inverse_project(Vec3::new(r * t.cos(), r * t.sin(), z))
                     .unwrap();
                 let face = fast.locate_base_face(p).unwrap();
-                if let Some(v) = fast.four_slice_dice_lookup(face, p, w).unwrap() {
+                if let Some((v, _)) = fast.four_slice_dice_lookup(face, p, w).unwrap() {
                     hits += 1;
-                    let expected = match walk.point_to_cell(p, w) {
+                    let expected = match walk.walk_to_cell(p, face, w) {
                         Err(HexError::ResourceLimit) => {
                             walk.clear_cache();
-                            walk.point_to_cell(p, w)
+                            walk.walk_to_cell(p, face, w)
                         }
                         other => other,
                     }
@@ -909,4 +1064,134 @@ mod dyadic_lift_tests {
             }
         }
     }
+
+    /// Above the verified level `point_to_cell` re-checks the answer on
+    /// lattice sites; it must give the walk's cell (with its own re-check)
+    /// at every level, including the deepest one.
+    #[test]
+    fn lookup_above_the_verified_level_agrees_with_the_walk() {
+        let fast = grid();
+        let mut walk_grid = grid();
+        walk_grid.verified_delaunay_level = None;
+        let mut query = crate::hex_metric::HexQuery::new(&fast, 200_000);
+        let mut walk = crate::hex_metric::HexQuery::new(&walk_grid, 200_000);
+        let mut s = 0x5851_F42D_4C95_7F2Du64;
+        let mut unit = || {
+            s ^= s << 13;
+            s ^= s >> 7;
+            s ^= s << 17;
+            (s >> 11) as f64 / (1u64 << 53) as f64
+        };
+        let last = (1..=30u8).take_while(|&w| fast.cell_count(w).is_ok()).last().unwrap();
+        for w in [12, 13, 14, 15, 16, 20, 24, last] {
+            for _ in 0..5_000 {
+                let z = 2.0 * unit() - 1.0;
+                let t = std::f64::consts::TAU * unit();
+                let r = (1.0 - z * z).max(0.0).sqrt();
+                let p = Vec3::new(r * t.cos(), r * t.sin(), z);
+                let face = walk_grid
+                    .locate_base_face(crate::projection::inverse_project(p).unwrap())
+                    .unwrap();
+                let run = |q: &mut crate::hex_metric::HexQuery<'_>, walk_only: bool| {
+                    let once = |q: &mut crate::hex_metric::HexQuery<'_>| {
+                        if walk_only {
+                            q.walk_to_cell(crate::projection::inverse_project(p).unwrap(), face, w)
+                        } else {
+                            q.point_to_cell(p, w)
+                        }
+                    };
+                    match once(q) {
+                        Err(HexError::ResourceLimit) => {
+                            q.clear_cache();
+                            once(q)
+                        }
+                        other => other,
+                    }
+                };
+                let got = run(&mut query, false);
+                let expected = run(&mut walk, true);
+                assert_eq!(
+                    format!("{got:?}"),
+                    format!("{expected:?}"),
+                    "level {w} point {p:?}"
+                );
+            }
+        }
+    }
+
+    /// Up to the verified level `boundary` skips the strict checks and
+    /// caches unchecked faces; the rings are unchanged, and a later checked
+    /// call (`boundary_with_margin`) recomputes those faces and returns the
+    /// historical ring and margin.
+    #[test]
+    fn unchecked_boundaries_share_the_face_cache_safely() {
+        let grid = grid();
+        for w in 1..=6u8 {
+            let mut query = crate::hex_metric::HexQuery::new(&grid, 200_000);
+            let n = grid.cell_count(w).unwrap();
+            for vertex in (0..n).step_by(7) {
+                let cell = HexCell {
+                    resolution: w,
+                    vertex,
+                };
+                let mut reference = crate::hex_metric::HexQuery::new(&grid, 200_000);
+                let expected = reference.generic_boundary_for_tests(cell).unwrap();
+                let ring = query.boundary(cell).unwrap();
+                assert_eq!(ring_bits(&(ring, 0.0)).0, ring_bits(&expected).0, "{cell:?}");
+                let checked = query.boundary_with_margin(cell).unwrap();
+                assert_eq!(ring_bits(&checked), ring_bits(&expected), "{cell:?}");
+                assert!(checked.1.is_finite());
+            }
+        }
+    }
+
+    fn ring_bits(value: &(Vec<Vec3>, f64)) -> (Vec<[u64; 3]>, u64) {
+        (value.0.iter().map(|&p| bits(p)).collect(), value.1.to_bits())
+    }
+
+    /// The lattice boundary returns the generic ring and margin bit for bit,
+    /// with and without the strict checks, and covers almost every cell.
+    #[test]
+    fn lattice_boundary_is_bit_identical_to_the_generic_one() {
+        let grid = grid();
+        let mut generic = crate::hex_metric::HexQuery::new(&grid, 200_000);
+        let mut s = 0xD1B5_4A32_D192_ED03u64;
+        let last = (1..=30u8).take_while(|&w| grid.cell_count(w).is_ok()).last().unwrap();
+        for w in 1..=last {
+            let n = grid.cell_count(w).unwrap();
+            let cells: Vec<u64> = if n <= 3000 {
+                (0..n).collect()
+            } else {
+                (0..3000)
+                    .map(|_| {
+                        s ^= s << 13;
+                        s ^= s >> 7;
+                        s ^= s << 17;
+                        s % n
+                    })
+                    .collect()
+            };
+            let mut hits = 0;
+            for &vertex in &cells {
+                let cell = HexCell {
+                    resolution: w,
+                    vertex,
+                };
+                generic.clear_cache();
+                let expected = generic.generic_boundary_for_tests(cell).unwrap();
+                if let Some(checked) = grid.four_slice_dice_star(cell, true, None).unwrap() {
+                    hits += 1;
+                    assert_eq!(ring_bits(&checked), ring_bits(&expected), "{cell:?}");
+                    let (ring, margin) = grid.four_slice_dice_star(cell, false, None).unwrap().unwrap();
+                    assert_eq!(ring_bits(&(ring, 0.0)).0, ring_bits(&expected).0, "{cell:?}");
+                    assert_eq!(margin, f64::INFINITY);
+                }
+            }
+            eprintln!("level {w}: lattice boundary for {hits}/{}", cells.len());
+            if w >= 10 {
+                assert!(hits * 100 >= cells.len() * 95, "level {w}: only {hits}");
+            }
+        }
+    }
 }
+

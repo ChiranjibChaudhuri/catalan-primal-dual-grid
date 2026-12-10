@@ -743,22 +743,30 @@ impl HexA3 {
         (face, axis)
     }
     pub(crate) fn fan(&self, cell: HexCell) -> Result<Vec<(u64, usize)>, HexError> {
+        let (fan, len) = self.fan_ids(cell)?;
+        Ok(fan[..len].to_vec())
+    }
+    /// `fan` in a fixed array (the first `len` entries are used), without
+    /// allocating; same order and errors (a seventh face is accepted only if
+    /// it closes the fan).
+    pub(crate) fn fan_ids(&self, cell: HexCell) -> Result<([(u64, usize); 7], usize), HexError> {
         self.check(cell)?;
         let first = self.start(cell);
         let mut at = first;
-        let mut fan = Vec::with_capacity(6);
+        let mut fan = [(0, 0); 7];
+        let mut len = 0;
         loop {
-            fan.push(at);
+            fan[len] = at;
+            len += 1;
             let (face, edge) = self.edge_unchecked(cell.resolution, at.0, (at.1 + 1) % 3);
             at = (face, (edge + 1) % 3);
             if at == first {
-                break;
+                return Ok((fan, len));
             }
-            if fan.len() > 6 {
+            if len > 6 {
                 return Err(HexError::InvalidIndex);
             }
         }
-        Ok(fan)
     }
     /// `neighbors` as vertex IDs in a fixed array (the first `len` entries are
     /// used), without allocating; same order.

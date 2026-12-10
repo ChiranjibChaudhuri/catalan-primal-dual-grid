@@ -131,16 +131,30 @@ impl<'a> HexQuery<'a> {
         Ok([self.site(a, w)?, self.site(b, w)?, self.site(c, w)?])
     }
     fn face_geometry(&mut self, level: u8, face: u64) -> Result<(Vec3, f64), HexError> {
+        self.face_geometry_with(level, face, true)
+    }
+    /// Circumcenter and smallest strict local Delaunay margin of a face.
+    /// Without `check` (valid only up to the verified level, where the check
+    /// cannot fail) the opposite vertices are skipped and the margin is NaN;
+    /// such a cached entry is recomputed when a checked value is needed.
+    fn face_geometry_with(
+        &mut self,
+        level: u8,
+        face: u64,
+        check: bool,
+    ) -> Result<(Vec3, f64), HexError> {
         if let Some(&geometry) = self.faces.get(&(level, face)) {
-            return Ok(geometry);
+            if !(check && geometry.1.is_nan()) {
+                return Ok(geometry);
+            }
         }
         #[cfg(test)]
         FACE_GEOMETRY_EVALUATIONS.with(|count| count.set(count.get() + 1));
         let points = self.face_points(level, face)?;
         let c = circumcenter(points)?;
         let radius = (c - points[0]).length_squared();
-        let mut min_margin = f64::INFINITY;
-        for axis in 0..3 {
+        let mut min_margin = if check { f64::INFINITY } else { f64::NAN };
+        for axis in (0..3).filter(|_| check) {
             let (g, j) = self.grid.face_neighbor(level, face, axis)?;
             let v = self.grid.face_vertices(level, g)?[j];
             let opposite = self.site(v, level)?;
@@ -157,24 +171,72 @@ impl<'a> HexQuery<'a> {
         let geometry = (c, min_margin);
         // Cache saturation only loses reuse. It must not reject a query that
         // fits the existing site budget or skip any strict validity check.
-        if self.faces.len() < self.face_budget {
+        if self.faces.len() < self.face_budget || self.faces.contains_key(&(level, face)) {
             self.faces.insert((level, face), geometry);
         }
         Ok(geometry)
     }
     pub fn boundary(&mut self, cell: HexCell) -> Result<Vec<Vec3>, HexError> {
-        Ok(self.boundary_with_margin(cell)?.0)
+        // Up to the exhaustively verified level the strict checks cannot
+        // fail, so the lattice path skips them; the ring is the same.
+        let check = self
+            .grid
+            .verified_delaunay_level()
+            .is_none_or(|v| cell.resolution > v);
+        if self.lattice_boundary(cell) {
+            if let Some((ring, _)) = self.grid.four_slice_dice_star(cell, check, None)? {
+                return Ok(ring);
+            }
+        }
+        Ok(self.generic_boundary(cell, check)?.0)
+    }
+    /// The lattice paths evaluate the few sites of one star without the site
+    /// cache. Below this budget the generic path could fail with
+    /// `ResourceLimit` even on an empty cache; it keeps that behavior.
+    fn lattice_allowed(&self) -> bool {
+        self.budget >= 16
+    }
+    /// Boundaries take the lattice path once a level has more cells than a
+    /// quarter of the site budget. Below that, a batch of boundaries reuses
+    /// most cached faces, which beats recomputing the seven sites of a star.
+    fn lattice_boundary(&self, cell: HexCell) -> bool {
+        self.lattice_allowed()
+            && self
+                .grid
+                .cell_count(cell.resolution)
+                .is_ok_and(|n| n > self.budget as u64 / 4)
     }
     pub(crate) fn boundary_with_margin(
         &mut self,
         cell: HexCell,
+    ) -> Result<(Vec<Vec3>, f64), HexError> {
+        if self.lattice_boundary(cell) {
+            if let Some(value) = self.grid.four_slice_dice_star(cell, true, None)? {
+                return Ok(value);
+            }
+        }
+        self.generic_boundary(cell, true)
+    }
+    #[cfg(test)]
+    pub(crate) fn generic_boundary_for_tests(
+        &mut self,
+        cell: HexCell,
+    ) -> Result<(Vec<Vec3>, f64), HexError> {
+        self.generic_boundary(cell, true)
+    }
+    /// Boundary ring and smallest margin through the site and face caches,
+    /// for every aperture and geometry (`check` as in `face_geometry_with`).
+    fn generic_boundary(
+        &mut self,
+        cell: HexCell,
+        check: bool,
     ) -> Result<(Vec<Vec3>, f64), HexError> {
         let center = self.center(cell)?;
         let fan = self.grid.fan(cell)?;
         let mut ring = Vec::with_capacity(fan.len());
         let mut min_margin = f64::INFINITY;
         for (f, _) in fan {
-            let (c, margin) = self.face_geometry(cell.resolution, f)?;
+            let (c, margin) = self.face_geometry_with(cell.resolution, f, check)?;
             min_margin = min_margin.min(margin);
             ring.push(c);
         }
@@ -192,21 +254,34 @@ impl<'a> HexQuery<'a> {
         self.grid.cell_count(w)?;
         let p = inverse_project(p)?;
         let face = self.grid.locate_base_face(p)?;
-        // Up to the exhaustively verified level the final re-check below is
-        // skipped and the walk's answer is fixed by the nearest site alone,
-        // which the lattice fast path settles for most points. It recomputes
-        // its sites, so it is used only where the level does not fit in the
-        // site cache; below that, cached sites make the walk faster.
-        if self.grid.verified_delaunay_level().is_some_and(|v| w <= v)
-            && self.grid.cell_count(w)? > self.budget as u64
-        {
-            if let Some(vertex) = self.grid.four_slice_dice_lookup(face, p, w)? {
-                return Ok(HexCell {
+        // The lattice fast path settles most points with the walk's answer.
+        // Up to the exhaustively verified level the walk's final re-check is
+        // skipped; above it the same re-check runs on lattice sites, and any
+        // failure is left to the walk, which reports it. The fast path
+        // recomputes its sites, so it is used only where the level does not
+        // fit in the site cache; below that, cached sites make the walk faster.
+        if self.lattice_allowed() && self.grid.cell_count(w)? > self.budget as u64 {
+            if let Some((vertex, sites)) = self.grid.four_slice_dice_lookup(face, p, w)? {
+                let cell = HexCell {
                     resolution: w,
                     vertex,
-                });
+                };
+                if self.grid.verified_delaunay_level().is_some_and(|v| w <= v)
+                    || self
+                        .grid
+                        .four_slice_dice_star(cell, true, Some(sites))?
+                        .is_some()
+                {
+                    return Ok(cell);
+                }
             }
         }
+        self.walk_to_cell(p, face, w)
+    }
+    /// The general lookup of `point_to_cell` after the base face is found:
+    /// a greedy walk on the Delaunay graph, the tie search, and the strict
+    /// re-check of the answer's faces above the verified level.
+    pub(crate) fn walk_to_cell(&mut self, p: Vec3, face: u32, w: u8) -> Result<HexCell, HexError> {
         let (start_level, mut current) = if w >= 1
             && matches!(
                 self.grid.geometry(),
@@ -355,7 +430,7 @@ pub fn verify_delaunay_level(
     Ok(min_margin)
 }
 
-fn polygon_area(p: Vec3, ring: &[Vec3]) -> f64 {
+pub(crate) fn polygon_area(p: Vec3, ring: &[Vec3]) -> f64 {
     (0..ring.len())
         .map(|i| signed_triangle_area([p, ring[i], ring[(i + 1) % ring.len()]]))
         .sum()
@@ -649,3 +724,4 @@ mod face_cache_tests {
         }
     }
 }
+

@@ -1,7 +1,7 @@
 //! Exhaustive strict local Delaunay check of every face of the aperture-4
 //! slice-and-dice grid, level by level (the test of `HexQuery::face_geometry`).
 //!
-//! cargo run --release --example verify_delaunay_levels -- <max_level> [threads]
+//! cargo run --release --example verify_delaunay_levels -- <max_level> [threads] [min_level]
 use catalan_dggs::{
     analytic_base::pentakis_seed,
     hex_a3::{Aperture, HexA3, HexGeometry},
@@ -16,12 +16,13 @@ fn main() {
         .get(1)
         .and_then(|s| s.parse().ok())
         .unwrap_or(std::thread::available_parallelism().map_or(1, |n| n.get()));
+    let min: u8 = args.get(2).and_then(|s| s.parse().ok()).unwrap_or(0);
     let grid = HexA3::with_aperture(pentakis_seed().unwrap(), Aperture::Four)
         .unwrap()
         .with_geometry(HexGeometry::SliceDice)
         .unwrap();
     println!("level,faces,min_margin,seconds,status");
-    for level in 0..=max {
+    for level in min..=max {
         let faces = grid.face_count(level).unwrap();
         let t = Instant::now();
         match verify_delaunay_level(&grid, level, threads, 4_000_000) {

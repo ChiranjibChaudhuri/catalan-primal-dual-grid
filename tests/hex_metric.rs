@@ -226,8 +226,8 @@ mod verified_delaunay_level {
         }
     }
 
-    /// The check that establishes `VERIFIED_A4_SLICE_DICE_LEVEL` (about 10 min
-    /// on 20 threads for level 13): `cargo test --release -- --ignored exhaustive`.
+    /// The check that establishes `VERIFIED_A4_SLICE_DICE_LEVEL` (about 40 min
+    /// on 20 threads up to level 14): `cargo test --release -- --ignored exhaustive`.
     #[test]
     #[ignore = "exhaustive; minutes in release mode"]
     fn exhaustive_a4_slice_dice_delaunay() {

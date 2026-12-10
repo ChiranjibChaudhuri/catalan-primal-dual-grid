@@ -2,17 +2,23 @@
 
 ## 0.5.1 - 2026-12-10
 
-Faster point lookup; every answer is unchanged.
+Faster point lookup and boundary polygons; every answer is unchanged.
 
 - Point to zone lookup on the default grid (aperture 4, slice-and-dice) is
-  about 1.5x faster at levels 4-6 and 3-6x faster at levels 7-13 on one thread
-  (for example level 9: 11.6 to 2.2 microseconds per point).
-- Every face of that grid up to level 13 was checked exhaustively against the
-  strict local Delaunay test (minimum relative margin 0.468), so lookup no
-  longer repeats the check up to that level
-  (`VERIFIED_A4_SLICE_DICE_LEVEL`, `HexA3::verified_delaunay_level`). Above
-  level 13 it still runs. The check can be re-run with the ignored test
-  `exhaustive_a4_slice_dice_delaunay` or `examples/verify_delaunay_levels.rs`.
+  about 1.5x faster at levels 4-6, 3-6x faster at levels 7-14 and about 2x
+  faster above level 14 on one thread (for example level 9: 11.6 to 2.2
+  microseconds per point; level 14: 11 to 2.2).
+- Every face of that grid up to level 14 was checked exhaustively against the
+  strict local Delaunay test (minimum relative margin 0.468, the same at every
+  level from 10 to 14), so lookup and boundaries no longer repeat the check up
+  to that level (`VERIFIED_A4_SLICE_DICE_LEVEL`,
+  `HexA3::verified_delaunay_level`). Above level 14 it still runs, on the
+  sites the lookup has already evaluated. The check can be re-run with the
+  ignored test `exhaustive_a4_slice_dice_delaunay` or
+  `examples/verify_delaunay_levels.rs` (optional start level).
+- Boundary polygons are computed from integer lattice coordinates once a level
+  has more cells than a quarter of the site budget (level 7 and above by
+  default), with bit-identical vertices: about 2x faster at levels 7-9.
 - Aperture-4 sites are computed from exact integer lattice coordinates
   (bit-identical to before), and, where a level does not fit in the site
   cache, lookup first tries a lattice fast path that evaluates the seven
