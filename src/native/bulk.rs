@@ -95,17 +95,17 @@ fn worker_count(threads: Threads, items: usize) -> usize {
     requested.clamp(1, MAX_WORKERS)
 }
 
-/// One item on `query`; a saturated site cache rebuilds the query and retries
+/// One item on `query`; a saturated site cache is cleared and the item retried
 /// once. The retry's result, success or error, is final.
 fn with_retry<'g, T, U>(
-    grid: &'g NativeGrid,
     query: &mut GridQuery<'g>,
     item: &T,
     op: &impl Fn(&mut GridQuery<'g>, &T) -> Result<U>,
 ) -> Result<U> {
     match op(query, item) {
         Err(NativeError::Hex(HexError::ResourceLimit)) => {
-            *query = grid.query();
+            // Clearing keeps the allocations; a fresh query would regrow them.
+            query.clear_cache();
             op(query, item)
         }
         other => other,
@@ -130,7 +130,7 @@ fn run_chunk<'g, T, U>(
         if first_error.load(Ordering::Relaxed) < index {
             return None;
         }
-        match with_retry(grid, &mut query, item, op) {
+        match with_retry(&mut query, item, op) {
             Ok(value) => *slot = Some(value),
             Err(error) => {
                 first_error.fetch_min(index, Ordering::Relaxed);

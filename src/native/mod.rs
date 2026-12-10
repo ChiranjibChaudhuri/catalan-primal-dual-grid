@@ -629,6 +629,12 @@ pub struct GridQuery<'a> {
     hex: Option<HexQuery<'a>>,
 }
 impl GridQuery<'_> {
+    /// Drop cached sites and faces, keeping the allocations; only speed changes.
+    pub fn clear_cache(&mut self) {
+        if let Some(hex) = self.hex.as_mut() {
+            hex.clear_cache();
+        }
+    }
     pub fn center(&mut self, z: Zone) -> Result<Vec3> {
         self.grid.validate(z)?;
         Ok(match (&self.grid.core, z) {

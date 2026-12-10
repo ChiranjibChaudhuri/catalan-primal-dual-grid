@@ -169,3 +169,98 @@ fn sparse_random_queries_cover_every_supported_level() {
         }
     }
 }
+
+mod verified_delaunay_level {
+    use catalan_dggs::{
+        analytic_base::pentakis_seed,
+        hex_a3::{Aperture, HexA3, HexCell, HexGeometry, VERIFIED_A4_SLICE_DICE_LEVEL},
+        hex_metric::{HexQuery, verify_delaunay_level},
+    };
+
+    fn grid(aperture: Aperture, geometry: HexGeometry) -> HexA3 {
+        HexA3::with_aperture(pentakis_seed().unwrap(), aperture)
+            .unwrap()
+            .with_geometry(geometry)
+            .unwrap()
+    }
+
+    #[test]
+    fn set_only_for_the_canonical_aperture_four_slice_and_dice_grid() {
+        assert_eq!(
+            grid(Aperture::Four, HexGeometry::SliceDice).verified_delaunay_level(),
+            Some(VERIFIED_A4_SLICE_DICE_LEVEL)
+        );
+        for aperture in [Aperture::Three, Aperture::Seven, Aperture::Thirteen] {
+            assert_eq!(
+                grid(aperture, HexGeometry::SliceDice).verified_delaunay_level(),
+                None
+            );
+        }
+        for geometry in [HexGeometry::Intrinsic, HexGeometry::SmoothCatalan] {
+            assert_eq!(
+                grid(Aperture::Four, geometry).verified_delaunay_level(),
+                None
+            );
+        }
+        // Switching geometry away and back recomputes the flag.
+        let g = grid(Aperture::Four, HexGeometry::SliceDice)
+            .with_geometry(HexGeometry::Intrinsic)
+            .unwrap();
+        assert_eq!(g.verified_delaunay_level(), None);
+        assert_eq!(
+            g.with_geometry(HexGeometry::SliceDice)
+                .unwrap()
+                .verified_delaunay_level(),
+            Some(VERIFIED_A4_SLICE_DICE_LEVEL)
+        );
+    }
+
+    /// The fast part of the exhaustive check, run on every test pass.
+    #[test]
+    fn every_face_passes_the_strict_test_to_level_7() {
+        let g = grid(Aperture::Four, HexGeometry::SliceDice);
+        for level in 0..=7 {
+            let margin = verify_delaunay_level(&g, level, 4, 1_000_000)
+                .unwrap_or_else(|(f, e)| panic!("level {level} face {f}: {e}"));
+            assert!(margin > 0.46, "level {level}: {margin}");
+        }
+    }
+
+    /// The check that establishes `VERIFIED_A4_SLICE_DICE_LEVEL` (about 10 min
+    /// on 20 threads for level 13): `cargo test --release -- --ignored exhaustive`.
+    #[test]
+    #[ignore = "exhaustive; minutes in release mode"]
+    fn exhaustive_a4_slice_dice_delaunay() {
+        let g = grid(Aperture::Four, HexGeometry::SliceDice);
+        let threads = std::thread::available_parallelism().map_or(1, |n| n.get());
+        for level in 0..=VERIFIED_A4_SLICE_DICE_LEVEL {
+            verify_delaunay_level(&g, level, threads, 4_000_000)
+                .unwrap_or_else(|(f, e)| panic!("level {level} face {f}: {e}"));
+        }
+    }
+
+    /// Skipping the re-check changes nothing observable: lookups agree with
+    /// the boundary path, which always runs the strict checks.
+    #[test]
+    fn lookup_agrees_with_checked_boundaries_inside_and_beyond_the_verified_level() {
+        let g = grid(Aperture::Four, HexGeometry::SliceDice);
+        let mut q = HexQuery::new(&g, 1_000_000);
+        for w in [
+            3u8,
+            9,
+            VERIFIED_A4_SLICE_DICE_LEVEL,
+            VERIFIED_A4_SLICE_DICE_LEVEL + 1,
+        ] {
+            let n = g.cell_count(w).unwrap();
+            for k in 0..200u64 {
+                let cell = HexCell {
+                    resolution: w,
+                    vertex: (k * 0x9E37_79B9) % n,
+                };
+                let c = q.center(cell).unwrap();
+                q.boundary(cell).unwrap();
+                assert_eq!(q.point_to_cell(c, w).unwrap(), cell, "level {w}");
+            }
+        }
+    }
+}

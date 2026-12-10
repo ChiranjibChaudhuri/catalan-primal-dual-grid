@@ -1,6 +1,14 @@
 //! Optional defect-scale calibration, shared by sparse and full realization.
 use super::*;
 
+/// Every face of the aperture-4 slice-and-dice grid up to and including this
+/// level passes the strict local Delaunay test of `HexQuery::face_geometry`
+/// in binary64. Established by the exhaustive check
+/// `hex_metric::verify_delaunay_level` (test `exhaustive_a4_slice_dice_delaunay`,
+/// run with `--ignored`); point lookup skips the per-query re-check up to this
+/// level. Raising it requires re-running that check at the new level.
+pub const VERIFIED_A4_SLICE_DICE_LEVEL: u8 = 13;
+
 impl HexA3 {
     pub(crate) fn intrinsic_site(&self, vertex: u64, born: u8) -> Result<Vec3, HexError> {
         let local = vertex - self.cell_count(born - 1)?;
@@ -8,6 +16,10 @@ impl HexA3 {
             Aperture::Three => (local, [1.0 / 3.0; 3]),
             Aperture::Four => {
                 let (f, axis) = self.edge_start_four(born - 1, local);
+                if self.geometry == HexGeometry::SliceDice {
+                    let (face, bary) = four_dyadic_lift(f, axis, born - 1);
+                    return self.slice_dice_face_point(face, bary);
+                }
                 let mut b = [0.5; 3];
                 b[axis] = 0.0;
                 (f, b)
@@ -173,6 +185,119 @@ impl HexA3 {
         Ok(Some(self.face_vertices(w, face)?))
     }
 
+    /// Lookup fast path for the aperture-4 slice-and-dice grid, for levels
+    /// whose triangulation has been verified Delaunay (so the cell of `point`
+    /// is the one of its nearest site and the lattice triangles are the
+    /// Delaunay triangles). It reaches the same answer as the greedy walk of
+    /// `HexQuery::point_to_cell` without its topology queries or site cache,
+    /// or returns `None`, and the caller then runs that walk.
+    ///
+    /// Sites are evaluated from integer lattice coordinates in the base face:
+    /// `U / 2^w` is the same exact dyadic barycentric vector as
+    /// `four_dyadic_lift` gives for that vertex, so the sites are bit-identical
+    /// to `intrinsic_site`. That holds only away from base-face edges, where
+    /// a lattice point has one base face, so the path requires every
+    /// coordinate of the chosen corner to be at least 2 (all six neighbours
+    /// interior). Like the walk, it starts from the nearest corner of the
+    /// level-`w` triangle containing `point`; it answers only if every one of
+    /// the six neighbours of that corner is farther by more than the tie
+    /// tolerance, where the walk stops at once and its tie search finds no
+    /// other cell. Anything else (a closer neighbour, a near tie, a point
+    /// near a base edge or outside the chart) is left to the walk.
+    pub(crate) fn four_slice_dice_lookup(
+        &self,
+        base_face: u32,
+        point: Vec3,
+        w: u8,
+    ) -> Result<Option<u64>, HexError> {
+        if self.aperture != Aperture::Four || self.geometry != HexGeometry::SliceDice || w == 0 {
+            return Ok(None);
+        }
+        let Ok(mut bary) = self.slice_dice_face_bary(u64::from(base_face), point) else {
+            return Ok(None);
+        };
+        // Same descent as `intrinsic_warm_start`, also carrying the corners
+        // in lattice units 2^-level.
+        let mut face = u64::from(base_face);
+        let mut corners: [[u64; 3]; 3] = [[1, 0, 0], [0, 1, 0], [0, 0, 1]];
+        let add = |a: [u64; 3], b: [u64; 3]| [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
+        for _ in 0..w {
+            let [p0, p1, p2] = corners;
+            let (child, next, nc) = if bary[0] >= 0.5 {
+                let next = [2.0 * bary[0] - 1.0, 2.0 * bary[1], 2.0 * bary[2]];
+                (0u64, next, [add(p0, p0), add(p0, p1), add(p0, p2)])
+            } else if bary[1] >= 0.5 {
+                let next = [2.0 * bary[0], 2.0 * bary[1] - 1.0, 2.0 * bary[2]];
+                (1u64, next, [add(p0, p1), add(p1, p1), add(p1, p2)])
+            } else if bary[2] >= 0.5 {
+                let next = [2.0 * bary[0], 2.0 * bary[1], 2.0 * bary[2] - 1.0];
+                (2u64, next, [add(p0, p2), add(p1, p2), add(p2, p2)])
+            } else {
+                let next = [
+                    1.0 - 2.0 * bary[2],
+                    1.0 - 2.0 * bary[0],
+                    1.0 - 2.0 * bary[1],
+                ];
+                (3u64, next, [add(p0, p1), add(p1, p2), add(p0, p2)])
+            };
+            face = (face << 2) | child;
+            corners = nc;
+            let clamped = next.map(|x| x.max(0.0));
+            let sum = clamped.iter().sum::<f64>();
+            bary = if sum > 0.0 {
+                clamped.map(|x| x / sum)
+            } else {
+                [1.0 / 3.0; 3]
+            };
+        }
+        let scale = 0.5f64.powi(i32::from(w));
+        let site = |u: [u64; 3]| {
+            self.slice_dice_face_point(u64::from(base_face), u.map(|x| x as f64 * scale))
+        };
+        // The walk's start: the nearest corner, the first one on equality.
+        let mut best = 0;
+        let mut best_d = f64::INFINITY;
+        let mut corner_d = [0.0; 3];
+        for (k, &u) in corners.iter().enumerate() {
+            if u.contains(&0) {
+                return Ok(None);
+            }
+            let Ok(s) = site(u) else { return Ok(None) };
+            corner_d[k] = (point - s).length_squared();
+            if corner_d[k] < best_d {
+                best_d = corner_d[k];
+                best = k;
+            }
+        }
+        let c = corners[best];
+        if c.iter().any(|&x| x < 2) {
+            return Ok(None);
+        }
+        let tolerance = crate::hex_metric::tie_tolerance(best_d);
+        for i in 0..3 {
+            for j in 0..3 {
+                if i == j {
+                    continue;
+                }
+                let mut u = c;
+                u[i] += 1;
+                u[j] -= 1;
+                // The other two corners are neighbours too; reuse their distance.
+                let d = match corners.iter().position(|&k| k == u) {
+                    Some(k) => corner_d[k],
+                    None => {
+                        let Ok(s) = site(u) else { return Ok(None) };
+                        (point - s).length_squared()
+                    }
+                };
+                if d - best_d <= tolerance {
+                    return Ok(None);
+                }
+            }
+        }
+        Ok(Some(self.face_vertices(w, face)?[best]))
+    }
+
     fn descend_non_nested(
         &self,
         level: u8,
@@ -255,7 +380,25 @@ impl HexA3 {
             self.validate_regular_pentagons()?;
         }
         self.geometry = geometry;
+        self.verified_delaunay_level = (geometry == HexGeometry::SliceDice
+            && self.aperture == Aperture::Four
+            && self.is_canonical_pentakis_base())
+        .then_some(VERIFIED_A4_SLICE_DICE_LEVEL);
         Ok(self)
+    }
+
+    /// Bit-exact comparison with `analytic_base::pentakis_seed()`.
+    fn is_canonical_pentakis_base(&self) -> bool {
+        let Ok(seed) = crate::analytic_base::pentakis_seed() else {
+            return false;
+        };
+        seed.faces() == self.base.faces()
+            && seed.vertices().len() == self.base.vertices().len()
+            && seed
+                .vertices()
+                .iter()
+                .zip(self.base.vertices())
+                .all(|(a, b)| a.to_array().map(f64::to_bits) == b.to_array().map(f64::to_bits))
     }
 
     #[cfg(feature = "experimental-pentagon-calibration")]
@@ -371,6 +514,31 @@ impl HexA3 {
 
 /// Child-face corners in an equilateral parent chart, including reflected
 /// neighbor-face sites. Every column sums to one; edges scale by 1/sqrt(a).
+/// Exact aperture-4 lift of the midpoint of the edge opposite `axis` in face
+/// `face` of level `level` to its base face, in integers. Every barycentric
+/// coordinate on the way is a dyadic rational with at most `level + 1`
+/// fractional bits, so the floating-point lift of `intrinsic_face_point`
+/// (columns of 0, 1/2 and 1; no reflection, as no coordinate goes negative)
+/// is exact too and both give the same bits; the result is the input of
+/// `fold_intrinsic` at level 0, which leaves exact non-negative coordinates
+/// summing to one unchanged.
+pub(crate) fn four_dyadic_lift(mut face: u64, axis: usize, level: u8) -> (u64, [f64; 3]) {
+    let mut c = [1u64; 3];
+    c[axis] = 0;
+    for _ in 0..level {
+        let [x, y, z] = c;
+        c = match face & 3 {
+            0 => [2 * x + y + z, y, z],
+            1 => [x, x + 2 * y + z, z],
+            2 => [x, y, x + y + 2 * z],
+            _ => [x + z, x + y, y + z],
+        };
+        face >>= 2;
+    }
+    let scale = 0.5f64.powi(i32::from(level) + 1);
+    (face, c.map(|v| v as f64 * scale))
+}
+
 fn intrinsic_columns(aperture: Aperture, local: usize) -> [[f64; 3]; 3] {
     let cyclic = |v: [f64; 3], e: usize| std::array::from_fn(|i| v[(i + 3 - e) % 3]);
     let unit = |i: usize| std::array::from_fn(|j| if i == j { 1.0 } else { 0.0 });
@@ -621,6 +789,123 @@ mod tests {
                         assert!((site - corner).length() < 5e-14);
                     }
                 }
+            }
+        }
+    }
+}
+
+#[cfg(test)]
+mod dyadic_lift_tests {
+    use super::*;
+
+    fn grid() -> HexA3 {
+        HexA3::with_aperture(
+            crate::analytic_base::pentakis_seed().unwrap(),
+            Aperture::Four,
+        )
+        .unwrap()
+        .with_geometry(HexGeometry::SliceDice)
+        .unwrap()
+    }
+
+    /// The generic floating-point lift that `four_dyadic_lift` replaces.
+    fn generic_site(grid: &HexA3, vertex: u64, born: u8) -> Vec3 {
+        let local = vertex - grid.cell_count(born - 1).unwrap();
+        let (f, axis) = grid.edge_start_four(born - 1, local);
+        let mut b = [0.5; 3];
+        b[axis] = 0.0;
+        grid.intrinsic_face_point(born - 1, f, b).unwrap()
+    }
+
+    fn bits(p: Vec3) -> [u64; 3] {
+        p.to_array().map(f64::to_bits)
+    }
+
+    #[test]
+    fn dyadic_lift_is_bit_identical_for_every_site_to_level_7() {
+        let grid = grid();
+        for born in 1..=7u8 {
+            for vertex in grid.cell_count(born - 1).unwrap()..grid.cell_count(born).unwrap() {
+                assert_eq!(
+                    bits(grid.intrinsic_site(vertex, born).unwrap()),
+                    bits(generic_site(&grid, vertex, born)),
+                    "level {born} vertex {vertex}"
+                );
+            }
+        }
+    }
+
+    #[test]
+    fn dyadic_lift_is_bit_identical_for_sampled_sites_to_the_last_level() {
+        let grid = grid();
+        let mut s = 0x9E37_79B9_7F4A_7C15u64;
+        let mut checked = 0;
+        for born in 8..=30u8 {
+            // Aperture-4 indices leave u64 above the last representable level.
+            let Ok(hi) = grid.cell_count(born) else { break };
+            let lo = grid.cell_count(born - 1).unwrap();
+            checked = born;
+            for k in 0..4000u64 {
+                s ^= s << 13;
+                s ^= s >> 7;
+                s ^= s << 17;
+                // Both ends of the range, then uniform samples.
+                let vertex = match k {
+                    0 => lo,
+                    1 => hi - 1,
+                    _ => lo + s % (hi - lo),
+                };
+                assert_eq!(
+                    bits(grid.intrinsic_site(vertex, born).unwrap()),
+                    bits(generic_site(&grid, vertex, born)),
+                    "level {born} vertex {vertex}"
+                );
+            }
+        }
+        assert!(checked >= 25, "only checked to level {checked}");
+    }
+
+    /// The fast path answers only where the full walk gives the same cell.
+    /// Levels beyond the verified one are included: the comparison does not
+    /// rely on the skipped re-check.
+    #[test]
+    fn slice_dice_fast_path_agrees_with_the_walk() {
+        let fast = grid();
+        let mut walk_grid = grid();
+        walk_grid.verified_delaunay_level = None;
+        let mut walk = crate::hex_metric::HexQuery::new(&walk_grid, 200_000);
+        let mut s = 0x2545_F491_4F6C_DD1Du64;
+        let mut unit = || {
+            s ^= s << 13;
+            s ^= s >> 7;
+            s ^= s << 17;
+            (s >> 11) as f64 / (1u64 << 53) as f64
+        };
+        for w in 1..=18u8 {
+            let (mut hits, n) = (0, 20_000);
+            for _ in 0..n {
+                let z = 2.0 * unit() - 1.0;
+                let t = std::f64::consts::TAU * unit();
+                let r = (1.0 - z * z).max(0.0).sqrt();
+                let p = crate::projection::inverse_project(Vec3::new(r * t.cos(), r * t.sin(), z))
+                    .unwrap();
+                let face = fast.locate_base_face(p).unwrap();
+                if let Some(v) = fast.four_slice_dice_lookup(face, p, w).unwrap() {
+                    hits += 1;
+                    let expected = match walk.point_to_cell(p, w) {
+                        Err(HexError::ResourceLimit) => {
+                            walk.clear_cache();
+                            walk.point_to_cell(p, w)
+                        }
+                        other => other,
+                    }
+                    .unwrap();
+                    assert_eq!(v, expected.vertex, "level {w} point {p:?}");
+                }
+            }
+            eprintln!("level {w}: fast path answered {hits}/{n}");
+            if w >= 7 {
+                assert!(hits * 10 >= n * 9, "level {w}: only {hits}/{n}");
             }
         }
     }

@@ -11,6 +11,7 @@ use std::sync::{Arc, OnceLock};
 
 #[path = "hex_geometry.rs"]
 mod geometry;
+pub use geometry::VERIFIED_A4_SLICE_DICE_LEVEL;
 #[path = "hex_slice_dice.rs"]
 mod slice_dice;
 
@@ -102,6 +103,11 @@ pub struct HexA3 {
     geometry: HexGeometry,
     slice_frames: Option<Arc<Vec<slice_dice::SliceDiceFace>>>,
     smooth_frames: Option<Arc<[slice_dice::SmoothCatalanFace]>>,
+    /// Highest level whose every face has been verified, offline and in
+    /// binary64, to pass the strict local Delaunay test of
+    /// `HexQuery::face_geometry` (see `VERIFIED_A4_SLICE_DICE_LEVEL`). Set only
+    /// for the aperture-4 slice-and-dice grid on the canonical pentakis seed.
+    verified_delaunay_level: Option<u8>,
     #[cfg(feature = "experimental-pentagon-calibration")]
     pentagons: Vec<u64>,
     #[cfg(feature = "experimental-pentagon-calibration")]
@@ -224,11 +230,16 @@ impl HexA3 {
             geometry: HexGeometry::Interpolating,
             slice_frames: None,
             smooth_frames: None,
+            verified_delaunay_level: None,
             #[cfg(feature = "experimental-pentagon-calibration")]
             pentagons,
             #[cfg(feature = "experimental-pentagon-calibration")]
             calibration: Arc::new(std::array::from_fn(|_| OnceLock::new())),
         })
+    }
+    /// See the `verified_delaunay_level` field.
+    pub fn verified_delaunay_level(&self) -> Option<u8> {
+        self.verified_delaunay_level
     }
     pub fn aperture(&self) -> Aperture {
         self.aperture
@@ -748,6 +759,28 @@ impl HexA3 {
             }
         }
         Ok(fan)
+    }
+    /// `neighbors` as vertex IDs in a fixed array (the first `len` entries are
+    /// used), without allocating; same order.
+    pub(crate) fn neighbor_ids(&self, cell: HexCell) -> Result<([u64; 6], usize), HexError> {
+        self.check(cell)?;
+        let w = cell.resolution;
+        let first = self.start(cell);
+        let mut at = first;
+        let mut ids = [0u64; 6];
+        let mut len = 0;
+        loop {
+            if len == 6 {
+                return Err(HexError::InvalidIndex);
+            }
+            ids[len] = self.vertices_unchecked(w, at.0)[(at.1 + 1) % 3];
+            len += 1;
+            let (face, edge) = self.edge_unchecked(w, at.0, (at.1 + 1) % 3);
+            at = (face, (edge + 1) % 3);
+            if at == first {
+                return Ok((ids, len));
+            }
+        }
     }
     pub fn neighbors(&self, cell: HexCell) -> Result<Vec<HexCell>, HexError> {
         Ok(self

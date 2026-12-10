@@ -32,6 +32,9 @@ pub struct FaceLocator {
     rows: usize,
     cols: usize,
     buckets: Vec<Vec<u32>>,
+    /// Per face, the three edge-plane normals of `contains` and their
+    /// tolerances, computed once with the same arithmetic.
+    edge_planes: Vec<[(Vec3, f64); 3]>,
 }
 
 impl FaceLocator {
@@ -166,11 +169,21 @@ impl FaceLocator {
         if max_candidates == 0 {
             return Err(LookupError::CandidateLimit);
         }
+        let edge_planes = (0..mesh.faces().len() as u32)
+            .map(|face| {
+                let [a, b, c] = mesh.face_vertices(face).unwrap();
+                [(a, b), (b, c), (c, a)].map(|(u, v)| {
+                    let n = Self::edge_normal(u, v);
+                    (n, -64.0 * f64::EPSILON * n.length())
+                })
+            })
+            .collect();
         let mut this = Self {
             mesh,
             rows,
             cols,
             buckets: vec![Vec::new(); rows * cols],
+            edge_planes,
         };
         let mut candidate_count = 0usize;
         for face in 0..this.mesh.faces().len() as u32 {
@@ -270,11 +283,9 @@ impl FaceLocator {
         Ok(&self.buckets[self.bucket(p)])
     }
     fn contains(&self, face: u32, p: Vec3) -> bool {
-        let [a, b, c] = self.mesh.face_vertices(face).unwrap();
-        [(a, b), (b, c), (c, a)].into_iter().all(|(u, v)| {
-            let n = Self::edge_normal(u, v);
-            p.dot(n) >= -64.0 * f64::EPSILON * n.length()
-        })
+        self.edge_planes[face as usize]
+            .iter()
+            .all(|&(n, tolerance)| p.dot(n) >= tolerance)
     }
     /// Lowest face ID wins ties within the documented angular tolerance.
     pub fn locate_exhaustive(&self, p: Vec3) -> Result<u32, LookupError> {

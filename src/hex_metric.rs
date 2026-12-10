@@ -69,6 +69,12 @@ impl<'a> HexQuery<'a> {
             face_budget: max_sites.saturating_mul(2),
         }
     }
+    /// Drop every cached site and face, keeping the allocations. Values never
+    /// depend on the cache, so this only changes speed.
+    pub fn clear_cache(&mut self) {
+        self.sites.clear();
+        self.faces.clear();
+    }
     pub fn evaluated_sites(&self) -> usize {
         self.sites.len()
     }
@@ -186,6 +192,21 @@ impl<'a> HexQuery<'a> {
         self.grid.cell_count(w)?;
         let p = inverse_project(p)?;
         let face = self.grid.locate_base_face(p)?;
+        // Up to the exhaustively verified level the final re-check below is
+        // skipped and the walk's answer is fixed by the nearest site alone,
+        // which the lattice fast path settles for most points. It recomputes
+        // its sites, so it is used only where the level does not fit in the
+        // site cache; below that, cached sites make the walk faster.
+        if self.grid.verified_delaunay_level().is_some_and(|v| w <= v)
+            && self.grid.cell_count(w)? > self.budget as u64
+        {
+            if let Some(vertex) = self.grid.four_slice_dice_lookup(face, p, w)? {
+                return Ok(HexCell {
+                    resolution: w,
+                    vertex,
+                });
+            }
+        }
         let (start_level, mut current) = if w >= 1
             && matches!(
                 self.grid.geometry(),
@@ -225,14 +246,15 @@ impl<'a> HexQuery<'a> {
                 let mut best = current;
                 let mut d = (p - self.site(current, level)?).length_squared();
                 around.clear();
-                for n in self.grid.neighbors(HexCell {
+                let (ids, len) = self.grid.neighbor_ids(HexCell {
                     resolution: level,
                     vertex: current,
-                })? {
-                    let nd = (p - self.site(n.vertex, level)?).length_squared();
-                    around.push((n.vertex, nd));
+                })?;
+                for &n in &ids[..len] {
+                    let nd = (p - self.site(n, level)?).length_squared();
+                    around.push((n, nd));
                     if nd < d {
-                        best = n.vertex;
+                        best = n;
                         d = nd
                     }
                 }
@@ -253,11 +275,12 @@ impl<'a> HexQuery<'a> {
             next += 1;
             if v != current {
                 around.clear();
-                for n in self.grid.neighbors(HexCell {
+                let (ids, len) = self.grid.neighbor_ids(HexCell {
                     resolution: w,
                     vertex: v,
-                })? {
-                    around.push((n.vertex, (p - self.site(n.vertex, w)?).length_squared()));
+                })?;
+                for &n in &ids[..len] {
+                    around.push((n, (p - self.site(n, w)?).length_squared()));
                 }
             }
             for &(n, d) in &around {
@@ -272,13 +295,64 @@ impl<'a> HexQuery<'a> {
         };
         // Only the boundary's strict checks matter here (and the validated
         // faces they cache): the calls of `boundary_with_margin`, in its
-        // order, without assembling and orienting the ring.
-        self.center(result)?;
-        for (f, _) in self.grid.fan(result)? {
-            self.face_geometry(w, f)?;
+        // order, without assembling and orienting the ring. Up to the level
+        // at which every face has been verified exhaustively these checks
+        // cannot fail, so they are skipped there.
+        if self.grid.verified_delaunay_level().is_none_or(|v| w > v) {
+            self.center(result)?;
+            for (f, _) in self.grid.fan(result)? {
+                self.face_geometry(w, f)?;
+            }
         }
         Ok(result)
     }
+}
+
+/// Smallest strict local Delaunay margin over every face of `level`, or the
+/// first failing face. Runs exactly the test of `HexQuery::face_geometry` on
+/// every face, in contiguous face ranges on `threads` workers; each worker
+/// clears its site cache when the `max_sites` budget is reached.
+pub fn verify_delaunay_level(
+    grid: &HexA3,
+    level: u8,
+    threads: usize,
+    max_sites: usize,
+) -> Result<f64, (u64, HexError)> {
+    let faces = grid.face_count(level).map_err(|e| (0, e))?;
+    let threads = threads.clamp(1, 256) as u64;
+    let chunk = faces.div_ceil(threads);
+    let results: Vec<Result<f64, (u64, HexError)>> = std::thread::scope(|scope| {
+        let handles: Vec<_> = (0..threads)
+            .map(|t| {
+                scope.spawn(move || {
+                    let mut query = HexQuery::new(grid, max_sites);
+                    let mut min_margin = f64::INFINITY;
+                    for face in (t * chunk)..((t + 1) * chunk).min(faces) {
+                        let geometry = match query.face_geometry(level, face) {
+                            Err(HexError::ResourceLimit) => {
+                                query.clear_cache();
+                                query.face_geometry(level, face)
+                            }
+                            other => other,
+                        };
+                        match geometry {
+                            Ok((_, margin)) => min_margin = min_margin.min(margin),
+                            Err(error) => return Err((face, error)),
+                        }
+                        // Each face is visited once; its cache entry is never reused.
+                        query.faces.clear();
+                    }
+                    Ok(min_margin)
+                })
+            })
+            .collect();
+        handles.into_iter().map(|h| h.join().unwrap()).collect()
+    });
+    let mut min_margin = f64::INFINITY;
+    for result in results {
+        min_margin = min_margin.min(result?);
+    }
+    Ok(min_margin)
 }
 
 fn polygon_area(p: Vec3, ring: &[Vec3]) -> f64 {

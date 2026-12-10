@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.5.1 - 2026-12-10
+
+Faster point lookup; every answer is unchanged.
+
+- Point to zone lookup on the default grid (aperture 4, slice-and-dice) is
+  about 1.5x faster at levels 4-6 and 3-6x faster at levels 7-13 on one thread
+  (for example level 9: 11.6 to 2.2 microseconds per point).
+- Every face of that grid up to level 13 was checked exhaustively against the
+  strict local Delaunay test (minimum relative margin 0.468), so lookup no
+  longer repeats the check up to that level
+  (`VERIFIED_A4_SLICE_DICE_LEVEL`, `HexA3::verified_delaunay_level`). Above
+  level 13 it still runs. The check can be re-run with the ignored test
+  `exhaustive_a4_slice_dice_delaunay` or `examples/verify_delaunay_levels.rs`.
+- Aperture-4 sites are computed from exact integer lattice coordinates
+  (bit-identical to before), and, where a level does not fit in the site
+  cache, lookup first tries a lattice fast path that evaluates the seven
+  candidate sites directly and falls back to the full nearest-site walk when
+  the answer is not clear-cut.
+- A full site cache is cleared and reused instead of rebuilt; the base-face
+  search precomputes its edge planes; neighbour walks no longer allocate.
+- New example `lookup_profile` (timing plus an answer checksum).
+
 ## 0.5.0 - 2026-12-06
 
 Initial public release.

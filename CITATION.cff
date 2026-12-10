@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below and, once available, the accompanying paper."
 title: "Catalan primal–dual grid"
 type: software
-version: 0.5.0
-date-released: 2026-12-06
+version: 0.5.1
+date-released: 2026-12-10
 license: MIT
 repository-code: "https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid"
 url: "https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid"

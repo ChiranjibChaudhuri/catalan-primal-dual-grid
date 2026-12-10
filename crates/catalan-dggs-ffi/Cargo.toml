@@ -1,6 +1,6 @@
 [package]
 name = "catalan-dggs-ffi"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 description = "C-ABI cdylib for the Catalan primal-dual grid: bulk lookup, spatiotemporal encoding and conservative remapping"
 authors = ["Chiranjib Chaudhuri"]
